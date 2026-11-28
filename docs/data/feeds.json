@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "generated_at": "2026-11-27T15:52:40.934218+00:00",
-    "total_items": 304,
+    "generated_at": "2026-11-28T14:47:12.178706+00:00",
+    "total_items": 301,
     "sources": [
       "AKS (Official)",
       "Abhishek Veeramalla",
@@ -19,6 +19,114 @@
     ]
   },
   "items": [
+    {
+      "title": "AWS Nitro Sandboxes give AI agents a place to run",
+      "link": "https://thenewstack.io/aws-nitro-sandboxes-agents",
+      "summary": "A coding agent has written a script and wants to run it. The script may do exactly what the developer The post AWS Nitro Sandboxes give AI agents a place to run appeared first on The New Stack .",
+      "published": "2026-11-27T19:16:41+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Chris J. Preimesberger",
+      "categories": [
+        "AI Agents",
+        "Containers",
+        "Security",
+        "Podcast",
+        "sponsor-amazon-web-services-aws",
+        "Sponsored",
+        "sponsored-podcast",
+        "Video"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "Houston, we have a networking problem: Why NTT thinks space computing is the final frontier",
+      "link": "https://thenewstack.io/ntt-space-computing-networking",
+      "summary": "After cloud computing comes space computing, obviously, right? There’s a neat irony here: Real-world clouds can interfere with optical satellite The post Houston, we have a networking problem: Why NTT thinks space computing is the final frontier appeared first on The New Stack .",
+      "published": "2026-11-27T17:00:00+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Adrian Bridgwater",
+      "categories": [
+        "AI",
+        "Emerging technologies",
+        "Networking",
+        "Science"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "Azure Weekly Update - 27th November 2026",
+      "link": "https://www.youtube.com/watch?v=2omuG1Exp1Q",
+      "summary": "Pretty quick update this week.\n\n🔎 Looking for content on a particular topic? Search the channel. If I have something it will be there!\n\n▬▬▬▬▬▬  C H A P T E R S ⏰  ▬▬▬▬▬▬\n00:00 - Introduction\n00:31 - New videos\n01:22 - ASR zonal DR for Ultra disks\n01:42 - Azure Functions Java 8, 11 and 17...",
+      "published": "2026-11-27T16:56:46+00:00",
+      "source": "John Savill",
+      "type": "video",
+      "author": "John Savill's Technical Training",
+      "categories": [],
+      "thumbnail": "https://i.ytimg.com/vi/2omuG1Exp1Q/mqdefault.jpg"
+    },
+    {
+      "title": "How to learn system design for FREE?",
+      "link": "https://www.youtube.com/watch?v=Inp59dikX6s",
+      "summary": "Join our Discord for Career Guidance:\nwww.youtube.com/abhishekveeramalla/join\n\nHow to learn system design?\n\nFree Course on the channel\n==============================\n- Free DevOps Playlist: https://www.youtube.com/playlist?list=PLdpzxOOAlwvIKMhk8WhzN1pYoJ1YU8Csa\n- AWS Zero to Hero Playlist:...",
+      "published": "2026-11-27T16:50:16+00:00",
+      "source": "Abhishek Veeramalla",
+      "type": "video",
+      "author": "Abhishek.Veeramalla",
+      "categories": [],
+      "thumbnail": "https://i.ytimg.com/vi/Inp59dikX6s/mqdefault.jpg"
+    },
+    {
+      "title": "Vercel’s CEO thinks the next big AI speedup won’t come from smarter models",
+      "link": "https://thenewstack.io/vercel-workflow-sdk-harness",
+      "summary": "Some of the biggest gains in AI performance over the past year have come from improvements to the harness, not The post Vercel’s CEO thinks the next big AI speedup won’t come from smarter models appeared first on The New Stack .",
+      "published": "2026-11-27T16:50:06+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Amanda Caswell",
+      "categories": [
+        "AI Agents",
+        "AI Infrastructure",
+        "Developer tools"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "A year from now, VMware wants AI troubleshooting your private cloud",
+      "link": "https://thenewstack.io/vmware-private-cloud-kubernetes",
+      "summary": "A developer who needs two containers to test a change or modification has a different problem from a platform engineer The post A year from now, VMware wants AI troubleshooting your private cloud appeared first on The New Stack .",
+      "published": "2026-11-27T16:07:11+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Chris J. Preimesberger",
+      "categories": [
+        "Containers",
+        "Kubernetes",
+        "Platform Engineering",
+        "Podcast",
+        "sponsor-broadcom",
+        "Sponsored",
+        "sponsored-podcast",
+        "Video"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "Same coding model, 10x the token speed. How did Cognition do it?",
+      "link": "https://thenewstack.io/cognition-swe21-coding-model",
+      "summary": "This week, Cognition announced SWE-2.1, its latest in-house coding model trained with reinforcement learning (RL) on Moonshot AI’s open-weight model, The post Same coding model, 10x the token speed. How did Cognition do it? appeared first on The New Stack .",
+      "published": "2026-11-27T16:05:59+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Ritoban Mukherjee",
+      "categories": [
+        "AI Models",
+        "Developer tools",
+        "Security"
+      ],
+      "thumbnail": ""
+    },
     {
       "title": "You Know Kubernetes. This Black Friday, Give It a GPU.",
       "link": "https://kodekloud.com/blog/kubernetes-gpu",
@@ -4345,152 +4453,6 @@
         "AI Agents",
         "AI Models",
         "Open Source"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "AWS Elastic Beanstalk for regulated workloads: Built for the next decade, not just the first deploy",
-      "link": "https://thenewstack.io/elastic-beanstalk-regulated-workloads",
-      "summary": "For more than a decade, the managed application platform industry has optimized around a compelling promise: get code running as The post AWS Elastic Beanstalk for regulated workloads: Built for the next decade, not just the first deploy appeared first on The New Stack .",
-      "published": "2026-10-29T14:00:00+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Sabari Sawant",
-      "categories": [
-        "Cloud Services",
-        "Compliance",
-        "Platform Engineering",
-        "sponsor-aws-marketplace",
-        "sponsored-post-contributed"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "“I don’t think the world needs a new GitHub”: What GitHub’s leaders really think about their new rivals",
-      "link": "https://thenewstack.io/github-agentic-infrastructure-rebuild",
-      "summary": "At its annual Universe ’26 conference in San Francisco this week, GitHub took to the question of the platform’s stability The post “I don’t think the world needs a new GitHub”: What GitHub’s leaders really think about their new rivals appeared first on The New Stack .",
-      "published": "2026-10-29T13:30:00+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Frederic Lardinois",
-      "categories": [
-        "AI",
-        "AI Infrastructure",
-        "Developer tools"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "Why Kubernetes platforms keep rebuilding a layer they could share",
-      "link": "https://thenewstack.io/kubernetes-resource-composition-layer",
-      "summary": "Ask a platform team what they built last year, and the list likely includes a Kubernetes controller that creates a The post Why Kubernetes platforms keep rebuilding a layer they could share appeared first on The New Stack .",
-      "published": "2026-10-29T13:00:00+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Adam Crowder",
-      "categories": [
-        "Cloud Native Ecosystem",
-        "Kubernetes",
-        "Platform Engineering",
-        "sponsor-cncf",
-        "sponsored-post-contributed"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "The 5 essential layers of AI agent sandboxing on Kubernetes",
-      "link": "https://thenewstack.io/ai-agent-sandboxing-kubernetes",
-      "summary": "An AI agent given autonomy to run code will inevitably run code no human has reviewed. It may install model-selected The post The 5 essential layers of AI agent sandboxing on Kubernetes appeared first on The New Stack .",
-      "published": "2026-10-29T12:00:00+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Mickey Boxell",
-      "categories": [
-        "AI Agents",
-        "Kubernetes",
-        "Security",
-        "sponsor-cncf",
-        "sponsored-post-contributed"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "“Urgency is an inherently subjective call”: Anthropic tells TNS how it grades Claude Duet",
-      "link": "https://thenewstack.io/claude-duet-agent-judgment",
-      "summary": "Anthropic built Claude Duet, an AI assistant that monitors your connected apps and works on tasks in the background, to The post “Urgency is an inherently subjective call”: Anthropic tells TNS how it grades Claude Duet appeared first on The New Stack .",
-      "published": "2026-10-29T11:00:00+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Amanda Caswell",
-      "categories": [
-        "AI Agents",
-        "Operations",
-        "Security"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "From Working Group to SIG Architecture: spotlight on AI Conformance",
-      "link": "https://kubernetes.io/blog/2026/10/29/sig-arch-ai-conformance-2026",
-      "summary": "In this SIG Architecture spotlight we talked with Janet Kuo (Google)\nand Yuan Tang (Red Hat) about the journey of AI Conformance in\nKubernetes, from the initial Working\nGroup to the\nintegration SIG Architecture as a subproject. Introductions Frederico Muñoz and Kirti Goyal (FK): Hi Janet, Yuan, and...",
-      "published": "2026-10-29T05:00:00+00:00",
-      "source": "Kubernetes Blog",
-      "type": "article",
-      "author": "",
-      "categories": [],
-      "thumbnail": ""
-    },
-    {
-      "title": "Volcano v1.16 Released: NamespaceQueue, fairshare, and a broader HyperNode ecosystem",
-      "link": "https://www.cncf.io/blog/2026/10/28/volcano-v1-16-released-namespacequeue-fairshare-and-a-broader-hypernode-ecosystem",
-      "summary": "Volcano v1.16.0 is available . v1.16.0 introduces NamespaceQueue and the fairshare plugin. Tenants can use hierarchical queues within their own namespaces to organize quotas and queue hierarchies within administrator-authorized resource pools. Fairshare brings historical resource consumption...",
-      "published": "2026-10-28T20:45:08+00:00",
-      "source": "CNCF Blog",
-      "type": "article",
-      "author": "Volcano Maintainers",
-      "categories": [
-        "Blog"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "Google just handed its rivals the keys to Android",
-      "link": "https://thenewstack.io/android-agents-build-debug",
-      "summary": "Google is giving coding agents like Anthropic’s Claude Code and OpenAI’s Codex deeper access to its Android development tools, including The post Google just handed its rivals the keys to Android appeared first on The New Stack .",
-      "published": "2026-10-28T17:43:09+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Amanda Caswell",
-      "categories": [
-        "AI"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "GitHub debuts Copilot Fusion, a new model selection & orchestration system that beats Claude Code for half the API cost",
-      "link": "https://thenewstack.io/github-copilot-fusion",
-      "summary": "GitHub has debuted GitHub Copilot Fusion, a new system that handles model selection and orchestration for coding tasks so developers The post GitHub debuts Copilot Fusion, a new model selection & orchestration system that beats Claude Code for half the API cost appeared first on The New Stack .",
-      "published": "2026-10-28T16:19:31+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Meredith Shubel",
-      "categories": [
-        "AI Models",
-        "Developer tools",
-        "Software Development"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "GitHub saw 7.4B commits in September, adding 4M CPU cores and 160 PB of storage to keep up",
-      "link": "https://thenewstack.io/github-7-4b-commits-september",
-      "summary": "GitHub is seeing unprecedented demand and is updating its core infrastructure to keep pace. In August, GitHub said it was The post GitHub saw 7.4B commits in September, adding 4M CPU cores and 160 PB of storage to keep up appeared first on The New Stack .",
-      "published": "2026-10-28T16:10:00+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Frederic Lardinois",
-      "categories": [
-        "AI"
       ],
       "thumbnail": ""
     }
