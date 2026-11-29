@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "generated_at": "2026-11-28T14:47:12.178706+00:00",
-    "total_items": 301,
+    "generated_at": "2026-11-29T14:47:32.047692+00:00",
+    "total_items": 296,
     "sources": [
       "AKS (Official)",
       "Abhishek Veeramalla",
@@ -19,6 +19,85 @@
     ]
   },
   "items": [
+    {
+      "title": "What to learn to become DevOps Engineer in 2027?",
+      "link": "https://www.youtube.com/watch?v=s_azMpVwf8U",
+      "summary": "Join our Discord for Career Guidance:\nwww.youtube.com/abhishekveeramalla/join\n\nDevOps in 2027 changes in exactly one way — and it takes only 10–15 extra days to learn. In this video I explain what's actually changing in the scope of DevOps engineering for 2027, the complete learning path in the...",
+      "published": "2026-11-29T14:14:15+00:00",
+      "source": "Abhishek Veeramalla",
+      "type": "video",
+      "author": "Abhishek.Veeramalla",
+      "categories": [],
+      "thumbnail": "https://i.ytimg.com/vi/s_azMpVwf8U/mqdefault.jpg"
+    },
+    {
+      "title": "CloudBolt wants to show which Kubernetes pods run up the GPU bill",
+      "link": "https://thenewstack.io/cloudbolt-gpu-cost-kubernetes",
+      "summary": "A cloud bill can tell you what you spent on GPUs. It’s less helpful when finance asks which workload drove The post CloudBolt wants to show which Kubernetes pods run up the GPU bill appeared first on The New Stack .",
+      "published": "2026-11-28T20:51:19+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Chris J. Preimesberger",
+      "categories": [
+        "AI",
+        "AI Infrastructure",
+        "FinOps",
+        "Kubecon Cloudnativecon NA 2026",
+        "Kubernetes",
+        "Podcast",
+        "Video"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "CISA adds a flaw to its exploited vulnerabilities list. How fast can you tell if you’re exposed?",
+      "link": "https://thenewstack.io/cisa-kev-vulnerability-exposure",
+      "summary": "One of the most important sources of vulnerability intelligence for security teams is CISA’s Known Exploited Vulnerabilities (KEV) Catalog. It’s The post CISA adds a flaw to its exploited vulnerabilities list. How fast can you tell if you’re exposed? appeared first on The New Stack .",
+      "published": "2026-11-28T17:00:00+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Berk Bucukoglu",
+      "categories": [
+        "Containers",
+        "Operations",
+        "Security",
+        "sponsor-rapidfort",
+        "sponsored-post-contributed"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "Shadow AI is not just a tech problem; it’s a people problem, too",
+      "link": "https://thenewstack.io/shadow-ai-employee-retention",
+      "summary": "Unsanctioned AI use is now a major cybersecurity and governance challenge for organizations. Last year, Gartner estimated that 69% of The post Shadow AI is not just a tech problem; it’s a people problem, too appeared first on The New Stack .",
+      "published": "2026-11-28T16:00:00+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Tracie Giles",
+      "categories": [
+        "AI Strategy",
+        "Security",
+        "Tech Culture",
+        "sponsor-pagerduty",
+        "sponsored-post-contributed"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "Andrej Karpathy let Claude Code run for 7 hours. It wrote 45,000 lines of code and skipped a few states.",
+      "link": "https://thenewstack.io/karpathy-claude-code-map",
+      "summary": "Andrej Karpathy asked Claude Code to populate a Civilization-style game map with real U.S. data. Seven hours and approximately 45,000 The post Andrej Karpathy let Claude Code run for 7 hours. It wrote 45,000 lines of code and skipped a few states. appeared first on The New Stack .",
+      "published": "2026-11-28T15:30:00+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Amanda Caswell",
+      "categories": [
+        "AI Agents",
+        "AI Engineering",
+        "Vibe Coding"
+      ],
+      "thumbnail": ""
+    },
     {
       "title": "AWS Nitro Sandboxes give AI agents a place to run",
       "link": "https://thenewstack.io/aws-nitro-sandboxes-agents",
@@ -4292,167 +4371,6 @@
         "AI Models",
         "Large Language Models",
         "Software Testing"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "What five P99 CONF talks reveal about database trade-offs",
-      "link": "https://thenewstack.io/p99-conf-database-tradeoffs",
-      "summary": "P99 CONF is a virtual conference on high-performance, low-latency applications. Its 2026 event ran October 21–22. Here, we cover five The post What five P99 CONF talks reveal about database trade-offs appeared first on The New Stack .",
-      "published": "2026-10-30T13:00:00+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Doug Sillars",
-      "categories": [
-        "Data",
-        "Databases",
-        "Storage",
-        "sponsor-scylladb",
-        "Sponsored",
-        "sponsored-post"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "DevOps Roadmap 2026: 11 Tools That Actually Matter",
-      "link": "https://www.youtube.com/watch?v=ONAszBZEFbI",
-      "summary": "DevOps roadmap 2026: the 11 tool categories that still matter when your team ships twice the code with AI, in the order you should learn them, plus 6 tools to stop learning. This is for DevOps and cloud engineers, freshers, and anyone switching into DevOps who wants to know what to learn...",
-      "published": "2026-10-30T03:25:37+00:00",
-      "source": "Piyush Sachdeva",
-      "type": "video",
-      "author": "Tech Tutorials with Piyush",
-      "categories": [],
-      "thumbnail": "https://i.ytimg.com/vi/ONAszBZEFbI/mqdefault.jpg"
-    },
-    {
-      "title": "KubeCon + CloudNativeCon NA 2026: End User TAB recommendations and tips",
-      "link": "https://www.cncf.io/blog/2026/10/29/kubecon-cloudnativecon-na-2026-end-user-tab-recommendations-and-tips",
-      "summary": "KubeCon + CloudNativeCon NA 2026 in Salt Lake City will bring the cloud native community together with projects, vendors and end users in what is one of the largest open source events. In this post, we...",
-      "published": "2026-10-30T00:43:04+00:00",
-      "source": "CNCF Blog",
-      "type": "article",
-      "author": "Ricardo Rocha, End User TAB",
-      "categories": [
-        "Blog"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "Sam Altman almost scrapped token pricing. Here’s why he backed off.",
-      "link": "https://thenewstack.io/openai-token-pricing-reversal",
-      "summary": "OpenAI considered dropping token-based pricing for its next model, letting developers submit a prompt and receive a price for the The post Sam Altman almost scrapped token pricing. Here’s why he backed off. appeared first on The New Stack .",
-      "published": "2026-10-29T22:19:18+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Amanda Caswell",
-      "categories": [
-        "AI Models",
-        "AI Strategy",
-        "FinOps"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "AWS’s Hydro team wants the compiler to catch coding agents’ mistakes",
-      "link": "https://thenewstack.io/ai-agents-compiler-guardrails",
-      "summary": "Earlier this month, the team behind Hydro developed a new way to check that a distributed system still works correctly The post AWS’s Hydro team wants the compiler to catch coding agents’ mistakes appeared first on The New Stack .",
-      "published": "2026-10-29T21:53:05+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Matthew Burns",
-      "categories": [
-        "AI Engineering",
-        "Rust",
-        "Software Testing",
-        "Podcast",
-        "sponsor-aws-marketplace",
-        "Sponsored",
-        "sponsored-podcast",
-        "sponsored-premium-event-coverage",
-        "Video"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "Microsoft’s new Copilot harness makes agents easy — until you want to switch",
-      "link": "https://thenewstack.io/microsoft-copilot-harness-foundry",
-      "summary": "Microsoft is opening up the GitHub Copilot agent harness to outside developers through Microsoft Foundry, bringing the same orchestration infrastructure The post Microsoft’s new Copilot harness makes agents easy — until you want to switch appeared first on The New Stack .",
-      "published": "2026-10-29T20:54:15+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Amanda Caswell",
-      "categories": [
-        "AI Agents",
-        "AI Infrastructure",
-        "Developer tools"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "The boundary problem in agentic AI is a platform problem",
-      "link": "https://www.cncf.io/blog/2026/10/29/the-boundary-problem-in-agentic-ai-is-a-platform-problem",
-      "summary": "An autonomous agent will do exactly what its tools let it do, and no more. This sounds like a constraint. In practice it is the whole risk, because the set of things an agent’s tools let...",
-      "published": "2026-10-29T18:11:50+00:00",
-      "source": "CNCF Blog",
-      "type": "article",
-      "author": "William Rizzo (Field CTO, Kairos Maintainer, CNCF Ambassador) and Francesco Beltramini (Field CTO)",
-      "categories": [
-        "Blog"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "How Can I Prove a Container Image Was Really Built by My Pipeline?",
-      "link": "https://kodekloud.com/blog/how-can-i-prove-a-container-image-was-really-built-by-my-pipeline",
-      "summary": "You can prove a container image was built by your pipeline when the pipeline signs it with its own identity and records how it was built. When someone asks you to prove that the image running in production was built by your CI pipeline, a tag that says 2.3",
-      "published": "2026-10-29T18:00:00+00:00",
-      "source": "KodeKloud",
-      "type": "article",
-      "author": "Pramodh Kumar M",
-      "categories": [
-        "Container Security",
-        "Sigstore",
-        "Cosign",
-        "Software Supply Chain",
-        "Image Signing",
-        "DevSecOps",
-        "Kubernetes Security"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "Why MCP servers should tell agents what to do next",
-      "link": "https://thenewstack.io/aws-mcp-agent-observability",
-      "summary": "Many MCP servers do one thing. An agent asks for data, and the server hands it back. AWS’s James Ward The post Why MCP servers should tell agents what to do next appeared first on The New Stack .",
-      "published": "2026-10-29T15:55:39+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Matthew Burns",
-      "categories": [
-        "AI Agents",
-        "Model Context Protocol",
-        "Observability",
-        "Podcast",
-        "sponsor-aws-marketplace",
-        "Sponsored",
-        "sponsored-podcast",
-        "sponsored-premium-event-coverage",
-        "Video"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "Mistral’s Large 4 open weights arrive with a 1-point coding lead over GLM-5.3: “There’s nothing you can’t do with this model that you can do with competitors.”",
-      "link": "https://thenewstack.io/mistral-chonk-coding-model",
-      "summary": "On Thursday, Mistral released the weights for its frontier open model, Mistral Large 4 (ML4), on Hugging Face.  Made available The post Mistral’s Large 4 open weights arrive with a 1-point coding lead over GLM-5.3: “There’s nothing you can’t do with this model that you can do with competitors.”...",
-      "published": "2026-10-29T14:49:44+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Meredith Shubel",
-      "categories": [
-        "AI Agents",
-        "AI Models",
-        "Open Source"
       ],
       "thumbnail": ""
     }
