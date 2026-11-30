@@ -1,9 +1,10 @@
 {
   "metadata": {
-    "generated_at": "2026-11-29T14:47:32.047692+00:00",
-    "total_items": 296,
+    "generated_at": "2026-11-30T17:52:46.527303+00:00",
+    "total_items": 292,
     "sources": [
       "AKS (Official)",
+      "AKS Newsletter",
       "Abhishek Veeramalla",
       "Apps on Azure",
       "CNCF Blog",
@@ -19,6 +20,125 @@
     ]
   },
   "items": [
+    {
+      "title": "AI Agent Zero to Hero - Free Playlist final video",
+      "link": "https://www.youtube.com/watch?v=KbXBnblrKVc",
+      "summary": "Create your FREE account:\nhttps://fandf.co/46pq5QJ\n\nThis is the finale of Building an AI Agent Zero to Hero using Google Cloud Gemini platform and Agents CLI.\nIn this video, we recap the entire journey - how a local demo agent (a model, a prompt, and a loop) became a production-ready Kubernetes...",
+      "published": "2026-11-30T17:19:08+00:00",
+      "source": "Abhishek Veeramalla",
+      "type": "video",
+      "author": "Abhishek.Veeramalla",
+      "categories": [],
+      "thumbnail": "https://i.ytimg.com/vi/KbXBnblrKVc/mqdefault.jpg"
+    },
+    {
+      "title": "The five checks that show what your AI agent carries into its next session",
+      "link": "https://thenewstack.io/five-ai-agent-memory-checks",
+      "summary": "When you build memory for an agent, useful instructions need to survive without carrying every past exchange into the next The post The five checks that show what your AI agent carries into its next session appeared first on The New Stack .",
+      "published": "2026-11-30T17:00:00+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Wojciech Pluta",
+      "categories": [
+        "AI Agents",
+        "AI Engineering",
+        "Databases",
+        "sponsor-oracle",
+        "sponsored-post-contributed"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "Your SBOM lists the crypto library. Where does your app actually use RSA?",
+      "link": "https://thenewstack.io/cbom-post-quantum-cryptography",
+      "summary": "Suppose you own a payments service and your security team asks where it still uses RSA for encryption. You pull The post Your SBOM lists the crypto library. Where does your app actually use RSA? appeared first on The New Stack .",
+      "published": "2026-11-30T16:00:00+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Manish Kapur",
+      "categories": [
+        "Compliance",
+        "Security",
+        "Software Development",
+        "sponsor-sonarsource",
+        "sponsored-post-contributed"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "GLM-5.4 vs. Claude Sonnet 5.5: Similar results on small jobs, paid for in time and tokens",
+      "link": "https://thenewstack.io/glm54-vs-sonnet55-coding",
+      "summary": "Z.ai makes a family of AI models called GLM, and it released the newest one, GLM-5.4, on November 23. Built The post GLM-5.4 vs. Claude Sonnet 5.5: Similar results on small jobs, paid for in time and tokens appeared first on The New Stack .",
+      "published": "2026-11-30T14:00:00+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Jessica Wachtel",
+      "categories": [
+        "AI Engineering",
+        "AI Models",
+        "Anthropic",
+        "Large Language Models"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "Leaving vSphere behind: Rebuilding a 2,500-VM test lab on KubeVirt with KubeVirtBMC",
+      "link": "https://www.cncf.io/blog/2026/11/30/leaving-vsphere-behind-rebuilding-a-2500-vm-test-lab-on-kubevirt-with-kubevirtbmc",
+      "summary": "One of KubeVirtBMC’s adopters rebuilt its 2,500-VM test lab on CNCF projects: Kubernetes as the platform, KubeVirt to run the VMs, and Metal3 to provision and manage them over IPMI, with cert-manager and Helm handling certificates...",
+      "published": "2026-11-30T12:30:00+00:00",
+      "source": "CNCF Blog",
+      "type": "article",
+      "author": "Anish Bista (CNCF Golden Kubestronaut), Yan Zhu and Zespre Chang (KubeVirtBMC Maintainers)",
+      "categories": [
+        "Blog"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "AZ-900 (Azure Fundamentals) Study Cram - 2027 Edition",
+      "link": "https://www.youtube.com/watch?v=ukzA54oxToc",
+      "summary": "Help for the preparation with your AZ-900 Azure Fundamentals exam!\n\n▬▬▬▬▬▬  C H A P T E R S ⏰  ▬▬▬▬▬▬\n00:00 - Introduction\n01:23 - What is cloud\n05:11 - Availability zones\n07:21 - Availability sets\n08:30 - Core cloud types of capability\n09:55 - Many types of Azure service\n11:49 - Consumption-based...",
+      "published": "2026-11-30T08:26:48+00:00",
+      "source": "John Savill",
+      "type": "video",
+      "author": "John Savill's Technical Training",
+      "categories": [],
+      "thumbnail": "https://i.ytimg.com/vi/ukzA54oxToc/mqdefault.jpg"
+    },
+    {
+      "title": "Three AI agents share one IAM role. Which one ran up the bill?",
+      "link": "https://thenewstack.io/attribute-aws-ai-spend",
+      "summary": "Since April, AWS has been able to charge Bedrock inference to an IAM user or role, so Cost Explorer can The post Three AI agents share one IAM role. Which one ran up the bill? appeared first on The New Stack .",
+      "published": "2026-11-29T16:00:00+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Zeen Rachidi",
+      "categories": [
+        "AI Agents",
+        "Cloud Services",
+        "FinOps",
+        "sponsor-env-zero",
+        "sponsored-post-contributed"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "Why giving AI agents more data can actually make them less reliable",
+      "link": "https://thenewstack.io/ai-agent-data-reliability",
+      "summary": "There’s a common assumption in agent design: If the model can read everything, give it everything. Load the wiki, the The post Why giving AI agents more data can actually make them less reliable appeared first on The New Stack .",
+      "published": "2026-11-29T15:00:00+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Bonnie Chase",
+      "categories": [
+        "AI Agents",
+        "AI Engineering",
+        "Data",
+        "sponsor-vespa-ai",
+        "sponsored-post-contributed"
+      ],
+      "thumbnail": ""
+    },
     {
       "title": "What to learn to become DevOps Engineer in 2027?",
       "link": "https://www.youtube.com/watch?v=s_azMpVwf8U",
@@ -96,6 +216,17 @@
         "AI Engineering",
         "Vibe Coding"
       ],
+      "thumbnail": ""
+    },
+    {
+      "title": "AKS Newsletter – November 2026",
+      "link": "https://aksnewsletter.com/2026/2026-11.html",
+      "summary": "164 curated items covering documentation updates, feature announcements, community blogs, and more.",
+      "published": "2026-11-28T00:00:00+00:00",
+      "source": "AKS Newsletter",
+      "type": "article",
+      "author": "",
+      "categories": [],
       "thumbnail": ""
     },
     {
@@ -4100,6 +4231,17 @@
       "thumbnail": "https://i.ytimg.com/vi/KaxQtUWDITU/mqdefault.jpg"
     },
     {
+      "title": "DevOps Roadmap 2026: 11 Tools That Actually Matter",
+      "link": "https://www.youtube.com/watch?v=ONAszBZEFbI",
+      "summary": "DevOps roadmap 2026: the 11 tool categories that still matter when your team ships twice the code with AI, in the order you should learn them, plus 6 tools to stop learning. This is for DevOps and cloud engineers, freshers, and anyone switching into DevOps who wants to know what to learn...",
+      "published": "2026-11-02T11:00:11+00:00",
+      "source": "Piyush Sachdeva",
+      "type": "video",
+      "author": "Tech Tutorials with Piyush",
+      "categories": [],
+      "thumbnail": "https://i.ytimg.com/vi/ONAszBZEFbI/mqdefault.jpg"
+    },
+    {
       "title": "Top 10 AI certifications for DevOps and Cloud Engineers",
       "link": "https://www.youtube.com/watch?v=JARRZkIcq8U",
       "summary": "Join our Discord for Career Guidance:\nwww.youtube.com/abhishekveeramalla/join\n\nFree Course on the channel\n==============================\n- Free DevOps Playlist: https://www.youtube.com/playlist?list=PLdpzxOOAlwvIKMhk8WhzN1pYoJ1YU8Csa\n- AWS Zero to Hero Playlist:...",
@@ -4156,223 +4298,6 @@
       "author": "Rawkode Academy",
       "categories": [],
       "thumbnail": "https://i.ytimg.com/vi/hpgBHtSgBUw/mqdefault.jpg"
-    },
-    {
-      "title": "The context problem: How Docusign built agents that understand the business behind contracts",
-      "link": "https://thenewstack.io/docusign-contract-ai-agents",
-      "summary": "Ask a general-purpose language model to summarize a contract, and it will probably do a reasonable job. Ask it to The post The context problem: How Docusign built agents that understand the business behind contracts appeared first on The New Stack .",
-      "published": "2026-10-31T16:13:35+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Carly Page",
-      "categories": [
-        "AI Agents",
-        "AI Engineering",
-        "Large Language Models",
-        "sponsor-docusign",
-        "Sponsored",
-        "sponsored-post"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "Five years after the fork, OpenSearch is slowly stepping out of AWS’s shadow",
-      "link": "https://thenewstack.io/opensearch-foundation-aws-elasticsearch",
-      "summary": "OpenSearch has come a long way since Amazon Web Services first announced the project back in January 2021, in response The post Five years after the fork, OpenSearch is slowly stepping out of AWS’s shadow appeared first on The New Stack .",
-      "published": "2026-10-31T16:02:34+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Paul Sawers",
-      "categories": [
-        "AI",
-        "AI Infrastructure",
-        "Data",
-        "Open Source"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "Developers ask AI which tool to use. Here’s how we track the answer.",
-      "link": "https://thenewstack.io/tracking-ai-tool-recommendations",
-      "summary": "We asked Claude “Which CMS platforms support MCP integration?” It searched the web and put Webflow in its first group, The post Developers ask AI which tool to use. Here’s how we track the answer. appeared first on The New Stack .",
-      "published": "2026-10-31T15:00:00+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Luke Stahl",
-      "categories": [
-        "AI Agents",
-        "Developer tools",
-        "Model Context Protocol (MCP)",
-        "sponsor-webflow",
-        "sponsored-post-contributed"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "Amazon CEO predicts 6 to 8 AI models will be ‘good enough’ for almost everything",
-      "link": "https://thenewstack.io/jassy-bedrock-multimodel-prediction",
-      "summary": "Amazon CEO Andy Jassy expects the frontier AI model race to produce several competitive models rather than a single winner, The post Amazon CEO predicts 6 to 8 AI models will be ‘good enough’ for almost everything appeared first on The New Stack .",
-      "published": "2026-10-31T14:30:00+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Amanda Caswell",
-      "categories": [
-        "AI Models",
-        "AI Strategy",
-        "Cloud Services"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "Shielding the patch gap: The exploit doesn’t wait for Patch Tuesday",
-      "link": "https://thenewstack.io/shielding-the-patch-gap",
-      "summary": "Four years after Log4Shell became one of the most consequential vulnerabilities in software history, vulnerable instances of the library are The post Shielding the patch gap: The exploit doesn’t wait for Patch Tuesday appeared first on The New Stack .",
-      "published": "2026-10-31T14:00:00+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Jeremy Colvin",
-      "categories": [
-        "Cloud Native Ecosystem",
-        "eBPF",
-        "Security",
-        "sponsor-cncf",
-        "sponsored-post-contributed"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "GPT-6.1 Terra vs. Claude Opus 5.5: Cheaper and faster in three tests at max effort",
-      "link": "https://thenewstack.io/gpt-6-1-terra-vs-claude-opus-5-5",
-      "summary": "OpenAI launched GPT-6.1 Terra on October 26, and included two direct comparisons with Opus 5.5 in its marketing materials. It The post GPT-6.1 Terra vs. Claude Opus 5.5: Cheaper and faster in three tests at max effort appeared first on The New Stack .",
-      "published": "2026-10-31T14:00:00+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Jessica Wachtel",
-      "categories": [
-        "AI Models",
-        "Anthropic",
-        "Large Language Models",
-        "Software Testing"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "Qwen3.8-27B on a $2 H100 Azure Spot VM: does it pay off?",
-      "link": "https://techcommunity.microsoft.com/t5/apps-on-azure-blog/qwen3-8-27b-on-a-2-h100-azure-spot-vm-does-it-pay-off/ba-p/4563387",
-      "summary": "For three hours on the morning of October 9, a single H100 in Azure served 1,434 requests to Qwen3.8-27B: 168.7 million input tokens in, 1.27 million output tokens out. At a public list price for this model that day ($0.425 per million input tokens, $0.085 per million cached input tokens and $2.55...",
-      "published": "2026-10-31T06:03:11+00:00",
-      "source": "Apps on Azure",
-      "type": "article",
-      "author": "Wuyi_Weng",
-      "categories": [],
-      "thumbnail": ""
-    },
-    {
-      "title": "Anthropic just removed one of Claude’s biggest usage limits — but not for everyone",
-      "link": "https://thenewstack.io/claude-ultra-session-limit",
-      "summary": "Claude Code users on Anthropic’s $200 plan will no longer face a rolling five-hour usage cap, provided their accounts are The post Anthropic just removed one of Claude’s biggest usage limits — but not for everyone appeared first on The New Stack .",
-      "published": "2026-10-30T20:14:04+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Amanda Caswell",
-      "categories": [
-        "AI Strategy",
-        "Developer tools",
-        "FinOps"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "Busy GPUs can hide slow AI inference on Kubernetes",
-      "link": "https://thenewstack.io/ai-inference-kubernetes-observability",
-      "summary": "A Kubernetes cluster can be healthy while the AI service running on it disappoints users. A model might return its The post Busy GPUs can hide slow AI inference on Kubernetes appeared first on The New Stack .",
-      "published": "2026-10-30T19:56:41+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Chris J. Preimesberger",
-      "categories": [
-        "AI Operations",
-        "Kubernetes",
-        "Observability",
-        "sponsor-hpe",
-        "Sponsored",
-        "sponsored-post"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "What worries Entire co-founder Thomas Dohmke about the future of tech?",
-      "link": "https://thenewstack.io/we-are-developers-tech-predictions",
-      "summary": "Former GitHub CEO Thomas Dohmke is taking on his old company. His startup, Entire, launched a GitHub alternative this week, The post What worries Entire co-founder Thomas Dohmke about the future of tech? appeared first on The New Stack .",
-      "published": "2026-10-30T19:37:46+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Nick Lucchesi",
-      "categories": [
-        "AI",
-        "Software Development",
-        "Tech Culture",
-        "WeAreDevelopers"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "Kubernetes just formed a workload conformance group. Here’s why it matters for AI teams.",
-      "link": "https://thenewstack.io/kubernetes-workload-conformance-ai",
-      "summary": "Welcome to the final edition of Road to KubeCon, where we track the Kubernetes and cloud-native ecosystem each week on The post Kubernetes just formed a workload conformance group. Here’s why it matters for AI teams. appeared first on The New Stack .",
-      "published": "2026-10-30T17:29:11+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Bill Doerrfeld",
-      "categories": [
-        "AI Infrastructure",
-        "Cloud Native Ecosystem",
-        "Kubecon Cloudnativecon NA 2026",
-        "Kubernetes",
-        "Road to KubeCon",
-        "sponsor-hpe",
-        "Sponsored",
-        "sponsored-post"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "Learn these to become Top 1 percent DevOps Engineer in 2027",
-      "link": "https://www.youtube.com/watch?v=n-M4LIKxt58",
-      "summary": "Join our Discord for Career Guidance:\nwww.youtube.com/abhishekveeramalla/join\n\nFree Course on the channel\n==============================\n- Free DevOps Playlist: https://www.youtube.com/playlist?list=PLdpzxOOAlwvIKMhk8WhzN1pYoJ1YU8Csa\n- AWS Zero to Hero Playlist:...",
-      "published": "2026-10-30T16:50:15+00:00",
-      "source": "Abhishek Veeramalla",
-      "type": "video",
-      "author": "Abhishek.Veeramalla",
-      "categories": [],
-      "thumbnail": "https://i.ytimg.com/vi/n-M4LIKxt58/mqdefault.jpg"
-    },
-    {
-      "title": "Azure Weekly Update - 30th October 2026 - Halloween Special",
-      "link": "https://www.youtube.com/watch?v=K0Ycx-7xKEo",
-      "summary": "A spooky selection of updates for this halloween special!\n\n🔎 Looking for content on a particular topic? Search the channel. If I have something it will be there!\n🤔  Due to the channel growth and number of people wanting help I no longer can answer or even read questions and they will just stay in...",
-      "published": "2026-10-30T15:27:01+00:00",
-      "source": "John Savill",
-      "type": "video",
-      "author": "John Savill's Technical Training",
-      "categories": [],
-      "thumbnail": "https://i.ytimg.com/vi/K0Ycx-7xKEo/mqdefault.jpg"
-    },
-    {
-      "title": "GPT-6.1 Terra vs. GPT-6 Astra: One sacrifices accuracy for lower cost and higher speed at high effort",
-      "link": "https://thenewstack.io/gpt-6-1-terra-vs-gpt-6-astra",
-      "summary": "OpenAI released GPT-6.1 Terra on October 26, marketing it as a cheap, fast model for high-volume everyday work, priced at The post GPT-6.1 Terra vs. GPT-6 Astra: One sacrifices accuracy for lower cost and higher speed at high effort appeared first on The New Stack .",
-      "published": "2026-10-30T14:59:35+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Jessica Wachtel",
-      "categories": [
-        "AI",
-        "AI Models",
-        "Large Language Models",
-        "Software Testing"
-      ],
-      "thumbnail": ""
     }
   ]
 }
