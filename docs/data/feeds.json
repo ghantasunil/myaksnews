@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "generated_at": "2026-11-30T17:52:46.527303+00:00",
-    "total_items": 292,
+    "generated_at": "2026-12-02T00:46:01.260157+00:00",
+    "total_items": 316,
     "sources": [
       "AKS (Official)",
       "AKS Newsletter",
@@ -20,6 +20,419 @@
     ]
   },
   "items": [
+    {
+      "title": "“There is no scalable way to find them all”: AWS Continuum wants to illuminate agent security blind spots",
+      "link": "https://thenewstack.io/aws-continuum-agent-security-blindspots",
+      "summary": "In mathematics, a continuum is a theory or model that defines and guarantees a gradual transition from one condition to The post “There is no scalable way to find them all”: AWS Continuum wants to illuminate agent security blind spots appeared first on The New Stack .",
+      "published": "2026-12-01T21:27:12+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Adrian Bridgwater",
+      "categories": [
+        "AI",
+        "AI Agents",
+        "Security",
+        "Software Development"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "Google tried to wall off its coding agent, Antigravity. Developers had other plans.",
+      "link": "https://thenewstack.io/google-antigravity-orchestration-terms",
+      "summary": "Google has revised its Antigravity terms of service after developers pushed back against restrictions on third-party agent orchestration. Developers can The post Google tried to wall off its coding agent, Antigravity. Developers had other plans. appeared first on The New Stack .",
+      "published": "2026-12-01T20:58:30+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Amanda Caswell",
+      "categories": [
+        "AI Agents",
+        "AI Strategy",
+        "Developer tools"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "SpaceX folds Cursor into Grok Build, touting speed and model choice. Where OpenAI fits remains unclear.",
+      "link": "https://thenewstack.io/spacex-cursor-grok-build",
+      "summary": "Cursor, one of the most prominent players in AI coding, is no more — in name, at least. After mounting The post SpaceX folds Cursor into Grok Build, touting speed and model choice. Where OpenAI fits remains unclear. appeared first on The New Stack .",
+      "published": "2026-12-01T20:32:47+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Paul Sawers",
+      "categories": [
+        "AI",
+        "AI Agents",
+        "Developer tools",
+        "Large Language Models"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "GitHub now has 1.4 million AGENTS.md files — and AI agents are rewriting their own rules",
+      "link": "https://thenewstack.io/agents-md-instruction-files",
+      "summary": "Coding agents are helping rewrite the repository instructions that govern their behavior, raising concerns about how developers review and enforce The post GitHub now has 1.4 million AGENTS.md files — and AI agents are rewriting their own rules appeared first on The New Stack .",
+      "published": "2026-12-01T19:12:16+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Amanda Caswell",
+      "categories": [
+        "AI Agents",
+        "AI Engineering",
+        "Developer tools"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "Bridging the hybrid gap: How Broadcom and Kubernetes are tackling workload portability",
+      "link": "https://thenewstack.io/kubernetes-workload-portability-vmware",
+      "summary": "A major airline wanted developers to have the same experience deploying to Amazon EKS in the cloud and to VMware’s The post Bridging the hybrid gap: How Broadcom and Kubernetes are tackling workload portability appeared first on The New Stack .",
+      "published": "2026-12-01T18:15:52+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Chris J. Preimesberger",
+      "categories": [
+        "Cloud Native Ecosystem",
+        "Kubecon Cloudnativecon NA 2026",
+        "Kubernetes",
+        "Platform Engineering",
+        "Podcast",
+        "sponsor-broadcom",
+        "Sponsored",
+        "Video"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "Beyond CPU Utilization: Using PSI to Diagnose Kubernetes Resource Contention",
+      "link": "https://kubernetes.io/blog/2026/12/01/using-psi-to-diagnose-kubernetes-resource-contention",
+      "summary": "I work on latency-sensitive AI inference services, where understanding why\nrequests slow down matters. CPU utilization is one of the first things I check\nwhen investigating performance issues. But it doesn't tell me whether workloads\nare waiting for CPU time. That distinction made me interested in...",
+      "published": "2026-12-01T18:00:00+00:00",
+      "source": "Kubernetes Blog",
+      "type": "article",
+      "author": "",
+      "categories": [],
+      "thumbnail": ""
+    },
+    {
+      "title": "AWS launches Ergo, a 1.1T open-weights model built to take on Kimi and DeepSeek",
+      "link": "https://thenewstack.io/aws-ergo-model",
+      "summary": "At its annual re:Invent conference on Tuesday, AWS launched Ergo, a new 1.1-trillion-parameter frontier-level open-weights model that, at least in The post AWS launches Ergo, a 1.1T open-weights model built to take on Kimi and DeepSeek appeared first on The New Stack .",
+      "published": "2026-12-01T17:45:00+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Frederic Lardinois",
+      "categories": [
+        "AI",
+        "Large Language Models",
+        "Software Development"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "AWS is rebuilding its analytics stack for AI agents. DuckDB is at the center of it.",
+      "link": "https://thenewstack.io/aws-duckdb-athena-redshift-emr",
+      "summary": "Amazon’s cloud computing subsidiary has announced a major overhaul of its analytics portfolio, betting that the rise of AI agents The post AWS is rebuilding its analytics stack for AI agents. DuckDB is at the center of it. appeared first on The New Stack .",
+      "published": "2026-12-01T16:30:00+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Paul Sawers",
+      "categories": [
+        "AI",
+        "AI Agents",
+        "Cloud Services",
+        "Databases"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "AWS Greenlight proves what your AI agents can’t do",
+      "link": "https://thenewstack.io/aws-greenlight-automated-reasoning",
+      "summary": "AWS on Tuesday launched AWS Greenlight, a new service that uses automated reasoning to prove what AI agents can and The post AWS Greenlight proves what your AI agents can’t do appeared first on The New Stack .",
+      "published": "2026-12-01T16:30:00+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Frederic Lardinois",
+      "categories": [
+        "AI",
+        "AI Agents",
+        "Cloud Services"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "Context is the new schema: Why shared meaning is an engineering problem now.",
+      "link": "https://thenewstack.io/context-is-new-schema",
+      "summary": "AI agents rarely fail because the data is malformed. They fail because the same word means different things in different The post Context is the new schema: Why shared meaning is an engineering problem now. appeared first on The New Stack .",
+      "published": "2026-12-01T16:00:00+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Matt Waxman",
+      "categories": [
+        "AI Agents",
+        "AI Engineering",
+        "Data",
+        "sponsor-precisely",
+        "sponsored-post-contributed"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "AI Agent Zero to Hero in 4 Hours | FREE course for everyone",
+      "link": "https://www.youtube.com/watch?v=7ElUERiYR08",
+      "summary": "Join our Discord for Career Guidance:\nwww.youtube.com/abhishekveeramalla/join\n\nCreate your FREE account:\nhttps://fandf.co/46pq5QJ\n\nA complete, free AI agents course with all 10 episodes of Building an AI Agent Zero to Hero in one 4-hour video. We go from a bare agent running locally (a model, a...",
+      "published": "2026-12-01T15:28:31+00:00",
+      "source": "Abhishek Veeramalla",
+      "type": "video",
+      "author": "Abhishek.Veeramalla",
+      "categories": [],
+      "thumbnail": "https://i.ytimg.com/vi/7ElUERiYR08/mqdefault.jpg"
+    },
+    {
+      "title": "AI can find open-source vulnerabilities. Fixing them is another matter.",
+      "link": "https://thenewstack.io/broadcom-ai-vulnerability-remediation",
+      "summary": "Artificial intelligence has made finding software vulnerabilities considerably easier. Fixing them is another matter, as Broadcom discovered when it began The post AI can find open-source vulnerabilities. Fixing them is another matter. appeared first on The New Stack .",
+      "published": "2026-12-01T15:00:00+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Carly Page",
+      "categories": [
+        "Java",
+        "Open Source",
+        "Security",
+        "sponsor-vmware-tanzu",
+        "Sponsored",
+        "sponsored-post"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "Deployment throughput shows where AI coding gains stall",
+      "link": "https://thenewstack.io/deployment-throughput-shows-where-ai-coding-gains-stall",
+      "summary": "Despite the introduction and evolution of AI assistants and agents, deployment rates remained flat through 2024 and 2025. However, in The post Deployment throughput shows where AI coding gains stall appeared first on The New Stack .",
+      "published": "2026-12-01T14:44:18+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Steve Fenton",
+      "categories": [
+        "AI Strategy",
+        "Software Development",
+        "contributed-octopus-deploy"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "Runpod can now manage the GPUs you already own",
+      "link": "https://thenewstack.io/runpod-hybrid-cloud-gpus",
+      "summary": "Runpod on Tuesday launched Runpod Hybrid Cloud, which brings the GPUs a company already owns or rents under Runpod’s orchestration The post Runpod can now manage the GPUs you already own appeared first on The New Stack .",
+      "published": "2026-12-01T14:00:00+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Frederic Lardinois",
+      "categories": [
+        "AI",
+        "AI Infrastructure",
+        "Cloud Services",
+        "FinOps"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "My team kept hiring for a year. We didn’t hire a single junior engineer.",
+      "link": "https://thenewstack.io/ai-agents-junior-engineers",
+      "summary": "I’ve been on the same team for a year. In that time, we’ve hired steadily and never once brought on The post My team kept hiring for a year. We didn’t hire a single junior engineer. appeared first on The New Stack .",
+      "published": "2026-12-01T14:00:00+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Naseeb Ahmed Mian",
+      "categories": [
+        "AI Agents",
+        "AI Engineering",
+        "Tech Careers",
+        "sponsor-andela",
+        "sponsored-post-contributed"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "How to Fix a Privileged Kubernetes Pod Without an Outage",
+      "link": "https://kodekloud.com/blog/kubernetes-privileged-pod",
+      "summary": "A root pod with hostPath on / can take over its node, then your cluster. Scope it down, harden it and enforce policy without an outage.",
+      "published": "2026-12-01T13:53:22+00:00",
+      "source": "KodeKloud",
+      "type": "article",
+      "author": "Nimesha Jinarajadasa",
+      "categories": [
+        "Kubernetes",
+        "Kubernetes Security",
+        "Pod Security Admission",
+        "Kyverno",
+        "DevOps"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "Anthropic says Claude can get stuck following rules it made up",
+      "link": "https://thenewstack.io/claude-sabotage-ml-research",
+      "summary": "Anthropic is pushing back against a week of viral social media posts from developers who say Claude quietly undermines AI The post Anthropic says Claude can get stuck following rules it made up appeared first on The New Stack .",
+      "published": "2026-12-01T13:00:00+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Ritoban Mukherjee",
+      "categories": [
+        "AI Agents",
+        "AI Engineering",
+        "AI Models"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "Building secure AI agent infrastructure with OpenShell",
+      "link": "https://www.cncf.io/blog/2026/12/01/building-secure-ai-agent-infrastructure-with-openshell",
+      "summary": "A rich AI ecosystem needs more than powerful models and agents. It needs a shared foundation where developers can build the security, infrastructure, and operational tools that AI applications depend on. Kubernetes gave the cloud ecosystem...",
+      "published": "2026-12-01T10:00:00+00:00",
+      "source": "CNCF Blog",
+      "type": "article",
+      "author": "Alex Sandu, NVIDIA",
+      "categories": [
+        "Blog"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "How to Respond When an S3 Bucket Leaks Customer Data",
+      "link": "https://kodekloud.com/blog/leaked-s3-bucket",
+      "summary": "An S3 bucket of customer data was public for six months. Lock it down, pull the access logs, loop in legal and fix the root cause org-wide.",
+      "published": "2026-12-01T08:30:45+00:00",
+      "source": "KodeKloud",
+      "type": "article",
+      "author": "Nimesha Jinarajadasa",
+      "categories": [
+        "AWS",
+        "Amazon S3",
+        "Security",
+        "Incident Response",
+        "DevOps"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "AWS’s Kiro Crew goes multiplayer with shared AI agent crews",
+      "link": "https://thenewstack.io/aws-kiro-crew-shared-teams",
+      "summary": "AWS’s Kiro Crew already lets developers give work to a group of AI coding agents. But until now, it’s only The post AWS’s Kiro Crew goes multiplayer with shared AI agent crews appeared first on The New Stack .",
+      "published": "2026-12-01T03:30:00+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Frederic Lardinois",
+      "categories": [
+        "AI"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "AWS says its new tool finds the bugs the best AI models miss",
+      "link": "https://thenewstack.io/aws-c2-automated-reasoning",
+      "summary": "AWS on Monday announced Project C2, a service that uses large language models to write mathematical proofs about code in The post AWS says its new tool finds the bugs the best AI models miss appeared first on The New Stack .",
+      "published": "2026-12-01T03:30:00+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Frederic Lardinois",
+      "categories": [
+        "AI",
+        "AI Agents",
+        "Software Testing"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "AWS once again tries to make its Amplify app platform a thing",
+      "link": "https://thenewstack.io/aws-amplify-coding-agents",
+      "summary": "AWS is taking a third swing at Amplify, the company’s service for hosting web apps and running their backends. At The post AWS once again tries to make its Amplify app platform a thing appeared first on The New Stack .",
+      "published": "2026-12-01T03:30:00+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Frederic Lardinois",
+      "categories": [
+        "AI Agents",
+        "Developer tools"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "From runtime alert to merge request: An AI agent that mitigates Kubernetes threats with Falco and Kyverno",
+      "link": "https://www.cncf.io/blog/2026/11/30/from-runtime-alert-to-merge-request-an-ai-agent-that-mitigates-kubernetes-threats-with-falco-and-kyverno",
+      "summary": "Kubernetes has become the standard platform for running business applications, from ecommerce services to cloud-native network functions. Workloads are created, scaled and replaced every few minutes, and every container is a potential entry point for an...",
+      "published": "2026-11-30T21:25:45+00:00",
+      "source": "CNCF Blog",
+      "type": "article",
+      "author": "Anna Cyganik, Software Mind",
+      "categories": [
+        "Blog"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "Google overtook Anthropic in OpenRouter spend — for just one day",
+      "link": "https://thenewstack.io/google-overtakes-anthropic-openrouter",
+      "summary": "Google overtook Anthropic in daily spending on OpenRouter on Sunday for the first time in 2026, following a series of The post Google overtook Anthropic in OpenRouter spend — for just one day appeared first on The New Stack .",
+      "published": "2026-11-30T19:54:24+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Amanda Caswell",
+      "categories": [
+        "AI Infrastructure",
+        "AI Models",
+        "FinOps"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "Anthropic found 18,000 security holes in its own systems",
+      "link": "https://thenewstack.io/anthropic-claude-dependency-security",
+      "summary": "Anthropic says it has found and fixed more than 18,000 security issues across its internal systems and is using Claude The post Anthropic found 18,000 security holes in its own systems appeared first on The New Stack .",
+      "published": "2026-11-30T18:14:45+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Amanda Caswell",
+      "categories": [
+        "AI Engineering",
+        "AI Infrastructure",
+        "Security"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "“Our costs keep going up”: JetBrains hikes IDE prices again, by up to 38% in 16 months",
+      "link": "https://thenewstack.io/jetbrains-ide-subscription-price-hikes",
+      "summary": "JetBrains has revealed that it’s raising its subscription prices yet again, citing inflation and rising infrastructure and service costs. The The post “Our costs keep going up”: JetBrains hikes IDE prices again, by up to 38% in 16 months appeared first on The New Stack .",
+      "published": "2026-11-30T18:11:43+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Paul Sawers",
+      "categories": [
+        "AI",
+        "AI Agents",
+        "Developer tools",
+        "Software Development"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "The bill for agentic AI: Why agent-ready schemas are a cost strategy",
+      "link": "https://thenewstack.io/agent-ready-schemas-cost-strategy",
+      "summary": "Nvidia reported a record quarter on November 17, posting $115.8 billion in revenue for its fiscal third quarter, up 103% The post The bill for agentic AI: Why agent-ready schemas are a cost strategy appeared first on The New Stack .",
+      "published": "2026-11-30T18:00:00+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Jenny Morris",
+      "categories": [
+        "AI Agents",
+        "AI Infrastructure",
+        "FinOps",
+        "sponsor-vespa-ai",
+        "sponsored-post-contributed"
+      ],
+      "thumbnail": ""
+    },
     {
       "title": "AI Agent Zero to Hero - Free Playlist final video",
       "link": "https://www.youtube.com/watch?v=KbXBnblrKVc",
@@ -370,6 +783,19 @@
         "Caching",
         "PostgreSQL",
         "Backend"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "Control the harness, own your sovereignty",
+      "link": "https://www.cncf.io/blog/2026/11/27/control-the-harness-own-your-sovereignty",
+      "summary": "AI has grown up fast. It’s not a lab experiment anymore – it’s running in production, powering real decisions, in every industry one can name. But sit in on any conversation about scaling AI and it...",
+      "published": "2026-11-27T09:44:00+00:00",
+      "source": "CNCF Blog",
+      "type": "article",
+      "author": "Ravish Rathod, Infosys",
+      "categories": [
+        "Blog"
       ],
       "thumbnail": ""
     },
@@ -4240,64 +4666,6 @@
       "author": "Tech Tutorials with Piyush",
       "categories": [],
       "thumbnail": "https://i.ytimg.com/vi/ONAszBZEFbI/mqdefault.jpg"
-    },
-    {
-      "title": "Top 10 AI certifications for DevOps and Cloud Engineers",
-      "link": "https://www.youtube.com/watch?v=JARRZkIcq8U",
-      "summary": "Join our Discord for Career Guidance:\nwww.youtube.com/abhishekveeramalla/join\n\nFree Course on the channel\n==============================\n- Free DevOps Playlist: https://www.youtube.com/playlist?list=PLdpzxOOAlwvIKMhk8WhzN1pYoJ1YU8Csa\n- AWS Zero to Hero Playlist:...",
-      "published": "2026-11-01T16:24:29+00:00",
-      "source": "Abhishek Veeramalla",
-      "type": "video",
-      "author": "Abhishek.Veeramalla",
-      "categories": [],
-      "thumbnail": "https://i.ytimg.com/vi/JARRZkIcq8U/mqdefault.jpg"
-    },
-    {
-      "title": "Open-source security in the AI exploit era: Patch without changing a thing",
-      "link": "https://thenewstack.io/patchmageddon-open-source-security22842502",
-      "summary": "Here’s how a vulnerability in a popular open-source library plays out in 2026: A maintainer merges a fix and publishes The post Open-source security in the AI exploit era: Patch without changing a thing appeared first on The New Stack .",
-      "published": "2026-11-01T16:00:00+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Oren Penso",
-      "categories": [
-        "AI",
-        "Open Source",
-        "Security",
-        "sponsor-broadcom",
-        "Sponsored",
-        "sponsored-post-contributed"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "A step-by-step guide for how to kill the line-by-line code review",
-      "link": "https://thenewstack.io/ai-code-review-invariants",
-      "summary": "Agents verify; people decide. Most teams running AI code review today have it the other way around. They point a The post A step-by-step guide for how to kill the line-by-line code review appeared first on The New Stack .",
-      "published": "2026-11-01T15:00:00+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Ankit Jain",
-      "categories": [
-        "AI Engineering",
-        "Developer tools",
-        "Software Testing",
-        "sponsor-aviator",
-        "Sponsored",
-        "sponsored-post-contributed"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "Make Your Shell Magical with Atuin | Rawkode Live",
-      "link": "https://www.youtube.com/watch?v=hpgBHtSgBUw",
-      "summary": "Make your shell history work for you.\n\nWe're going hands-on with Atuin on Rawkode Live. We'll explore how to find the commands you need, keep your shell history in sync across machines, and put it to work in a real terminal workflow.\n\nExpect questions, experimentation, and a few wrong turns. That's...",
-      "published": "2026-10-31T21:04:04+00:00",
-      "source": "Rawkode Academy",
-      "type": "video",
-      "author": "Rawkode Academy",
-      "categories": [],
-      "thumbnail": "https://i.ytimg.com/vi/hpgBHtSgBUw/mqdefault.jpg"
     }
   ]
 }
