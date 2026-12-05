@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "generated_at": "2026-12-04T06:36:32.699599+00:00",
-    "total_items": 330,
+    "generated_at": "2026-12-05T14:56:34.408741+00:00",
+    "total_items": 327,
     "sources": [
       "AKS (Official)",
       "AKS Newsletter",
@@ -20,6 +20,164 @@
     ]
   },
   "items": [
+    {
+      "title": "What keeps CTOs up at night? An AI agent’s next move.",
+      "link": "https://thenewstack.io/kubernetes-ai-agent-approvals",
+      "summary": "The Kubernetes dashboard is green. The customer record is gone. For a CTO running AI agents in production, the question The post What keeps CTOs up at night? An AI agent’s next move. appeared first on The New Stack .",
+      "published": "2026-12-04T21:36:13+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Chris J. Preimesberger",
+      "categories": [
+        "AI Agents",
+        "Kubecon Cloudnativecon NA 2026",
+        "Kubernetes",
+        "Platform Engineering",
+        "Podcast",
+        "sponsor-nutanix",
+        "Sponsored",
+        "Video"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "Ghostty’s creator built a terminal that keeps AI coding agents running after you disconnect",
+      "link": "https://thenewstack.io/rex-terminal-coding-agents",
+      "summary": "Superlogical, whose founders include HashiCorp co-founder and Ghostty creator Mitchell Hashimoto, opened Rex to the public on Thursday after two The post Ghostty’s creator built a terminal that keeps AI coding agents running after you disconnect appeared first on The New Stack .",
+      "published": "2026-12-04T20:28:55+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Amanda Caswell",
+      "categories": [
+        "AI",
+        "AI Agents",
+        "AI Infrastructure",
+        "Developer tools"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "AI-driven development: How resilience and speed go hand-in-hand",
+      "link": "https://thenewstack.io/ai-development-speed-resilience",
+      "summary": "Developers began by using AI coding tools to complete individual tasks. Now those tools can write entire modules and services The post AI-driven development: How resilience and speed go hand-in-hand appeared first on The New Stack .",
+      "published": "2026-12-04T18:49:52+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Daniel Afonso",
+      "categories": [
+        "AI Engineering",
+        "Operations",
+        "Software Development",
+        "sponsor-pagerduty",
+        "sponsored-post-contributed"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "Harvard studied 445 million work events. AI sped up coding, but not shipping.",
+      "link": "https://thenewstack.io/ai-coding-delivery-gap",
+      "summary": "It’s the best time in history to create code. AI models are more intelligent than ever, coding harnesses are maturing, The post Harvard studied 445 million work events. AI sped up coding, but not shipping. appeared first on The New Stack .",
+      "published": "2026-12-04T14:48:37+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Alex Wilhelm",
+      "categories": [
+        "AI Engineering",
+        "CI/CD",
+        "DevOps",
+        "Platform Engineering",
+        "sponsor-octopus-deploy",
+        "Sponsored",
+        "sponsored-webinar"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "Claude Code will now summarize your session at 400K tokens instead of 1M",
+      "link": "https://thenewstack.io/claude-code-400k-autocompact",
+      "summary": "Claude Code now auto-compacts long sessions at 400K tokens instead of 1M. Anthropic believes this will help longer sessions but lets you switch back. The post Claude Code will now summarize your session at 400K tokens instead of 1M appeared first on The New Stack .",
+      "published": "2026-12-04T14:37:36+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Ritoban Mukherjee",
+      "categories": [
+        "AI Agents",
+        "Anthropic",
+        "Developer tools"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "Alibaba’s open-weight Qwen4 model is the smartest in its size class, but burns way more tokens",
+      "link": "https://thenewstack.io/alibaba-qwen4-open-weights",
+      "summary": "As promised, Alibaba has launched the first open-weight model in its Qwen4 family, with a focus on enabling AI agents The post Alibaba’s open-weight Qwen4 model is the smartest in its size class, but burns way more tokens appeared first on The New Stack .",
+      "published": "2026-12-04T14:01:44+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Paul Sawers",
+      "categories": [
+        "AI",
+        "AI Models",
+        "Large Language Models",
+        "Open Source"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "Google just gave Antigravity a voice. Here’s why developers will now talk to their codebase.",
+      "link": "https://thenewstack.io/gemini-live-voice-coding",
+      "summary": "Google’s Gemini Audio Team announced Gemini 4 Live and Gemini 4 Live Translate on Wednesday. The technology is designed to The post Google just gave Antigravity a voice. Here’s why developers will now talk to their codebase. appeared first on The New Stack .",
+      "published": "2026-12-04T13:59:21+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Adrian Bridgwater",
+      "categories": [
+        "AI Agents",
+        "AI Models",
+        "Developer tools"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "CRI-O ended support for container-level restore",
+      "link": "https://www.cncf.io/blog/2026/12/04/cri-o-ended-support-for-container-level-restore",
+      "summary": "TL;DR Background: Checkpoint and restore in CRI-O CRI-O is a container runtime that Kubernetes uses to run containers on each node. Normally, starting a container launches its application from the beginning. With container-level restore enabled, CRI-O...",
+      "published": "2026-12-04T12:30:00+00:00",
+      "source": "CNCF Blog",
+      "type": "article",
+      "author": "Ayato Tokubi (CRI-O Maintainer)",
+      "categories": [
+        "Blog"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "AWS open-sources Strands Stash so Claude Code and Codex can pull context from a single folder",
+      "link": "https://thenewstack.io/aws-strands-stash-context",
+      "summary": "An AI agent might need just a handful of lines from a document or database to complete a task, yet The post AWS open-sources Strands Stash so Claude Code and Codex can pull context from a single folder appeared first on The New Stack .",
+      "published": "2026-12-04T10:49:08+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Paul Sawers",
+      "categories": [
+        "AI",
+        "AI Agents",
+        "AI Engineering",
+        "Open Source"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "Azure Weekly Update - 4th December 2026",
+      "link": "https://www.youtube.com/watch?v=H48lWXcFkHg",
+      "summary": "Quick update from Mexico City!\n\n🔎 Looking for content on a particular topic? Search the channel. If I have something it will be there!\n\n▬▬▬▬▬▬  C H A P T E R S ⏰  ▬▬▬▬▬▬\n0:00 - Introduction\n0:22 - New videos\n1:11 - Azure Virtual network routing appliance shared capacity \n2:10 - Azure File Sync new...",
+      "published": "2026-12-04T09:03:55+00:00",
+      "source": "John Savill",
+      "type": "video",
+      "author": "John Savill's Technical Training",
+      "categories": [],
+      "thumbnail": "https://i.ytimg.com/vi/H48lWXcFkHg/mqdefault.jpg"
+    },
     {
       "title": "How to Find the Top 5xx URLs in an Nginx Log with awk",
       "link": "https://kodekloud.com/blog/awk-nginx-access-log",
@@ -4699,198 +4857,6 @@
         "sponsored-post-contributed"
       ],
       "thumbnail": ""
-    },
-    {
-      "title": "From open beta to global GA: What Docusign learned by bringing contract AI workflows to agents",
-      "link": "https://thenewstack.io/docusign-mcp-server-agents",
-      "summary": "Connecting an AI agent to enterprise software is relatively easy. Making sure it can find the right information, carry out The post From open beta to global GA: What Docusign learned by bringing contract AI workflows to agents appeared first on The New Stack .",
-      "published": "2026-11-05T14:50:21+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Carly Page",
-      "categories": [
-        "AI Agents",
-        "Model Context Protocol (MCP)",
-        "Security",
-        "sponsor-docusign",
-        "Sponsored",
-        "sponsored-post"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "How the new streamhouse architecture solves agentic AI’s data problem",
-      "link": "https://thenewstack.io/streamhouse-architecture-ai-agents",
-      "summary": "AI agents are moving from answering questions to taking action, and to do that effectively, they need to know the The post How the new streamhouse architecture solves agentic AI’s data problem appeared first on The New Stack .",
-      "published": "2026-11-05T14:30:00+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Andrew Sellers",
-      "categories": [
-        "AI Agents",
-        "Data",
-        "Data Streaming",
-        "sponsor-confluent",
-        "sponsored-post-contributed"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "This platform changed Observability forever | Zero configuration",
-      "link": "https://www.youtube.com/watch?v=VQlcKr692-U",
-      "summary": "🔗 Get started for FREE:\nhttps://www.dash0.com/?utm_source=abhishekveeramalla&utm_medium=cpc&utm_campaign=CreatorProgram&utm_content=v1\n\nSet up full observability for a multi-microservice Kubernetes app in minutes — no manual instrumentation, no collector plumbing, no code changes. In this video I...",
-      "published": "2026-11-05T14:13:30+00:00",
-      "source": "Abhishek Veeramalla",
-      "type": "video",
-      "author": "Abhishek.Veeramalla",
-      "categories": [],
-      "thumbnail": "https://i.ytimg.com/vi/VQlcKr692-U/mqdefault.jpg"
-    },
-    {
-      "title": "Postgres and ClickHouse can share tables. EnterpriseDB wants one set of rules to govern them.",
-      "link": "https://thenewstack.io/edb-altinity-postgres-clickhouse",
-      "summary": "If you have built anything that needs both a system of record and fast analytics, you know the shape of The post Postgres and ClickHouse can share tables. EnterpriseDB wants one set of rules to govern them. appeared first on The New Stack .",
-      "published": "2026-11-05T14:00:00+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Max Romanenko",
-      "categories": [
-        "AI Agents",
-        "Data",
-        "Databases",
-        "sponsor-enterprisedb",
-        "Sponsored",
-        "sponsored-post"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "Dropbox ditched AWS S3 for its own in-house system. Now it’s buying Tigris to sell S3-compatible storage to AI developers.",
-      "link": "https://thenewstack.io/dropbox-acquires-tigris-s3-alternative",
-      "summary": "Dropbox is entering the AI infrastructure space in a big way, announcing plans on Thursday to acquire Tigris, a startup The post Dropbox ditched AWS S3 for its own in-house system. Now it’s buying Tigris to sell S3-compatible storage to AI developers. appeared first on The New Stack .",
-      "published": "2026-11-05T14:00:00+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Paul Sawers",
-      "categories": [
-        "AI",
-        "AI Infrastructure",
-        "Cloud Services",
-        "Storage"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "kpt v1.0.0 is released",
-      "link": "https://www.cncf.io/blog/2026/11/05/kpt-v1-0-0-is-released",
-      "summary": "After many years and much development, the kpt community has released v1.0.0 of the kpt toolchain. This is a big step in maturing the kpt project after having it in pre-release status for several years. In...",
-      "published": "2026-11-05T12:00:00+00:00",
-      "source": "CNCF Blog",
-      "type": "article",
-      "author": "epower",
-      "categories": [
-        "Blog"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "Anthropic found a way to prove which AI model answered you — but there’s a costly catch",
-      "link": "https://thenewstack.io/anthropic-flashprove-model-verification",
-      "summary": "Developers using AI APIs have little way of knowing whether the model answering their requests is actually the one they’re The post Anthropic found a way to prove which AI model answered you — but there’s a costly catch appeared first on The New Stack .",
-      "published": "2026-11-04T22:50:18+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Amanda Caswell",
-      "categories": [
-        "AI Models",
-        "Open Source",
-        "Security"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "Render just removed its AI sandbox time limit — and Vercel still has a 24-hour cap",
-      "link": "https://thenewstack.io/render-vercel-ai-sandboxes",
-      "summary": "Render is taking on Vercel with AI sandboxes that can run indefinitely, along with new tools for managing long-running agent The post Render just removed its AI sandbox time limit — and Vercel still has a 24-hour cap appeared first on The New Stack .",
-      "published": "2026-11-04T18:04:17+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Amanda Caswell",
-      "categories": [
-        "AI Agents",
-        "AI Infrastructure",
-        "Cloud Services"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "MXC - Containing agents on your local machine",
-      "link": "https://www.youtube.com/watch?v=oejDOONIfIs",
-      "summary": "In this video we look at Microsoft eXecution Containers, MXC, as a way of containing agents and agent processes on your local machine with granular policy containing what they can do.\n\n▬▬▬▬▬▬  C H A P T E R S ⏰  ▬▬▬▬▬▬\n00:00 - Introduction\n00:12 - OS elements\n04:53 - Containment\n12:34 - What is...",
-      "published": "2026-11-04T17:54:24+00:00",
-      "source": "John Savill",
-      "type": "video",
-      "author": "John Savill's Technical Training",
-      "categories": [],
-      "thumbnail": "https://i.ytimg.com/vi/oejDOONIfIs/mqdefault.jpg"
-    },
-    {
-      "title": "Fortra says AI could save file transfer admins up to 160 hours a year",
-      "link": "https://thenewstack.io/failed-file-transfer-ai-troubleshooting",
-      "summary": "Fortra makes software that moves files between companies on a schedule and says AI could give admins back up to The post Fortra says AI could save file transfer admins up to 160 hours a year appeared first on The New Stack .",
-      "published": "2026-11-04T17:53:47+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Matthew Burns",
-      "categories": [
-        "AI Operations",
-        "DevOps",
-        "Observability",
-        "Operations",
-        "sponsor-fortra",
-        "sponsored-webinar"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "“Signing in to your company’s plugins one by one is annoying”: Anthropic’s fix puts Claude in the identity business",
-      "link": "https://thenewstack.io/claude-plugin-identity-issuer",
-      "summary": "Anthropic is now letting businesses automatically connect employees to approved Claude plugins, saving staff from having to sign in to The post “Signing in to your company’s plugins one by one is annoying”: Anthropic’s fix puts Claude in the identity business appeared first on The New Stack .",
-      "published": "2026-11-04T16:59:22+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Paul Sawers",
-      "categories": [
-        "AI",
-        "AI Agents",
-        "Model Context Protocol (MCP)",
-        "Security"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "OpenShell on Kubernetes: A guide for platform engineers",
-      "link": "https://www.cncf.io/blog/2026/11/04/openshell-on-kubernetes-a-guide-for-platform-engineers",
-      "summary": "What OpenShell is AI agents do more than call APIs. They run shells, install packages, read files, and open network connections. Often they act on text they pulled from the internet a minute earlier. So every...",
-      "published": "2026-11-04T12:00:00+00:00",
-      "source": "CNCF Blog",
-      "type": "article",
-      "author": "Jim Bugwadia, Nirmata",
-      "categories": [
-        "Blog"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "Full Observability on Kubernetes in 30 Minutes (Zero Code Changes)",
-      "link": "https://www.youtube.com/watch?v=aEGsNSj7c7w",
-      "summary": "Pods showing Running status while your users complain about broken application pages? 🚨 Standard kubectl commands won't help when internal microservice dependencies fail.\n\nIn this video, learn how to set up complete zero-code instrumentation for polyglot Kubernetes workloads (Python, Java, Ruby,...",
-      "published": "2026-11-04T11:30:09+00:00",
-      "source": "Piyush Sachdeva",
-      "type": "video",
-      "author": "Tech Tutorials with Piyush",
-      "categories": [],
-      "thumbnail": "https://i.ytimg.com/vi/aEGsNSj7c7w/mqdefault.jpg"
     }
   ]
 }
