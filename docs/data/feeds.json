@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "generated_at": "2026-12-06T14:55:06.987295+00:00",
-    "total_items": 319,
+    "generated_at": "2026-12-07T17:57:12.577616+00:00",
+    "total_items": 317,
     "sources": [
       "AKS (Official)",
       "AKS Newsletter",
@@ -9,7 +9,6 @@
       "Apps on Azure",
       "CNCF Blog",
       "Collabnix",
-      "Houssem Dellai",
       "John Savill",
       "KodeKloud",
       "Kubernetes Blog",
@@ -20,6 +19,145 @@
     ]
   },
   "items": [
+    {
+      "title": "Your SRE Agent just joined Microsoft Teams",
+      "link": "https://techcommunity.microsoft.com/t5/apps-on-azure-blog/your-sre-agent-just-joined-microsoft-teams/ba-p/4579186",
+      "summary": "We're happy to announce that Azure SRE Agent now works natively in Microsoft Teams! On-call work already happens in Teams. That's where incidents get discussed and where new engineers ask how things work. Now your agent is right there with you, with its own name, its own avatar and a chat you can...",
+      "published": "2026-12-07T14:38:40+00:00",
+      "source": "Apps on Azure",
+      "type": "article",
+      "author": "puneetguptams",
+      "categories": [],
+      "thumbnail": ""
+    },
+    {
+      "title": "Choosing a vendor-neutral AI coding harness",
+      "link": "https://www.cncf.io/blog/2026/12/07/choosing-a-vendor-neutral-ai-coding-harness",
+      "summary": "AI coding agents are quickly becoming part of the maintainer toolchain. For many developers, the question is no longer whether to use an agent, but which coding harness to choose. A coding harness connects an AI...",
+      "published": "2026-12-07T12:30:00+00:00",
+      "source": "CNCF Blog",
+      "type": "article",
+      "author": "Julien Semaan (VP of R&D, Kubex | TAG DevEx Tech Lead)",
+      "categories": [
+        "Blog"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "Microsoft AI Update November 2026",
+      "link": "https://www.youtube.com/watch?v=UdmdOsxIYy0",
+      "summary": "Major Microsoft AI updates in the month of November 2026.\n\n🔎 Looking for content on a particular topic? Search the channel. If I have something it will be there!\n\n▬▬▬▬▬▬  C H A P T E R S ⏰  ▬▬▬▬▬▬\n00:00 - Introduction\n00:15 - New videos\n01:23 - Anthropic IPO\n01:33 - Gartner predicts $4 trillion...",
+      "published": "2026-12-07T10:17:54+00:00",
+      "source": "John Savill",
+      "type": "video",
+      "author": "John Savill's Technical Training",
+      "categories": [],
+      "thumbnail": "https://i.ytimg.com/vi/UdmdOsxIYy0/mqdefault.jpg"
+    },
+    {
+      "title": "Fold a Protein, Break It, Then Find the Drug on a KodeBox GPU",
+      "link": "https://kodekloud.com/blog/protein-folding-gpu",
+      "summary": "Run AlphaFold2, molecular dynamics and drug docking on one NVIDIA T4. Fold insulin in 76 seconds, break haemoglobin with one letter.",
+      "published": "2026-12-07T09:26:20+00:00",
+      "source": "KodeKloud",
+      "type": "article",
+      "author": "Nimesha Jinarajadasa",
+      "categories": [
+        "KodeBox",
+        "GPU",
+        "Protein Folding",
+        "AlphaFold",
+        "Bioinformatics",
+        "AI"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "Kubernetes 1.38: Limit Processes per Pod with spec.resources.limits.pids",
+      "link": "https://collabnix.com/kubernetes-1-38-per-pod-pid-limit",
+      "summary": "Kubernetes 1.38 adds an alpha per-pod PID limit (PerPodPIDLimit). We explain the rules from the source, show the shared PID budget hands-on with Docker cgroups, and share a tested YAML checker.",
+      "published": "2026-12-07T04:44:32+00:00",
+      "source": "Collabnix",
+      "type": "article",
+      "author": "Collabnix Team",
+      "categories": [
+        "Kubernetes",
+        "kubernetes"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "5 DevOps Projects to build an Impressive profile in 2027",
+      "link": "https://www.youtube.com/watch?v=HtHMWR5pzl0",
+      "summary": "Join our Discord for Career Guidance:\nwww.youtube.com/abhishekveeramalla/join\n\nFree Course on the channel\n==============================\n- Free DevOps Playlist: https://www.youtube.com/playlist?list=PLdpzxOOAlwvIKMhk8WhzN1pYoJ1YU8Csa\n- AWS Zero to Hero Playlist:...",
+      "published": "2026-12-06T17:34:46+00:00",
+      "source": "Abhishek Veeramalla",
+      "type": "video",
+      "author": "Abhishek.Veeramalla",
+      "categories": [],
+      "thumbnail": "https://i.ytimg.com/vi/HtHMWR5pzl0/mqdefault.jpg"
+    },
+    {
+      "title": "Tech in Five - What's the fuss with cryptography right now?",
+      "link": "https://www.youtube.com/watch?v=ifgmdoPUaQA",
+      "summary": "A look at why all we see is around cryptography, AI and quantum!\n\n🔎 Looking for content on a particular topic? Search the channel. If I have something it will be there!\n\n▬▬▬▬▬▬  C H A P T E R S ⏰  ▬▬▬▬▬▬\n00:00 - Introduction\n00:26 - AI and quantum advancement\n01:20 - Symmetric encryption\n02:07 -...",
+      "published": "2026-12-06T17:20:28+00:00",
+      "source": "John Savill",
+      "type": "video",
+      "author": "John Savill's Technical Training",
+      "categories": [],
+      "thumbnail": "https://i.ytimg.com/vi/ifgmdoPUaQA/mqdefault.jpg"
+    },
+    {
+      "title": "The migration pattern that turns rollback into a config change, not a fire drill",
+      "link": "https://thenewstack.io/compute-pointer-migration-rollback",
+      "summary": "Every data platform migration has the same hidden variable: the cost of a bad rollback. That one number — how The post The migration pattern that turns rollback into a config change, not a fire drill appeared first on The New Stack .",
+      "published": "2026-12-06T16:30:00+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Shubham Thakur",
+      "categories": [
+        "Cloud Native Ecosystem",
+        "Data",
+        "Platform Engineering",
+        "sponsor-acceldata",
+        "sponsored-post-contributed"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "Try again, please: Why coding agents should go back and check their work.",
+      "link": "https://thenewstack.io/coding-agents-try-again",
+      "summary": "If at first you don’t succeed, try, try again. It’s a saying so old that nobody is quite sure who The post Try again, please: Why coding agents should go back and check their work. appeared first on The New Stack .",
+      "published": "2026-12-06T16:00:00+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Adrian Bridgwater",
+      "categories": [
+        "AI",
+        "AI Agents",
+        "AI Engineering",
+        "Software Testing"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "Camille Fournier on the context that engineers overlook",
+      "link": "https://thenewstack.io/camille-fournier-system-context",
+      "summary": "Camille Fournier, author of The Manager’s Path and Platform Engineering, opened her Monster Scale Summit keynote earlier this year with The post Camille Fournier on the context that engineers overlook appeared first on The New Stack .",
+      "published": "2026-12-06T15:30:00+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Cynthia Dunlop",
+      "categories": [
+        "Backend development",
+        "Platform Engineering",
+        "Tech Culture",
+        "sponsor-scylladb",
+        "sponsored-post-contributed"
+      ],
+      "thumbnail": ""
+    },
     {
       "title": "Amazon Ergo vs. GPT-6.2 Astra: Nearly identical performance at 2x the cost and 280% slower",
       "link": "https://thenewstack.io/amazon-ergo-vs-chatgpt-astra",
@@ -4563,180 +4701,6 @@
       "author": "audra",
       "categories": [
         "Blog"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "How we review 4x more AI code without reading every line",
-      "link": "https://thenewstack.io/scale-ai-code-reviews",
-      "summary": "Do you need to read every line of AI-generated code to trust it?  Not necessarily. Instead, check five things: the The post How we review 4x more AI code without reading every line appeared first on The New Stack .",
-      "published": "2026-11-07T17:30:00+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Ankit Jain",
-      "categories": [
-        "AI Engineering",
-        "Developer tools",
-        "Software Development",
-        "sponsor-aviator",
-        "sponsored-post-contributed"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "In the software factory, engineers become process engineers",
-      "link": "https://thenewstack.io/engineers-become-process-engineers",
-      "summary": "For most of software’s history, the scarce resource was people who could write code. Every process the industry built assumed The post In the software factory, engineers become process engineers appeared first on The New Stack .",
-      "published": "2026-11-07T16:30:00+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Arjun Iyer",
-      "categories": [
-        "AI Agents",
-        "Platform Engineering",
-        "Software Development",
-        "sponsor-signadot",
-        "sponsored-post-contributed"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "Day-8 | AI Agents Zero to Hero | Agent Gateway Implementation",
-      "link": "https://www.youtube.com/watch?v=iB4zde_2aMg",
-      "summary": "Create your FREE account:\nhttps://fandf.co/46pq5QJ\n\nThis is the Eight episode of Building an AI Agent Zero to Hero using Google Cloud Gemini platform and Agents CLI.\nIn this video, we implement end-to-end least-privilege governance  using Agent Gateway to ensure our AI agent can diagnose Kubernetes...",
-      "published": "2026-11-07T15:56:37+00:00",
-      "source": "Abhishek Veeramalla",
-      "type": "video",
-      "author": "Abhishek.Veeramalla",
-      "categories": [],
-      "thumbnail": "https://i.ytimg.com/vi/iB4zde_2aMg/mqdefault.jpg"
-    },
-    {
-      "title": "Why AWS wants developers to stop babysitting their AI agents",
-      "link": "https://thenewstack.io/kiro-bots-agent-memory",
-      "summary": "AWS first introduced Kiro, its agentic, spec-driven development environment, in July 2025. It also introduced Kiro Crew in August of The post Why AWS wants developers to stop babysitting their AI agents appeared first on The New Stack .",
-      "published": "2026-11-07T15:30:00+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Adrian Bridgwater",
-      "categories": [
-        "AI",
-        "AI Agents",
-        "Developer tools",
-        "Software Development"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "How to Integrate Multiple AI Models into a Kubernetes Service",
-      "link": "https://collabnix.com/how-to-integrate-multiple-ai-models-into-a-kubernetes-service",
-      "summary": "Build a small Node.js service that calls multiple AI models through one API gateway, stores the key as a Kubernetes Secret, and handles probes, timeouts, and upstream errors safely.",
-      "published": "2026-11-07T12:39:57+00:00",
-      "source": "Collabnix",
-      "type": "article",
-      "author": "Collabnix Team",
-      "categories": [
-        "AI/ML",
-        "Kubernetes"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "We organized Sustainability Month. Here’s what we learned. 🌱",
-      "link": "https://www.cncf.io/blog/2026/11/07/we-organized-sustainability-month-heres-what-we-learned-%f0%9f%8c%b1",
-      "summary": "What do Kubernetes resource allocation, eBPF, carbon observability, and GPUs have in common? Quite a lot, actually. Especially when you start looking at them through the lens of environmental sustainability. This October, we brought these conversations...",
-      "published": "2026-11-07T12:30:00+00:00",
-      "source": "CNCF Blog",
-      "type": "article",
-      "author": "Elif Samedin - CNCF Ambassador | Diana Todea - CNCF Ambassador, Kepler maintainer, TAG Operational Resilience Lead",
-      "categories": [
-        "Blog"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "GitHub Copilot: 14 Ways to Cut Token Waste",
-      "link": "https://www.youtube.com/watch?v=3CsWW4JkqOc",
-      "summary": "Your GitHub Copilot prompt is only part of what the model receives. Learn 14 ways to cut token waste without chasing cheap answers.\n\nThis presentation is for developers who want more useful work from every token. It covers the context surrounding your prompts, model and reasoning choices, and...",
-      "published": "2026-11-07T09:00:09+00:00",
-      "source": "Houssem Dellai",
-      "type": "video",
-      "author": "Houssem Dellai",
-      "categories": [],
-      "thumbnail": "https://i.ytimg.com/vi/3CsWW4JkqOc/mqdefault.jpg"
-    },
-    {
-      "title": "AI agents are getting more complex. Developers shouldn’t have to babysit them.",
-      "link": "https://thenewstack.io/harness-engineering-coding-agents",
-      "summary": "What if your coding agent could catch its own mistakes before you ever reviewed its work?  A few years ago, The post AI agents are getting more complex. Developers shouldn’t have to babysit them. appeared first on The New Stack .",
-      "published": "2026-11-06T19:35:59+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Kimberly Fessel",
-      "categories": [
-        "AI Agents",
-        "AI Engineering",
-        "Security",
-        "Podcast",
-        "sponsor-thoughtworks",
-        "Sponsored",
-        "sponsored-podcast",
-        "Video"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "Cognition turned an open model into a coding beast. But it won’t release the weights.",
-      "link": "https://thenewstack.io/cognition-flash-private-weights",
-      "summary": "Cognition built its newest coding model on a foundation that anyone can download, yet the company is keeping its own The post Cognition turned an open model into a coding beast. But it won’t release the weights. appeared first on The New Stack .",
-      "published": "2026-11-06T18:16:42+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Amanda Caswell",
-      "categories": [
-        "AI Models",
-        "Open Source",
-        "Security"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "Meta’s best AI model now trains the one most of its users get",
-      "link": "https://thenewstack.io/meta-muse-specialized-models",
-      "summary": "Starting on Friday, everyone using Meta’s Muse agent and Meta AI gets new models the company trained using Muse Wonder, The post Meta’s best AI model now trains the one most of its users get appeared first on The New Stack .",
-      "published": "2026-11-06T18:05:55+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Frederic Lardinois",
-      "categories": [
-        "AI"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "Azure Weekly Update - 6th November 2026",
-      "link": "https://www.youtube.com/watch?v=zzptFb-4-2k",
-      "summary": "Broad range of updates this week.\n\n🔎 Looking for content on a particular topic? Search the channel. If I have something it will be there!\n🤔  Due to the channel growth and number of people wanting help I no longer can answer or even read questions and they will just stay in the moderation queue...",
-      "published": "2026-11-06T16:22:17+00:00",
-      "source": "John Savill",
-      "type": "video",
-      "author": "John Savill's Technical Training",
-      "categories": [],
-      "thumbnail": "https://i.ytimg.com/vi/zzptFb-4-2k/mqdefault.jpg"
-    },
-    {
-      "title": "“Most apps never make it off localhost”: Cursor takes on Lovable and Replit with fully managed app deployment",
-      "link": "https://thenewstack.io/cursor-ai-app-deployment",
-      "summary": "AI coding agents have certainly made it easier to transform an idea into a working application. However, getting that application The post “Most apps never make it off localhost”: Cursor takes on Lovable and Replit with fully managed app deployment appeared first on The New Stack .",
-      "published": "2026-11-06T15:15:21+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Paul Sawers",
-      "categories": [
-        "AI",
-        "AI Agents",
-        "Developer tools",
-        "Vibe Coding"
       ],
       "thumbnail": ""
     }
