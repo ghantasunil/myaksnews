@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "generated_at": "2026-12-07T17:57:12.577616+00:00",
-    "total_items": 317,
+    "generated_at": "2026-12-08T17:28:31.068678+00:00",
+    "total_items": 330,
     "sources": [
       "AKS (Official)",
       "AKS Newsletter",
@@ -9,6 +9,7 @@
       "Apps on Azure",
       "CNCF Blog",
       "Collabnix",
+      "Helm Blog",
       "John Savill",
       "KodeKloud",
       "Kubernetes Blog",
@@ -19,6 +20,243 @@
     ]
   },
   "items": [
+    {
+      "title": "Ringleader helps you safely wrangle your AI agents from your smartphone.",
+      "link": "https://thenewstack.io/ringleader-ai-agent-workstations",
+      "summary": "Three Chainguard veterans think a real problem with AI coding agents isn’t the code they write.  It’s where those agents The post Ringleader helps you safely wrangle your AI agents from your smartphone. appeared first on The New Stack .",
+      "published": "2026-12-08T16:36:12+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Steven J. Vaughan-Nichols",
+      "categories": [
+        "AI Agents",
+        "Developer tools",
+        "Security"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "DevOps and Cloud Live with Abhishek Veeramalla",
+      "link": "https://www.youtube.com/watch?v=jOxMdr90Gks",
+      "summary": "Join our Discord for Career Guidance:\nwww.youtube.com/abhishekveeramalla/join\n\nFree Course on the channel\n==============================\n- Free DevOps Playlist: https://www.youtube.com/playlist?list=PLdpzxOOAlwvIKMhk8WhzN1pYoJ1YU8Csa\n- AWS Zero to Hero Playlist:...",
+      "published": "2026-12-08T16:29:32+00:00",
+      "source": "Abhishek Veeramalla",
+      "type": "video",
+      "author": "Abhishek.Veeramalla",
+      "categories": [],
+      "thumbnail": "https://i.ytimg.com/vi/jOxMdr90Gks/mqdefault.jpg"
+    },
+    {
+      "title": "Which AI agent tasks need a GPU? Google Cloud and Arm make the case for Axion CPUs",
+      "link": "https://thenewstack.io/google-axion-cpu-agents",
+      "summary": "An AI agent can spend a surprising amount of time waiting for someone to click “Approve.” When it gets the The post Which AI agent tasks need a GPU? Google Cloud and Arm make the case for Axion CPUs appeared first on The New Stack .",
+      "published": "2026-12-08T16:14:48+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Chris J. Preimesberger",
+      "categories": [
+        "AI Agents",
+        "AI Infrastructure",
+        "FinOps",
+        "Kubecon Cloudnativecon NA 2026",
+        "Podcast",
+        "sponsor-google",
+        "Sponsored",
+        "sponsored-podcast",
+        "Video"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "Meta’s cheapest AI model just got 30% cheaper",
+      "link": "https://thenewstack.io/muse-ember-price-cut",
+      "summary": "Only a month after launching Muse Ember, Meta on Tuesday released an update to its smallest Muse model that scores The post Meta’s cheapest AI model just got 30% cheaper appeared first on The New Stack .",
+      "published": "2026-12-08T16:11:40+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Frederic Lardinois",
+      "categories": [
+        "AI",
+        "AI Models",
+        "Large Language Models"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "Anthropic cut over 80% of Claude Code’s system prompt without a measurable drop on coding tests",
+      "link": "https://thenewstack.io/anthropic-claude-harness-audit",
+      "summary": "Anthropic wants developers to take a fresh look at the code they’ve wrapped around Claude and test which workarounds still The post Anthropic cut over 80% of Claude Code’s system prompt without a measurable drop on coding tests appeared first on The New Stack .",
+      "published": "2026-12-08T15:49:43+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Luke James",
+      "categories": [
+        "AI Agents",
+        "AI Engineering",
+        "Anthropic",
+        "Developer tools"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "Google triples Gemini Decisions API rate limits",
+      "link": "https://thenewstack.io/gemini-decisions-limit-triples",
+      "summary": "A developer complained on X about Tier 1 throttling in AI Studio. Google tripled paid-tier limits for Gemini Decision 1 the very next day. The post Google triples Gemini Decisions API rate limits appeared first on The New Stack .",
+      "published": "2026-12-08T15:38:52+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Ritoban Mukherjee",
+      "categories": [
+        "AI Models",
+        "API Management",
+        "Software Development"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "From spacecraft to factory floors: InfluxDB 3 Cloud handles the hardest time series workloads",
+      "link": "https://thenewstack.io/influxdb-3-cloud-azure",
+      "summary": "A spacecraft might deliver an entire flight’s worth of sensor data the moment it lands. A factory generates new readings The post From spacecraft to factory floors: InfluxDB 3 Cloud handles the hardest time series workloads appeared first on The New Stack .",
+      "published": "2026-12-08T15:25:41+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Carly Page",
+      "categories": [
+        "Cloud Services",
+        "Data",
+        "Databases",
+        "sponsor-influxdata",
+        "Sponsored",
+        "sponsored-post"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "AI coding agents are forcing us to automate verification",
+      "link": "https://thenewstack.io/automate-ai-agent-verification",
+      "summary": "An AI coding agent can write a feature and push it to a branch before you’ve finished your coffee. That The post AI coding agents are forcing us to automate verification appeared first on The New Stack .",
+      "published": "2026-12-08T14:00:00+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Bhawana Kumari",
+      "categories": [
+        "AI Agents",
+        "AI Engineering",
+        "Software Testing",
+        "sponsor-testmu-ai",
+        "sponsored-post-contributed"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "Is your language runtime part of the app or part of the platform?",
+      "link": "https://www.cncf.io/blog/2026/12/08/is-your-language-runtime-part-of-the-app-or-part-of-the-platform",
+      "summary": "Most of us never question the first line of a Dockerfile. FROM python:3.13 or FROM eclipse-temurin:25 feels like part of the application. But that line quietly decides who owns the runtime, how fast it gets patched,...",
+      "published": "2026-12-08T12:30:00+00:00",
+      "source": "CNCF Blog",
+      "type": "article",
+      "author": "Abdel Sghiouar (CNCF Ambassador)",
+      "categories": [
+        "Blog"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "Google, Microsoft, and Nvidia already use Velox to speed up data processing. Now, Meta’s handing it to the Linux Foundation.",
+      "link": "https://thenewstack.io/meta-velox-linux-foundation",
+      "summary": "A slew of technology companies are throwing their weight behind a new foundation that aims to create a vendor-neutral home The post Google, Microsoft, and Nvidia already use Velox to speed up data processing. Now, Meta’s handing it to the Linux Foundation. appeared first on The New Stack .",
+      "published": "2026-12-08T12:27:27+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Paul Sawers",
+      "categories": [
+        "AI",
+        "AI Infrastructure",
+        "Data",
+        "Open Source"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "How to Troubleshoot Azure Functions Blob Trigger Issues",
+      "link": "https://techcommunity.microsoft.com/t5/apps-on-azure-blog/how-to-troubleshoot-azure-functions-blob-trigger-issues/ba-p/4579887",
+      "summary": "Overview Azure Functions Blob Trigger allows you to execute a function automatically when a new or updated blob is detected in an Azure Storage container. It is one of the most widely used triggers in event-driven architectures — powering file processing pipelines, image transformations, data...",
+      "published": "2026-12-08T03:21:45+00:00",
+      "source": "Apps on Azure",
+      "type": "article",
+      "author": "vikasgupta5",
+      "categories": [],
+      "thumbnail": ""
+    },
+    {
+      "title": "Azure SRE Agent works for hybrid (on-premises) environments",
+      "link": "https://techcommunity.microsoft.com/t5/apps-on-azure-blog/azure-sre-agent-works-for-hybrid-on-premises-environments/ba-p/4580108",
+      "summary": "Introduction In the last few months, we’ve spent a lot of time talking with customers. What we have learnt is that many customers are either migrating to the cloud or maintaining their on-premises assets that they need to manage, and they wonder if Azure SRE Agent can be used only for Azure. Simply...",
+      "published": "2026-12-08T01:56:27+00:00",
+      "source": "Apps on Azure",
+      "type": "article",
+      "author": "MichimuneKohno",
+      "categories": [],
+      "thumbnail": ""
+    },
+    {
+      "title": "Update Azure Static Web Apps managed Functions v3 to Functions v4",
+      "link": "https://techcommunity.microsoft.com/t5/apps-on-azure-blog/update-azure-static-web-apps-managed-functions-v3-to-functions/ba-p/4580100",
+      "summary": "Azure Functions runtime v3 is a retired runtime. Azure Static Web Apps using Managed Functions APIs that still use Functions v3 should update to Functions v4. To avoid service disruption, migrate your app to the v4 runtime . Recommended action 1. Review the migration guidance to Migrate apps from...",
+      "published": "2026-12-08T00:28:07+00:00",
+      "source": "Apps on Azure",
+      "type": "article",
+      "author": "jeffmartinez",
+      "categories": [],
+      "thumbnail": ""
+    },
+    {
+      "title": "Devin is no longer just a coding agent — now it hacks software, too",
+      "link": "https://thenewstack.io/cognition-devin-red-teaming",
+      "summary": "Cognition on Monday launched Devin Red Teaming, a managed penetration testing service that uses swarms of autonomous coding agents to The post Devin is no longer just a coding agent — now it hacks software, too appeared first on The New Stack .",
+      "published": "2026-12-07T21:27:59+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Amanda Caswell",
+      "categories": [
+        "AI Agents",
+        "Developer tools",
+        "Security"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "Your AI search pilot worked. Elastic asks what it will cost to keep it running.",
+      "link": "https://thenewstack.io/ai-search-production-costs",
+      "summary": "For an enterprise moving AI search from pilot to production, retrieval quality is only part of the decision. While a The post Your AI search pilot worked. Elastic asks what it will cost to keep it running. appeared first on The New Stack .",
+      "published": "2026-12-07T19:54:17+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Dustin Coates",
+      "categories": [
+        "AI Infrastructure",
+        "Databases",
+        "FinOps",
+        "sponsor-elastic",
+        "sponsored-post-contributed"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "Anthropic’s CEO admits he never read leaked AI bill — and backs AI speed limits",
+      "link": "https://thenewstack.io/amodei-frontier-ai-legislation",
+      "summary": "Anthropic CEO Dario Amodei is taking responsibility for mistakes in his company’s leaked federal AI legislative proposal, conceding in a The post Anthropic’s CEO admits he never read leaked AI bill — and backs AI speed limits appeared first on The New Stack .",
+      "published": "2026-12-07T18:59:44+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Amanda Caswell",
+      "categories": [
+        "AI Models",
+        "AI Strategy",
+        "Compliance"
+      ],
+      "thumbnail": ""
+    },
     {
       "title": "Your SRE Agent just joined Microsoft Teams",
       "link": "https://techcommunity.microsoft.com/t5/apps-on-azure-blog/your-sre-agent-just-joined-microsoft-teams/ba-p/4579186",
@@ -84,6 +322,17 @@
         "Kubernetes",
         "kubernetes"
       ],
+      "thumbnail": ""
+    },
+    {
+      "title": "Security Release: Helm v4.3.3 and v3.22.2",
+      "link": "https://helm.sh/blog/security-release-v4.3.3-v3.22.2",
+      "summary": "On 2026-12-06 the Helm project published seven security advisories affecting the Helm CLI and SDK ().",
+      "published": "2026-12-07T00:00:00+00:00",
+      "source": "Helm Blog",
+      "type": "article",
+      "author": "",
+      "categories": [],
       "thumbnail": ""
     },
     {
@@ -4636,69 +4885,6 @@
       "source": "CNCF Blog",
       "type": "article",
       "author": "Danilo Chiarlone, Microsoft",
-      "categories": [
-        "Blog"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "Moving from AI adoption to an AI operating model: How Docusign engineering went beyond tool rollout",
-      "link": "https://thenewstack.io/docusign-ai-engineering-adoption",
-      "summary": "Docusign rolled out AI coding tools across its engineering teams, expecting them to help developers write code faster and do The post Moving from AI adoption to an AI operating model: How Docusign engineering went beyond tool rollout appeared first on The New Stack .",
-      "published": "2026-11-08T17:00:00+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Carly Page",
-      "categories": [
-        "AI Agents",
-        "AI Engineering",
-        "Developer tools",
-        "sponsor-docusign",
-        "Sponsored",
-        "sponsored-post"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "Scaling an autonomous agent from one team to fifty: A serverless-to-container decision framework",
-      "link": "https://thenewstack.io/scaling-autonomous-agents-framework",
-      "summary": "QA teams shipping complex products generate test failures around the clock. Every failure needs a bug ticket with steps, screenshots, The post Scaling an autonomous agent from one team to fifty: A serverless-to-container decision framework appeared first on The New Stack .",
-      "published": "2026-11-08T16:30:00+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Rashmi Erande",
-      "categories": [
-        "AI Agents",
-        "Containers",
-        "Serverless",
-        "sponsor-aws-marketplace",
-        "sponsored-post-contributed"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "Perplexity’s AI agents keep working after you close the tab",
-      "link": "https://thenewstack.io/perplexity-teammates-agent-orchestration",
-      "summary": "Perplexity’s new Teammates can coordinate multiple agents, remember where previous sessions left off, and keep working without another prompt. The The post Perplexity’s AI agents keep working after you close the tab appeared first on The New Stack .",
-      "published": "2026-11-08T15:30:00+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Amanda Caswell",
-      "categories": [
-        "AI Agents",
-        "AI Infrastructure",
-        "AI Operations"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "Lima v2.3: Native on Windows, VMnet on Linux, and menu TUI",
-      "link": "https://www.cncf.io/blog/2026/11/08/lima-v2-3-native-on-windows-vmnet-on-linux-and-menu-tui",
-      "summary": "Back in July with v2.2, we added support for Windows guests. On November 6, we shipped v2.3 of Lima and now it runs without extra dependencies on Windows: VMs start through the same Host Compute System...",
-      "published": "2026-11-08T12:30:00+00:00",
-      "source": "CNCF Blog",
-      "type": "article",
-      "author": "audra",
       "categories": [
         "Blog"
       ],
