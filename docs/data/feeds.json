@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "generated_at": "2026-12-08T17:28:31.068678+00:00",
-    "total_items": 330,
+    "generated_at": "2026-12-09T19:44:27.186086+00:00",
+    "total_items": 335,
     "sources": [
       "AKS (Official)",
       "AKS Newsletter",
@@ -20,6 +20,238 @@
     ]
   },
   "items": [
+    {
+      "title": "The same AI model used nearly 3x more tokens — and the model wasn’t the reason",
+      "link": "https://thenewstack.io/minimax-harness-token-benchmark",
+      "summary": "MiniMax found that the same AI model consumed nearly three times as many tokens depending on which agent harness it The post The same AI model used nearly 3x more tokens — and the model wasn’t the reason appeared first on The New Stack .",
+      "published": "2026-12-09T19:42:00+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Amanda Caswell",
+      "categories": [
+        "AI Agents",
+        "AI Engineering",
+        "Developer tools"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "A Google DeepMind engineer deleted 90% of his AI agent harness — and cut inference costs in half",
+      "link": "https://thenewstack.io/bash-only-agent-harness",
+      "summary": "Google DeepMind staff engineer Philipp Schmid reduced his coding agent from 16 tools and 12,400 tokens of system instructions and The post A Google DeepMind engineer deleted 90% of his AI agent harness — and cut inference costs in half appeared first on The New Stack .",
+      "published": "2026-12-09T18:43:12+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Amanda Caswell",
+      "categories": [
+        "AI Agents",
+        "AI Engineering",
+        "AI Infrastructure"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "How Shopify fit a multiplayer 3D game into a 20 MB browser download",
+      "link": "https://thenewstack.io/shopify-webgpu-skateboarding-game",
+      "summary": "Building 3D for the browser means working inside tight limits. On our latest project, four of them came up again The post How Shopify fit a multiplayer 3D game into a 20 MB browser download appeared first on The New Stack .",
+      "published": "2026-12-09T17:48:51+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Daniel Beauchamp",
+      "categories": [
+        "Emerging technologies",
+        "Frontend Development",
+        "JavaScript",
+        "partner-article",
+        "sponsor-shopify",
+        "Sponsored",
+        "sponsored-post",
+        "sponsored-post-contributed"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "Slack is becoming a home for AI coding agents. With Kite, JetBrains wants in.",
+      "link": "https://thenewstack.io/jetbrains-kite-slack-agent",
+      "summary": "JetBrains has unveiled its latest effort to make Air the hub for agentic software development across engineering teams, bringing AI The post Slack is becoming a home for AI coding agents. With Kite, JetBrains wants in. appeared first on The New Stack .",
+      "published": "2026-12-09T16:58:32+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Paul Sawers",
+      "categories": [
+        "AI",
+        "AI Agents",
+        "Developer tools",
+        "Software Development"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "Your Java 8 app can keep getting patches. Do you need to upgrade yet?",
+      "link": "https://thenewstack.io/java-8-openjdk-support",
+      "summary": "When news of Java4Shell, the OpenJDK vulnerability disclosed on November 17, broke, it sent Java teams scrambling to check their The post Your Java 8 app can keep getting patches. Do you need to upgrade yet? appeared first on The New Stack .",
+      "published": "2026-12-09T15:30:00+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Matthew Weier O’Phinney",
+      "categories": [
+        "Java",
+        "Open Source",
+        "Security",
+        "sponsor-perforce",
+        "sponsored-post-contributed"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "Your acquisition closed. Its cloud accounts are now your problem.",
+      "link": "https://thenewstack.io/mergers-acquisitions-cloud-inventory",
+      "summary": "Verizon learned about Yahoo’s breaches after it signed the deal, bringing the price down by $350 million. Marriott was ultimately The post Your acquisition closed. Its cloud accounts are now your problem. appeared first on The New Stack .",
+      "published": "2026-12-09T14:30:00+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Zeen Rachidi",
+      "categories": [
+        "Cloud Services",
+        "Operations",
+        "Security",
+        "sponsor-env-zero",
+        "sponsored-post-contributed"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "The 5 levels of AI coding agent autonomy end at verification",
+      "link": "https://thenewstack.io/ai-coding-agent-autonomy",
+      "summary": "Every team running AI coding agents ends up asking the same question: how much can we let this thing do The post The 5 levels of AI coding agent autonomy end at verification appeared first on The New Stack .",
+      "published": "2026-12-09T14:00:00+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Bhawana Kumari",
+      "categories": [
+        "AI Agents",
+        "AI Engineering",
+        "Software Testing",
+        "sponsor-testmu-ai",
+        "sponsored-post-contributed"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "ServiceNow launches an open protocol for sharing AI agent lessons",
+      "link": "https://thenewstack.io/servicenow-craft-sharing-protocol",
+      "summary": "With the advent of agents, people are increasingly creating skills and using agent memory to teach their agents how they The post ServiceNow launches an open protocol for sharing AI agent lessons appeared first on The New Stack .",
+      "published": "2026-12-09T14:00:00+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Frederic Lardinois",
+      "categories": [
+        "AI",
+        "AI Agents",
+        "AI Strategy",
+        "Open Source"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "Taking Azure SRE Agent beyond ServiceNow incidents",
+      "link": "https://techcommunity.microsoft.com/t5/apps-on-azure-blog/taking-azure-sre-agent-beyond-servicenow-incidents/ba-p/4580457",
+      "summary": "The “Can it do this?” question “ Azure SRE Agent is great at investigating incidents, can it also help me with …? ”. This is a common theme we’ve heard from customers and field engineers alike when they connect the agent to ServiceNow. Investigating incidents, identifying root cause and mitigating...",
+      "published": "2026-12-09T06:50:30+00:00",
+      "source": "Apps on Azure",
+      "type": "article",
+      "author": "NazeefMallick",
+      "categories": [],
+      "thumbnail": ""
+    },
+    {
+      "title": "Anthropic wants to kill shared API keys — and give AI agents their own identities",
+      "link": "https://thenewstack.io/anthropic-agent-identity-wag",
+      "summary": "Revoking a compromised API key can take an entire fleet of AI agents offline when they share credentials to access The post Anthropic wants to kill shared API keys — and give AI agents their own identities appeared first on The New Stack .",
+      "published": "2026-12-08T22:55:44+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Amanda Caswell",
+      "categories": [
+        "AI Agents",
+        "Model Context Protocol (MCP)",
+        "Security"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "This $3 billion AI startup scaled to 200 employees without a single product manager",
+      "link": "https://thenewstack.io/serval-no-product-managers",
+      "summary": "When a customer requests a new feature, Jack Gaul can put a coding agent to work while the customer is The post This $3 billion AI startup scaled to 200 employees without a single product manager appeared first on The New Stack .",
+      "published": "2026-12-08T19:05:13+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Amanda Caswell",
+      "categories": [
+        "AI Agents",
+        "AI Engineering",
+        "Tech Careers"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "Kustomize vs Helm: When to Use Each",
+      "link": "https://kodekloud.com/blog/kustomize-vs-helm",
+      "summary": "Kustomize patches plain YAML with overlays, while Helm renders templates and tracks releases. See how each works on a real cluster, what changed in Helm 4, and when to use each one or both.",
+      "published": "2026-12-08T18:00:00+00:00",
+      "source": "KodeKloud",
+      "type": "article",
+      "author": "Pramodh Kumar M",
+      "categories": [
+        "Kubernetes",
+        "CKAD",
+        "CKA"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "Kueue Now Works with Karpenter: Capacity-Aware Admission with CapacityBuffers",
+      "link": "https://kubernetes.io/blog/2026/12/08/kueue-karpenter-capacitybuffers",
+      "summary": "Many teams run batch and AI/ML workloads on clusters that grow and shrink with demand. Kueue decides when those workloads can start,\nand an autoscaler such as Karpenter adds the nodes they need.\nUntil now, Kueue could admit a job before Karpenter had the nodes for it, because Kueue had no way to...",
+      "published": "2026-12-08T18:00:00+00:00",
+      "source": "Kubernetes Blog",
+      "type": "article",
+      "author": "",
+      "categories": [],
+      "thumbnail": ""
+    },
+    {
+      "title": "How InfluxDB takes physical AI to the cloud — and into the future",
+      "link": "https://thenewstack.io/influxdata-ceo-evan-kaplan-interview",
+      "summary": "Knowing what happened inside a piece of industrial equipment 30 minutes ago is useful. Knowing what is likely to happen The post How InfluxDB takes physical AI to the cloud — and into the future appeared first on The New Stack .",
+      "published": "2026-12-08T17:58:11+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Chris J. Preimesberger",
+      "categories": [
+        "AWS re:Invent",
+        "Cloud Services",
+        "Databases",
+        "Podcast",
+        "sponsor-influxdata",
+        "sponsored-podcast",
+        "Video"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "Vercel CTO: The container is dying",
+      "link": "https://thenewstack.io/the-container-is-dying-says-vercels-cto-blame-the-flood-of-ai-found-cves",
+      "summary": "The container is on its way out, at least according to Vercel CTO Malte Ubl. Vercel, Ubl tells The New The post Vercel CTO: The container is dying appeared first on The New Stack .",
+      "published": "2026-12-08T17:30:00+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Frederic Lardinois",
+      "categories": [
+        "AI"
+      ],
+      "thumbnail": ""
+    },
     {
       "title": "Ringleader helps you safely wrangle your AI agents from your smartphone.",
       "link": "https://thenewstack.io/ringleader-ai-agent-workstations",
@@ -4747,147 +4979,6 @@
       "type": "article",
       "author": "NickGreenfield",
       "categories": [],
-      "thumbnail": ""
-    },
-    {
-      "title": "Anthropic launches Fable 5.2 with a price cut and stronger coding scores",
-      "link": "https://thenewstack.io/anthropic-fable-coding-upgrade",
-      "summary": "On Monday, Anthropic launched Claude Fable 5.2 and Mythos 5.2, the latest versions of its duo of flagship models. Like before, The post Anthropic launches Fable 5.2 with a price cut and stronger coding scores appeared first on The New Stack .",
-      "published": "2026-11-09T19:08:20+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Frederic Lardinois",
-      "categories": [
-        "AI"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "Google claims its new AI software cuts inference latency by over 90% — but there’s a catch",
-      "link": "https://thenewstack.io/google-tpu-sync-inference",
-      "summary": "Google’s eighth-generation TPU announcement on Monday included more than new chips, introducing TPU Sync, an open-source system designed to speed The post Google claims its new AI software cuts inference latency by over 90% — but there’s a catch appeared first on The New Stack .",
-      "published": "2026-11-09T18:40:01+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Amanda Caswell",
-      "categories": [
-        "AI",
-        "AI Infrastructure",
-        "Hardware",
-        "Open Source"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "Cursor and Google join OpenAI in giving coding agents a voice. Claude Code stays silent.",
-      "link": "https://thenewstack.io/cursor-antigravity-voice-agents",
-      "summary": "Two of the biggest players in the AI coding space are betting that developers want to talk to their agents The post Cursor and Google join OpenAI in giving coding agents a voice. Claude Code stays silent. appeared first on The New Stack .",
-      "published": "2026-11-09T18:22:41+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Paul Sawers",
-      "categories": [
-        "AI",
-        "AI Agents",
-        "AI Engineering",
-        "Developer tools"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "Meta launches Muse Ember to take on Claude Haiku and GPT-6 Luna",
-      "link": "https://thenewstack.io/meta-muse-ember-launch",
-      "summary": "Meta on Monday debuted Muse Ember, a smaller, more efficient multimodal member of its Muse model family. The company is The post Meta launches Muse Ember to take on Claude Haiku and GPT-6 Luna appeared first on The New Stack .",
-      "published": "2026-11-09T18:00:00+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Frederic Lardinois",
-      "categories": [
-        "AI"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "Why semantic layers will be essential for enterprise AI",
-      "link": "https://thenewstack.io/semantic-layers-enterprise-ai",
-      "summary": "AI can find your data. It can’t read your mind. AI agents can already reach into your CRM, your warehouse, The post Why semantic layers will be essential for enterprise AI appeared first on The New Stack .",
-      "published": "2026-11-09T15:00:00+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Dave Shuman",
-      "categories": [
-        "AI Agents",
-        "AI Strategy",
-        "Data",
-        "sponsor-precisely",
-        "sponsored-post-contributed"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "Real-time state has a cost your memory bill won’t show",
-      "link": "https://thenewstack.io/duplicated-streaming-state-costs",
-      "summary": "Real-time applications often combine tools with distinct roles. A typical setup might use Kafka to handle events, Flink to process The post Real-time state has a cost your memory bill won’t show appeared first on The New Stack .",
-      "published": "2026-11-09T14:29:57+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Granville Barnett",
-      "categories": [
-        "Backend development",
-        "Data Streaming",
-        "Databases",
-        "sponsor-hazelcast",
-        "Sponsored",
-        "sponsored-post"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "New research: Virtual machines remain central to cloud native infrastructure as AI workloads evolve",
-      "link": "https://www.cncf.io/blog/2026/11/09/new-research-virtual-machines-remain-central-to-cloud-native-infrastructure-as-ai-workloads-evolve",
-      "summary": "A Linux Foundation Research study, sponsored by CNCF and Broadcom, explores how organizations are using virtual machines alongside containers, and the growing importance of workload isolation for AI. Cloud native infrastructure continues to evolve as organizations...",
-      "published": "2026-11-09T14:00:00+00:00",
-      "source": "CNCF Blog",
-      "type": "article",
-      "author": "Cloud Native Computing Foundation (CNCF) and Broadcom",
-      "categories": [
-        "Blog"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "Quick overview of Conditional Access Policy Plans",
-      "link": "https://www.youtube.com/watch?v=BPuEMmylXzM",
-      "summary": "Stop repeating common attributes of your policies and instead use policy plans!\n\n▬▬▬▬▬▬  C H A P T E R S ⏰  ▬▬▬▬▬▬\n00:00 - Introduction\n00:08 - Regular Conditional Access policy\n01:01 - Policy Plans\n04:51 - Rules\n10:08 - Migration\n11:13 - Summary\n11:59 - Close\n\n▬▬▬▬▬▬  Want to learn more? 🚀  ▬▬▬▬▬▬...",
-      "published": "2026-11-09T12:57:48+00:00",
-      "source": "John Savill",
-      "type": "video",
-      "author": "John Savill's Technical Training",
-      "categories": [],
-      "thumbnail": "https://i.ytimg.com/vi/BPuEMmylXzM/mqdefault.jpg"
-    },
-    {
-      "title": "AI Software Factory Explained: Manage 100s of AI Agents",
-      "link": "https://www.youtube.com/watch?v=gkvOdEGjFUE",
-      "summary": "🔗 Try Port free (up to 15 seats):\nhttps://hubs.la/Q04xSHr50\n\nAn AI software factory is how organizations manage hundreds of AI agents without losing control. In this video I explain the AI software factory concept from scratch and show how Port implements it — connecting your engineering context,...",
-      "published": "2026-11-09T12:34:24+00:00",
-      "source": "Abhishek Veeramalla",
-      "type": "video",
-      "author": "Abhishek.Veeramalla",
-      "categories": [],
-      "thumbnail": "https://i.ytimg.com/vi/gkvOdEGjFUE/mqdefault.jpg"
-    },
-    {
-      "title": "Run Linux applications in hypervisor-isolated micro-VMs with Hyperlight",
-      "link": "https://www.cncf.io/blog/2026/11/09/run-linux-applications-in-hypervisor-isolated-micro-vms-with-hyperlight",
-      "summary": "More and more cloud native systems run code nobody on the team wrote: the Python an AI agent generated a second ago, or a plugin a customer just uploaded. Each of them needs a boundary between...",
-      "published": "2026-11-09T12:00:00+00:00",
-      "source": "CNCF Blog",
-      "type": "article",
-      "author": "Danilo Chiarlone, Microsoft",
-      "categories": [
-        "Blog"
-      ],
       "thumbnail": ""
     }
   ]
