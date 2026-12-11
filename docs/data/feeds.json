@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "generated_at": "2026-12-10T21:39:54.613482+00:00",
-    "total_items": 340,
+    "generated_at": "2026-12-11T22:41:24.181287+00:00",
+    "total_items": 333,
     "sources": [
       "AKS (Official)",
       "AKS Newsletter",
@@ -10,6 +10,7 @@
       "CNCF Blog",
       "Collabnix",
       "Helm Blog",
+      "Houssem Dellai",
       "John Savill",
       "KodeKloud",
       "Kubernetes Blog",
@@ -20,6 +21,153 @@
     ]
   },
   "items": [
+    {
+      "title": "Command-Line Network Troubleshooting: 8 Checks to Find the Fault",
+      "link": "https://www.youtube.com/watch?v=LI06ESXlkII",
+      "summary": "Network troubleshooting starts with the right question. Follow 8 command-line checks to locate where a connection fails.\n\nThis narrated walkthrough follows a bottom-up method: check your machine, reach the host, trace the path, resolve the name, test the port, inspect the application, check...",
+      "published": "2026-12-11T20:52:31+00:00",
+      "source": "Houssem Dellai",
+      "type": "video",
+      "author": "Houssem Dellai",
+      "categories": [],
+      "thumbnail": "https://i.ytimg.com/vi/LI06ESXlkII/mqdefault.jpg"
+    },
+    {
+      "title": "NextLM switched to a bigger Nvidia AI model — and performance got worse",
+      "link": "https://thenewstack.io/nextlm-restricts-nemotron-ranking",
+      "summary": "When NextLM tried replacing its existing prospect ranker with Nvidia’s Nemotron 3.5 Super VL, ranking performance deteriorated. Rather than abandoning The post NextLM switched to a bigger Nvidia AI model — and performance got worse appeared first on The New Stack .",
+      "published": "2026-12-11T20:02:29+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Amanda Caswell",
+      "categories": [
+        "AI Engineering",
+        "AI Models",
+        "FinOps"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "OpenAI’s new GPT-6.3 Astra can code for a day straight",
+      "link": "https://thenewstack.io/openai-gpt-6-3-astra",
+      "summary": "OpenAI on Friday launched GPT-6.3 Astra, the latest version in its flagship Astra model series. The new model, OpenAI says, The post OpenAI’s new GPT-6.3 Astra can code for a day straight appeared first on The New Stack .",
+      "published": "2026-12-11T19:03:05+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Frederic Lardinois",
+      "categories": [
+        "AI",
+        "AI Agents",
+        "AI Models",
+        "Large Language Models"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "The TRACE Act aims at Chinese hackers. It would hit cheap open-weight AI.",
+      "link": "https://thenewstack.io/trace-act-chinese-open-weight",
+      "summary": "A new bill introduced in Congress would require anyone who wants to download some open-weight LLMs to provide their name, The post The TRACE Act aims at Chinese hackers. It would hit cheap open-weight AI. appeared first on The New Stack .",
+      "published": "2026-12-11T18:03:33+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Matthew Burns",
+      "categories": [
+        "AI",
+        "AI Models",
+        "AI Strategy"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "Azure Weekly Update - 11th December 2026",
+      "link": "https://www.youtube.com/watch?v=sZBBK2Q9Co4",
+      "summary": "Very quick update.\n\n🔎 Looking for content on a particular topic? Search the channel. If I have something it will be there!\n\n▬▬▬▬▬▬  C H A P T E R S ⏰  ▬▬▬▬▬▬\n00:00 - Introduction\n00:07 - New videos\n00:36 - App Service and Azure Functions PQ TLS\n03:10 - App GW server information exposure...",
+      "published": "2026-12-11T16:20:02+00:00",
+      "source": "John Savill",
+      "type": "video",
+      "author": "John Savill's Technical Training",
+      "categories": [],
+      "thumbnail": "https://i.ytimg.com/vi/sZBBK2Q9Co4/mqdefault.jpg"
+    },
+    {
+      "title": "“A generation behind”: Cloudflare open-sources its in-house inference engine, but won’t use it for new models",
+      "link": "https://thenewstack.io/cloudflare-infire-inference-engine",
+      "summary": "When Cloudflare revealed back in August 2025 that it had developed its own AI inference engine, Infire, the company was The post “A generation behind”: Cloudflare open-sources its in-house inference engine, but won’t use it for new models appeared first on The New Stack .",
+      "published": "2026-12-11T16:16:12+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Paul Sawers",
+      "categories": [
+        "AI",
+        "AI Infrastructure",
+        "Open Source",
+        "Rust"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "“96 cents of every dollar”: US inference providers cash in on China’s open-weight boom",
+      "link": "https://thenewstack.io/vercel-us-inference-chinese-models",
+      "summary": "One of the recurring themes in the AI industry in 2026 has been the growing competition between open-weight models from The post “96 cents of every dollar”: US inference providers cash in on China’s open-weight boom appeared first on The New Stack .",
+      "published": "2026-12-11T15:31:35+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Paul Sawers",
+      "categories": [
+        "AI",
+        "AI Infrastructure",
+        "AI Models",
+        "Large Language Models"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "AI-generated tests: When they verify and when they lie",
+      "link": "https://thenewstack.io/ai-generated-tests-false-passes",
+      "summary": "A failing test is annoying. A passing test that should have failed is worse because no one is expecting it. The post AI-generated tests: When they verify and when they lie appeared first on The New Stack .",
+      "published": "2026-12-11T15:30:00+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Bhawana Kumari",
+      "categories": [
+        "AI Agents",
+        "AI Engineering",
+        "Software Testing",
+        "sponsor-testmu-ai",
+        "sponsored-post-contributed"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "Why curated and hardened container images must be part of the software supply chain",
+      "link": "https://thenewstack.io/curated-hardened-container-images",
+      "summary": "Modern software security has a scale problem, in addition to a visibility problem. Organizations today scan container images and find The post Why curated and hardened container images must be part of the software supply chain appeared first on The New Stack .",
+      "published": "2026-12-11T14:30:00+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "George Manuelian",
+      "categories": [
+        "Containers",
+        "DevOps",
+        "Security",
+        "sponsor-rapidfort",
+        "sponsored-post-contributed"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "How to trace multi-stage AI agent workflows with OpenTelemetry",
+      "link": "https://www.cncf.io/blog/2026/12/11/how-to-trace-multi-stage-ai-agent-workflows-with-opentelemetry",
+      "summary": "A coding workflow can finish successfully after doing the same work twice. The first implementation reaches review, the reviewer asks for changes, and the agent edits the code and runs the tests again. The final result...",
+      "published": "2026-12-11T12:00:00+00:00",
+      "source": "CNCF Blog",
+      "type": "article",
+      "author": "Prasanna Bableshwar, Atlassian",
+      "categories": [
+        "Blog"
+      ],
+      "thumbnail": ""
+    },
     {
       "title": "Cloudflare now creates 500,000 Git repositories a day — and AI agents are driving the surge",
       "link": "https://thenewstack.io/cloudflare-artifacts-git-repos",
@@ -4856,251 +5004,6 @@
         "Coding Interview",
         "Streaming Data"
       ],
-      "thumbnail": ""
-    },
-    {
-      "title": "Anthropic built a model that beats Opus. It recommends Opus anyway.",
-      "link": "https://thenewstack.io/anthropic-fable-opus-cost",
-      "summary": "Anthropic just released a coding model that beats Opus 5.5 on two major benchmarks and can complete certain difficult tasks The post Anthropic built a model that beats Opus. It recommends Opus anyway. appeared first on The New Stack .",
-      "published": "2026-11-11T19:15:21+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Amanda Caswell",
-      "categories": [
-        "AI Agents",
-        "AI Models",
-        "FinOps"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "Why Nvidia gave OpenShell to the CNCF",
-      "link": "https://thenewstack.io/nvidia-donates-openshell-cncf",
-      "summary": "Nvidia this week donated OpenShell, its open-source runtime for securing and governing AI agents, to the Cloud Native Computing Foundation. The post Why Nvidia gave OpenShell to the CNCF appeared first on The New Stack .",
-      "published": "2026-11-11T19:13:54+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Frederic Lardinois",
-      "categories": [
-        "AI Agents",
-        "Cloud Native Ecosystem",
-        "Security"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "Expensive accelerators, no workload-level visibility: Introducing Amazon CloudWatch accelerated compute insights",
-      "link": "https://thenewstack.io/cloudwatch-accelerated-compute-insights",
-      "summary": "Accelerator bills have become one of the largest lines in the infrastructure budget. GPUs have become the most expensive resource The post Expensive accelerators, no workload-level visibility: Introducing Amazon CloudWatch accelerated compute insights appeared first on The New Stack .",
-      "published": "2026-11-11T18:00:00+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Sabari Sawant",
-      "categories": [
-        "AI Infrastructure",
-        "Kubernetes",
-        "Observability",
-        "sponsor-aws-marketplace",
-        "sponsored-post-contributed"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "Anthropic’s Claude Fable 5.2 built a shooter in 1 prompt — and it only took 8 hours and $550",
-      "link": "https://thenewstack.io/claude-fable-game-demos",
-      "summary": "An Anthropic engineer gave Claude Fable 5.2 one prompt to build a first-person shooter and let it run for eight The post Anthropic’s Claude Fable 5.2 built a shooter in 1 prompt — and it only took 8 hours and $550 appeared first on The New Stack .",
-      "published": "2026-11-11T17:52:06+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Amanda Caswell",
-      "categories": [
-        "AI Agents",
-        "AI Models",
-        "Vibe Coding"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "AWS had its agents build a free and open emulator for AWS. They now maintain it, too.",
-      "link": "https://thenewstack.io/aws-emulator-ai-agents",
-      "summary": "AWS on Wednesday launched an emulator for AWS called AWS Emulator. That, by itself, is interesting and may raise some The post AWS had its agents build a free and open emulator for AWS. They now maintain it, too. appeared first on The New Stack .",
-      "published": "2026-11-11T17:30:00+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Frederic Lardinois",
-      "categories": [
-        "AI",
-        "AI Agents",
-        "AI Strategy",
-        "Open Source"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "Developers have been hacking around MCP’s file-upload problem for two years. A fix is taking shape.",
-      "link": "https://thenewstack.io/mcp-file-upload-extension",
-      "summary": "The Model Context Protocol (MCP) has played an instrumental part in connecting AI assistants to external tools and data since The post Developers have been hacking around MCP’s file-upload problem for two years. A fix is taking shape. appeared first on The New Stack .",
-      "published": "2026-11-11T17:11:55+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Paul Sawers",
-      "categories": [
-        "AI",
-        "AI Agents",
-        "Model Context Protocol",
-        "Model Context Protocol (MCP)",
-        "Security"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "Python support has arrived in the guided Copilot experience for VS Code",
-      "link": "https://techcommunity.microsoft.com/t5/apps-on-azure-blog/python-support-has-arrived-in-the-guided-copilot-experience-for/ba-p/4572591",
-      "summary": "When we introduced the guided Copilot experience for building Azure apps in VS Code , we started with JavaScript and TypeScript, with Python on the roadmap. Since then, we've seen people creating Python projects with the experience, and we wanted to make sure our Python lovers had proper support....",
-      "published": "2026-11-11T16:56:47+00:00",
-      "source": "Apps on Azure",
-      "type": "article",
-      "author": "fiveisprime",
-      "categories": [],
-      "thumbnail": ""
-    },
-    {
-      "title": "Introducing CNCF User Groups: Long-lived homes for End User collaboration",
-      "link": "https://www.cncf.io/blog/2026/11/11/introducing-cncf-user-groups-long-lived-homes-for-end-user-collaboration",
-      "summary": "The CNCF End User Community is launching its User Group Program at KubeCon + CloudNativeCon North America. These are long-lived groups, each built around an industry vertical or problem domain, that serves the common need of...",
-      "published": "2026-11-11T16:41:17+00:00",
-      "source": "CNCF Blog",
-      "type": "article",
-      "author": "CNCF Staff & Technical Advisory Board (TAB)",
-      "categories": [
-        "Blog"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "The Best Free & Open Source AI Agent Tool I've Tried in 2026",
-      "link": "https://www.youtube.com/watch?v=nAQ8uENsKco",
-      "summary": "‼️Switch Rooms is free & open source\nhttps://devtoolsacademy.link/abhp\n\nAI agents inside your team's Discord, Slack, or Teams — that's what Switch Rooms from Switch AI does, and it's free and open source. In this video I show how to bring AI agents into the collaboration tools your team already...",
-      "published": "2026-11-11T16:17:38+00:00",
-      "source": "Abhishek Veeramalla",
-      "type": "video",
-      "author": "Abhishek.Veeramalla",
-      "categories": [],
-      "thumbnail": "https://i.ytimg.com/vi/nAQ8uENsKco/mqdefault.jpg"
-    },
-    {
-      "title": "Meta Wins CNCF End User Case Study Contest for Accelerating AI Infrastructure Deployments From Hours to Minutes",
-      "link": "https://www.cncf.io/announcements/2026/11/11/meta-wins-cncf-end-user-case-study-contest-for-accelerating-ai-infrastructure-deployments-from-hours-to-minutes",
-      "summary": "Using Argo CD and Kargo, Meta is building a GitOps platform to streamline application delivery across 100 Kubernetes clusters supporting AI research and inference Key Highlights SALT LAKE CITY – KubeCon + CloudNativeCon North America 2026...",
-      "published": "2026-11-11T16:00:00+00:00",
-      "source": "CNCF Blog",
-      "type": "article",
-      "author": "kthornhill",
-      "categories": [
-        "Announcements"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "CNCF Welcomes Adyen as Platinum End User Member to Advance Open Source Financial Infrastructure",
-      "link": "https://www.cncf.io/announcements/2026/11/11/cncf-welcomes-adyen-as-platinum-end-user-member-to-advance-open-source-financial-infrastructure",
-      "summary": "Operating over 100 Kubernetes clusters across €1.39T in volume, Adyen brings production-scale fintech expertise to CNCF governance and open source projects Key Highlights KUBECON + CLOUDNATIVECON NORTH AMERICA, SALT LAKE CITY – November 11, 2026 –...",
-      "published": "2026-11-11T16:00:00+00:00",
-      "source": "CNCF Blog",
-      "type": "article",
-      "author": "kthornhill",
-      "categories": [
-        "Announcements"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "Why Nitric stopped asking one AI agent to do everything",
-      "link": "https://thenewstack.io/specialized-ai-agent-workflows",
-      "summary": "We’re a team of five engineers, and we used to wake the on-call engineer three or four times a week The post Why Nitric stopped asking one AI agent to do everything appeared first on The New Stack .",
-      "published": "2026-11-11T16:00:00+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Rak Siva",
-      "categories": [
-        "AI Agents",
-        "DevOps",
-        "Model Context Protocol (MCP)",
-        "sponsor-nitric",
-        "sponsored-post-contributed"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "OpenShell on Kubernetes: A guide for platform engineers",
-      "link": "https://www.cncf.io/blog/2026/11/11/openshell-on-kubernetes-a-guide-for-platform-engineers",
-      "summary": "What OpenShell is AI agents do more than call APIs. They run shells, install packages, read files, and open network connections. Often they act on text they pulled from the internet a minute earlier. So every...",
-      "published": "2026-11-11T15:50:30+00:00",
-      "source": "CNCF Blog",
-      "type": "article",
-      "author": "Jim Bugwadia, Nirmata",
-      "categories": [
-        "Blog"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "How MCP Became Stateless: No More Handshake or Session ID",
-      "link": "https://kodekloud.com/blog/mcp-stateless",
-      "summary": "In July 2026, MCP's 2026-07-28 spec dropped the handshake and session ID. Why sticky sessions made scaling hard, and how MCP-Method helps.",
-      "published": "2026-11-11T15:39:42+00:00",
-      "source": "KodeKloud",
-      "type": "article",
-      "author": "Nimesha Jinarajadasa",
-      "categories": [
-        "MCP",
-        "AI Agents",
-        "AWS Lambda",
-        "Load Balancing",
-        "Serverless",
-        "Scalability"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "CoreWeave tests AI integrations on its cloud before you migrate",
-      "link": "https://thenewstack.io/coreweave-tests-ai-integrations",
-      "summary": "Moving an AI workload to another cloud means bringing more than a model and its data. Your serving layer, observability The post CoreWeave tests AI integrations on its cloud before you migrate appeared first on The New Stack .",
-      "published": "2026-11-11T15:00:00+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Seann Gardiner",
-      "categories": [
-        "AI Infrastructure",
-        "AI Operations",
-        "Platform Engineering",
-        "sponsor-coreweave",
-        "sponsored-post-contributed"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "Platform engineering needs to become more human…and less",
-      "link": "https://www.cncf.io/blog/2026/11/11/platform-engineering-needs-to-become-more-humanand-less",
-      "summary": "Even my family thinks I’m a little robotic. Logical, linear, sequential, methodical. But hey, I’m an engineer, and that’s part of what makes me good at my job. If I were operating on the same volatile...",
-      "published": "2026-11-11T12:00:00+00:00",
-      "source": "CNCF Blog",
-      "type": "article",
-      "author": "Alejandro Chirinos, Control Plane",
-      "categories": [
-        "Blog"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "Introducing Azure Monitor dashboards with Grafana MCP: Telemetry for AI Agents, Signed In as You",
-      "link": "https://techcommunity.microsoft.com/t5/apps-on-azure-blog/introducing-azure-monitor-dashboards-with-grafana-mcp-telemetry/ba-p/4572228",
-      "summary": "We're introducing the Azure Monitor dashboards with Grafana remote MCP server, a global Model Context Protocol (MCP) endpoint at https://mcp.dashboard.azure.com . It lets AI agents such as GitHub Copilot query Azure Monitor metrics and logs, Azure Resource Graph, Prometheus in Azure Monitor...",
-      "published": "2026-11-10T22:21:47+00:00",
-      "source": "Apps on Azure",
-      "type": "article",
-      "author": "Wuyi_Weng",
-      "categories": [],
       "thumbnail": ""
     }
   ]
