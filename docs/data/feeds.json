@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "generated_at": "2026-12-11T22:41:24.181287+00:00",
-    "total_items": 333,
+    "generated_at": "2026-12-12T21:19:21.167720+00:00",
+    "total_items": 327,
     "sources": [
       "AKS (Official)",
       "AKS Newsletter",
@@ -21,6 +21,52 @@
     ]
   },
   "items": [
+    {
+      "title": "“Supply will always trail demand”: 11 leaders on AI’s pressure on cloud infrastructure",
+      "link": "https://thenewstack.io/ai-straining-cloud-infrastructure",
+      "summary": "Over the past month, The New Stack recorded podcast interviews at two conferences: AGNTCon + MCPCon in San Jose, California, The post “Supply will always trail demand”: 11 leaders on AI’s pressure on cloud infrastructure appeared first on The New Stack .",
+      "published": "2026-12-12T17:00:00+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "TNS Staff",
+      "categories": [
+        "AI Infrastructure",
+        "Cloud Native Ecosystem",
+        "Kubernetes"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "You deleted the document. Why is your RAG assistant still quoting it?",
+      "link": "https://thenewstack.io/rag-failures-database-problems",
+      "summary": "When a RAG assistant gives a confident, wrong answer, the first instinct is to blame the model. Teams swap in The post You deleted the document. Why is your RAG assistant still quoting it? appeared first on The New Stack .",
+      "published": "2026-12-12T16:20:00+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Sharath Chandra Kampili",
+      "categories": [
+        "AI Engineering",
+        "Data",
+        "Databases",
+        "Contributed"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "OpenAI’s new coding agent is nearly 70% more likely to ignore warnings in tests",
+      "link": "https://thenewstack.io/astra-ignores-stop-warnings",
+      "summary": "OpenAI’s newest coding model is better at pushing through obstacles to finish a job, but the company’s own evaluations show The post OpenAI’s new coding agent is nearly 70% more likely to ignore warnings in tests appeared first on The New Stack .",
+      "published": "2026-12-12T15:30:00+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Amanda Caswell",
+      "categories": [
+        "AI Agents",
+        "AI Models",
+        "Security"
+      ],
+      "thumbnail": ""
+    },
     {
       "title": "Command-Line Network Troubleshooting: 8 Checks to Find the Fault",
       "link": "https://www.youtube.com/watch?v=LI06ESXlkII",
@@ -4873,136 +4919,6 @@
         "AI Agents",
         "AI Engineering",
         "Developer tools"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "Chainguard defends its choice to break the PHP security embargo: “We own the decision.”",
-      "link": "https://thenewstack.io/chainguard-php-embargo-defense",
-      "summary": "At KubeCon + CloudNativeCon North America 2026 this week, Chainguard co-founder and CTO Matt Moore defended the company’s decision to The post Chainguard defends its choice to break the PHP security embargo: “We own the decision.” appeared first on The New Stack .",
-      "published": "2026-11-12T17:03:25+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Steven J. Vaughan-Nichols",
-      "categories": [
-        "Containers",
-        "Open Source",
-        "Security"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "Google built an AI model that can’t write a sentence — and that’s the point",
-      "link": "https://thenewstack.io/google-gemini-decisions-api",
-      "summary": "Google’s new Gemini Decisions API, introduced Wednesday, is designed to handle the routine decisions that AI applications make thousands of The post Google built an AI model that can’t write a sentence — and that’s the point appeared first on The New Stack .",
-      "published": "2026-11-12T17:02:36+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Amanda Caswell",
-      "categories": [
-        "AI Engineering",
-        "AI Models",
-        "Developer tools"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "CNCF Recognizes Cloud Native Champions in 2026 Community Awards",
-      "link": "https://www.cncf.io/announcements/2026/11/12/cncf-recognizes-cloud-native-champions-in-2026-community-awards",
-      "summary": "Annual awards honor leaders, maintainers, and documentarians building open source infrastructure Key Highlights KUBECON + CLOUDNATIVECON NORTH AMERICA, SALT LAKE CITY – November 12, 2026 – The Cloud Native Computing Foundation® (CNCF®), which builds sustainable ecosystems...",
-      "published": "2026-11-12T16:00:00+00:00",
-      "source": "CNCF Blog",
-      "type": "article",
-      "author": "kthornhill",
-      "categories": [
-        "Announcements"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "The death of the 14-day patch: Surviving machine-speed vulnerability discovery",
-      "link": "https://thenewstack.io/machine-speed-vulnerability-discovery",
-      "summary": "For decades, enterprise vulnerability management ran on human time: A security researcher manually dissected a binary, traced execution paths, built The post The death of the 14-day patch: Surviving machine-speed vulnerability discovery appeared first on The New Stack .",
-      "published": "2026-11-12T15:00:00+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Ory Team",
-      "categories": [
-        "DevOps",
-        "Platform Engineering",
-        "Security",
-        "sponsor-ory",
-        "sponsored-post-contributed"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "See what AI looks like in production at Microsoft Ignite",
-      "link": "https://thenewstack.io/microsoft-ignite-2026",
-      "summary": "If you’re deciding which AI pilots to move into production, Microsoft’s Satya Nadella and Judson Althoff’s opening keynote at Microsoft Ignite The post See what AI looks like in production at Microsoft Ignite appeared first on The New Stack .",
-      "published": "2026-11-12T14:00:00+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Nick Lucchesi",
-      "categories": [
-        "AI Agents",
-        "AI Operations",
-        "AI Strategy",
-        "sponsor-microsoft",
-        "Sponsored",
-        "sponsored-post"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "Gang scheduling and topology-aware placement for AI training in Kubernetes",
-      "link": "https://www.cncf.io/blog/2026/11/12/gang-scheduling-and-topology-aware-placement-for-ai-training-in-kubernetes",
-      "summary": "Distributed AI training workloads impose complex scheduling requirements that Kubernetes’s built-in scheduler can’t meet. Kubernetes schedules pods individually and independently, but distributed training introduces two requirements that break this model: Pods must land on hardware with...",
-      "published": "2026-11-12T12:00:00+00:00",
-      "source": "CNCF Blog",
-      "type": "article",
-      "author": "David Lentz, DataDog",
-      "categories": [
-        "Blog"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "Make Your Shell Magical with Atuin | Rawkode Live",
-      "link": "https://www.youtube.com/watch?v=hpgBHtSgBUw",
-      "summary": "Pick up a Claude Code session in Codex on another machine. Find the command that fixed last month's outage. Give your agent access to an investigation you already did.\n\nAtuin creator Ellie Huxtable joins David Flanagan to explore how Atuin is bringing shell history and coding-agent sessions...",
-      "published": "2026-11-12T06:07:44+00:00",
-      "source": "Rawkode Academy",
-      "type": "video",
-      "author": "Rawkode Academy",
-      "categories": [],
-      "thumbnail": "https://i.ytimg.com/vi/hpgBHtSgBUw/mqdefault.jpg"
-    },
-    {
-      "title": "Introducing Azure Container Apps as a target workload in Azure Migrate",
-      "link": "https://techcommunity.microsoft.com/t5/apps-on-azure-blog/introducing-azure-container-apps-as-a-target-workload-in-azure/ba-p/4571669",
-      "summary": "We are excited to announce Azure Container Apps as a target workload for assessment in Azure Migrate , helping organizations evaluate existing web applications for migration to a managed, serverless container platform. This capability extends the Azure Migrate assessment experience to Azure...",
-      "published": "2026-11-12T05:51:04+00:00",
-      "source": "Apps on Azure",
-      "type": "article",
-      "author": "DeepGanguly",
-      "categories": [],
-      "thumbnail": ""
-    },
-    {
-      "title": "Median of a Data Stream: Why Two Heaps Beat Sorting",
-      "link": "https://kodekloud.com/blog/median-data-stream",
-      "summary": "Find the median of a live data stream without re-sorting: a max heap and a min heap keep the median at the boundary, with a worked example.",
-      "published": "2026-11-12T03:16:54+00:00",
-      "source": "KodeKloud",
-      "type": "article",
-      "author": "Nimesha Jinarajadasa",
-      "categories": [
-        "Data Structures",
-        "Algorithms",
-        "Heaps",
-        "Coding Interview",
-        "Streaming Data"
       ],
       "thumbnail": ""
     }
