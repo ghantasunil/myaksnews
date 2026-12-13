@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "generated_at": "2026-12-12T21:19:21.167720+00:00",
-    "total_items": 327,
+    "generated_at": "2026-12-13T20:38:55.343843+00:00",
+    "total_items": 322,
     "sources": [
       "AKS (Official)",
       "AKS Newsletter",
@@ -21,6 +21,51 @@
     ]
   },
   "items": [
+    {
+      "title": "Another tough week for DevOps and SRE engineers | NemesisIIS",
+      "link": "https://www.youtube.com/watch?v=pV_makvj-_w",
+      "summary": "Join our Discord for Career Guidance:\nwww.youtube.com/abhishekveeramalla/join\n\nFree Course on the channel\n==============================\n- Free DevOps Playlist: https://www.youtube.com/playlist?list=PLdpzxOOAlwvIKMhk8WhzN1pYoJ1YU8Csa\n- AWS Zero to Hero Playlist:...",
+      "published": "2026-12-13T17:39:20+00:00",
+      "source": "Abhishek Veeramalla",
+      "type": "video",
+      "author": "Abhishek.Veeramalla",
+      "categories": [],
+      "thumbnail": "https://i.ytimg.com/vi/pV_makvj-_w/mqdefault.jpg"
+    },
+    {
+      "title": "I’m running browser tests from my terminal in natural language",
+      "link": "https://thenewstack.io/natural-language-browser-testing",
+      "summary": "I’ve found a faster way to test my code: describe what I want to test in plain English, run it The post I’m running browser tests from my terminal in natural language appeared first on The New Stack .",
+      "published": "2026-12-13T15:30:00+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Bhawana Kumari",
+      "categories": [
+        "AI Agents",
+        "Developer tools",
+        "Software Testing",
+        "sponsor-testmu-ai",
+        "sponsored-post-contributed"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "Build a zero-shot time series forecast with Chronos-2 and InfluxDB 3",
+      "link": "https://thenewstack.io/zero-shot-forecast-chronos-influxdb",
+      "summary": "On July 22, hourly electricity demand on the Texas grid hit a record 91.1 GW. By then, the window to The post Build a zero-shot time series forecast with Chronos-2 and InfluxDB 3 appeared first on The New Stack .",
+      "published": "2026-12-13T14:30:00+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Peter Barnett",
+      "categories": [
+        "AI Engineering",
+        "Data",
+        "Databases",
+        "sponsor-influxdata",
+        "sponsored-post-contributed"
+      ],
+      "thumbnail": ""
+    },
     {
       "title": "“Supply will always trail demand”: 11 leaders on AI’s pressure on cloud infrastructure",
       "link": "https://thenewstack.io/ai-straining-cloud-infrastructure",
@@ -4797,128 +4842,6 @@
         "AI Agents",
         "AI Infrastructure",
         "Security"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "Introducing Azure Container Apps Sandboxes in Visual Studio Code",
-      "link": "https://techcommunity.microsoft.com/t5/apps-on-azure-blog/introducing-azure-container-apps-sandboxes-in-visual-studio-code/ba-p/4573296",
-      "summary": "We're introducing support for Azure Container Apps Sandboxes in the Azure Container Apps extension for Visual Studio Code . The new experience brings sandbox groups and individual sandboxes into the Azure Resources view, putting everyday sandbox operations alongside your development workflow....",
-      "published": "2026-11-13T19:44:47+00:00",
-      "source": "Apps on Azure",
-      "type": "article",
-      "author": "fiveisprime",
-      "categories": [],
-      "thumbnail": ""
-    },
-    {
-      "title": "The context problem: It’s what’s really breaking AI agents at scale",
-      "link": "https://thenewstack.io/elastic-ai-context-gap",
-      "summary": "AI models are getting smarter, tokens are getting cheaper, and agents are improving. But the context gap sits between the The post The context problem: It’s what’s really breaking AI agents at scale appeared first on The New Stack .",
-      "published": "2026-11-13T18:15:22+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Alex Wilhelm",
-      "categories": [
-        "AI",
-        "Podcast",
-        "sponsor-elastic",
-        "Sponsored",
-        "sponsored-podcast",
-        "Video"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "DeepSeek’s coding agent is too tidy for its own good — and benchmarks are punishing it",
-      "link": "https://thenewstack.io/deepseek-harness-cleanup-benchmark",
-      "summary": "DeepSeek’s open-source coding agent is losing points on a major benchmark for a habit developers usually treat as good practice: The post DeepSeek’s coding agent is too tidy for its own good — and benchmarks are punishing it appeared first on The New Stack .",
-      "published": "2026-11-13T17:56:30+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Amanda Caswell",
-      "categories": [
-        "AI Agents",
-        "AI Engineering",
-        "Open Source"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "Here’s how to teach AI agents to search like human experts",
-      "link": "https://thenewstack.io/ai-agents-retrieval-agent-ready-schema",
-      "summary": "Agentic retrieval is a hot topic for a reason: Every company wants to automate work, but they often just are The post Here’s how to teach AI agents to search like human experts appeared first on The New Stack .",
-      "published": "2026-11-13T14:50:37+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Alex Wilhelm",
-      "categories": [
-        "AI Agents",
-        "AI Engineering",
-        "Data",
-        "Large Language Models",
-        "sponsor-vespa-ai",
-        "Sponsored",
-        "sponsored-webinar"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "Azure Weekly Update - 13th November 2026",
-      "link": "https://www.youtube.com/watch?v=WoJLQWfs20s",
-      "summary": "Quick update from Brazil!!!\n\n🔎 Looking for content on a particular topic? Search the channel. If I have something it will be there!\n🤔  Due to the channel growth and number of people wanting help I no longer can answer or even read questions and they will just stay in the moderation queue never to...",
-      "published": "2026-11-13T10:45:26+00:00",
-      "source": "John Savill",
-      "type": "video",
-      "author": "John Savill's Technical Training",
-      "categories": [],
-      "thumbnail": "https://i.ytimg.com/vi/WoJLQWfs20s/mqdefault.jpg"
-    },
-    {
-      "title": "Designing an API Rate Limiter: Counter vs Token Bucket",
-      "link": "https://kodekloud.com/blog/api-rate-limiter",
-      "summary": "Design an API rate limiter: why a per-minute counter fails on bursts and minute edges, and how a token bucket in shared Redis fixes it.",
-      "published": "2026-11-13T01:58:53+00:00",
-      "source": "KodeKloud",
-      "type": "article",
-      "author": "Nimesha Jinarajadasa",
-      "categories": [
-        "System Design",
-        "Rate Limiting",
-        "API Design",
-        "Redis",
-        "Backend"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "Google’s Gemini 4 coding agent now switches models mid-task — and finishes 19% faster",
-      "link": "https://thenewstack.io/gemini-4-hydrogen-orchestrator",
-      "summary": "Google launched Gemini 4 Hydrogen on Thursday alongside a new system that changes how coding agents use AI models. Rather The post Google’s Gemini 4 coding agent now switches models mid-task — and finishes 19% faster appeared first on The New Stack .",
-      "published": "2026-11-12T21:26:08+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Amanda Caswell",
-      "categories": [
-        "AI Agents",
-        "AI Models",
-        "Developer tools"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "Google’s coding agents now /swarm for one developer. Cursor’s go multiplayer so teammates’ agents can talk.",
-      "link": "https://thenewstack.io/cursor-google-multiplayer-swarm",
-      "summary": "Coding agents are pretty good at working in parallel: one writes a new API endpoint, another updates the tests, while The post Google’s coding agents now /swarm for one developer. Cursor’s go multiplayer so teammates’ agents can talk. appeared first on The New Stack .",
-      "published": "2026-11-12T21:22:46+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Paul Sawers",
-      "categories": [
-        "AI",
-        "AI Agents",
-        "AI Engineering",
-        "Developer tools"
       ],
       "thumbnail": ""
     }
