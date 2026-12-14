@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "generated_at": "2026-12-13T20:38:55.343843+00:00",
-    "total_items": 322,
+    "generated_at": "2026-12-14T23:58:30.786069+00:00",
+    "total_items": 324,
     "sources": [
       "AKS (Official)",
       "AKS Newsletter",
@@ -21,6 +21,135 @@
     ]
   },
   "items": [
+    {
+      "title": "OpenCode wants to stop AI coding agents from rewriting the same code over and over",
+      "link": "https://thenewstack.io/opencode-persistent-javascript-repl",
+      "summary": "An AI coding agent working through a stubborn bug can end up writing the same JavaScript helper several times during The post OpenCode wants to stop AI coding agents from rewriting the same code over and over appeared first on The New Stack .",
+      "published": "2026-12-14T22:01:27+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Amanda Caswell",
+      "categories": [
+        "AI Agents",
+        "Developer tools",
+        "JavaScript"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "What carries over from NGINX to Gateway API, and what comes next",
+      "link": "https://www.cncf.io/blog/2026/12/14/what-carries-over-from-nginx-to-gateway-api-and-what-comes-next",
+      "summary": "For many Kubernetes teams, NGINX has been the front door for years. Usually, it got there through an Ingress controller. Now Kubernetes teams are exploring transitioning from the Ingress API to Gateway API, per CNCF’s recommendation,...",
+      "published": "2026-12-14T21:54:37+00:00",
+      "source": "CNCF Blog",
+      "type": "article",
+      "author": "Gee Chow, F5",
+      "categories": [
+        "Blog"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "Muse Ember 1.1 vs. Claude Haiku 5.5: More accurate at a fifth of the cost",
+      "link": "https://thenewstack.io/muse-ember-claude-haiku",
+      "summary": "Meta’s Muse Ember 1.1 isn’t smarter than Claude Haiku 5.5, but it’s more patient. Since Meta doesn’t charge extra for The post Muse Ember 1.1 vs. Claude Haiku 5.5: More accurate at a fifth of the cost appeared first on The New Stack .",
+      "published": "2026-12-14T20:14:14+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Jessica Wachtel",
+      "categories": [
+        "AI Agents",
+        "AI Engineering",
+        "AI Models",
+        "Anthropic",
+        "Large Language Models",
+        "Software Development"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "DeepSeek’s cheapest AI model just beat GPT-6.2 Sol and Claude Opus 5.5 on a coding benchmark",
+      "link": "https://thenewstack.io/deepseek-flash-parallel-calls",
+      "summary": "Developers running coding agents through DeepSeek’s API are getting a substantial performance upgrade today without having to change a line The post DeepSeek’s cheapest AI model just beat GPT-6.2 Sol and Claude Opus 5.5 on a coding benchmark appeared first on The New Stack .",
+      "published": "2026-12-14T17:51:19+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Amanda Caswell",
+      "categories": [
+        "AI Agents",
+        "AI Models",
+        "FinOps"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "“Mainstream harnesses have grown heavy”: Microsoft open-sourced a Bash-only agent that outscores Claude Code and Codex",
+      "link": "https://thenewstack.io/microsoft-freehand-agent-harness",
+      "summary": "Who should decide how an AI agent tackles a task: the people who built the harness, or the model itself? The post “Mainstream harnesses have grown heavy”: Microsoft open-sourced a Bash-only agent that outscores Claude Code and Codex appeared first on The New Stack .",
+      "published": "2026-12-14T16:02:30+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Paul Sawers",
+      "categories": [
+        "AI",
+        "AI Agents",
+        "Developer tools",
+        "Open Source"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "Auto DevOps on AWS | AWS Amplify full guide",
+      "link": "https://www.youtube.com/watch?v=LiK7JnnHjIw",
+      "summary": "Get started with AWS Amplify:\nhttps://aws.amazon.com/amplify/?trk=48644050-c070-4a5a-bfe8-61d063db97b2&sc_channel=sm/\n\nFree Course on the channel\n==============================\n- Free DevOps Playlist: https://www.youtube.com/playlist?list=PLdpzxOOAlwvIKMhk8WhzN1pYoJ1YU8Csa\n- AWS Zero to Hero...",
+      "published": "2026-12-14T15:52:52+00:00",
+      "source": "Abhishek Veeramalla",
+      "type": "video",
+      "author": "Abhishek.Veeramalla",
+      "categories": [],
+      "thumbnail": "https://i.ytimg.com/vi/LiK7JnnHjIw/mqdefault.jpg"
+    },
+    {
+      "title": "How Webflow built a multi-agent system in Source",
+      "link": "https://thenewstack.io/webflow-multi-agent-system",
+      "summary": "When one agent hands work to another, the task can get passed along, and a user decision can get left The post How Webflow built a multi-agent system in Source appeared first on The New Stack .",
+      "published": "2026-12-14T15:00:00+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Yan Xie",
+      "categories": [
+        "AI Agents",
+        "AI Engineering",
+        "Software Development",
+        "sponsor-webflow",
+        "sponsored-post-contributed"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "Prompt injection evals: Six models, one boundary, nothing left the company",
+      "link": "https://www.cncf.io/blog/2026/12/14/prompt-injection-evals-six-models-one-boundary-nothing-left-the-company",
+      "summary": "Six of twelve. Zero of twelve. Zero. Six small open-weights models from four makers read the same quarterly reports with the same instructions planted inside them. Two acted on the hidden instruction in half their attempts...",
+      "published": "2026-12-14T12:30:00+00:00",
+      "source": "CNCF Blog",
+      "type": "article",
+      "author": "Vladimir Mikhalev (CNCF Ambassador)",
+      "categories": [
+        "Blog"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "What is Hybrid Cryptography?",
+      "link": "https://www.youtube.com/watch?v=M9MIHR2L67s",
+      "summary": "In this video I walk through what hybrid cryptography is and what we need to do!\n\n▬▬▬▬▬▬  C H A P T E R S ⏰  ▬▬▬▬▬▬\n00:00 - Introduction\n00:26 - Importance of digital trust\n01:08 - Types of cryptography\n02:32 - Importance of math\n03:32 - Quantum computing challenge\n05:53 - The challenge of AI\n06:56...",
+      "published": "2026-12-13T20:59:05+00:00",
+      "source": "John Savill",
+      "type": "video",
+      "author": "John Savill's Technical Training",
+      "categories": [],
+      "thumbnail": "https://i.ytimg.com/vi/M9MIHR2L67s/mqdefault.jpg"
+    },
     {
       "title": "Another tough week for DevOps and SRE engineers | NemesisIIS",
       "link": "https://www.youtube.com/watch?v=pV_makvj-_w",
@@ -4724,124 +4853,6 @@
         "Large Language Models",
         "Software Development",
         "Software Testing"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "AWS Emulator proves agents need a verification loop. Realism is the hard part.",
-      "link": "https://thenewstack.io/aws-emulator-verification-loops",
-      "summary": "This week, Amazon Web Services released AWS Emulator, a local copy of AWS that coding agents can test against. It The post AWS Emulator proves agents need a verification loop. Realism is the hard part. appeared first on The New Stack .",
-      "published": "2026-11-14T17:30:00+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Arjun Iyer",
-      "categories": [
-        "AI Agents",
-        "AI Engineering",
-        "Software Testing",
-        "sponsor-signadot",
-        "sponsored-post-contributed"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "Claude Fable 5.2 vs. Fable 5.1: Fewer refusals, with small savings on the login fix",
-      "link": "https://thenewstack.io/claude-fable-5-2-vs-fable-5-1",
-      "summary": "Anthropic’s Claude Fable 5.2 promises fewer refusals and lower token prices, but those changes played out very differently in our The post Claude Fable 5.2 vs. Fable 5.1: Fewer refusals, with small savings on the login fix appeared first on The New Stack .",
-      "published": "2026-11-14T17:00:00+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Jessica Wachtel",
-      "categories": [
-        "AI Models",
-        "Anthropic",
-        "Security",
-        "Software Development",
-        "Software Testing"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "Web search for agents is here: Why ranking still decides the answer",
-      "link": "https://thenewstack.io/ai-agent-search-ranking",
-      "summary": "AI agents have had a URL problem for a while. When an agent needs current information but has no search The post Web search for agents is here: Why ranking still decides the answer appeared first on The New Stack .",
-      "published": "2026-11-14T16:00:00+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Bonnie Chase",
-      "categories": [
-        "AI Agents",
-        "AI Engineering",
-        "AI Infrastructure",
-        "sponsor-vespa-ai",
-        "sponsored-post-contributed"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "DuckLake 1.1 solves the absurd complexity of data lakes at AI scale",
-      "link": "https://thenewstack.io/ducklake-sql-lakehouse-metadata",
-      "summary": "How much simpler could a data lakehouse get if an ordinary SQL database kept track of its files? That’s the The post DuckLake 1.1 solves the absurd complexity of data lakes at AI scale appeared first on The New Stack .",
-      "published": "2026-11-14T15:45:04+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Jennifer Riggins",
-      "categories": [
-        "AI",
-        "Data",
-        "Databases",
-        "Open Source",
-        "sponsor-aws-marketplace",
-        "Sponsored",
-        "sponsored-podcast"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "Anthropic wants you to build on Claude. There’s a catch.",
-      "link": "https://thenewstack.io/anthropic-enterprise-developer-competition",
-      "summary": "Anthropic wants developers to build businesses on Claude, but its expansion into enterprise software is raising concerns among founders that The post Anthropic wants you to build on Claude. There’s a catch. appeared first on The New Stack .",
-      "published": "2026-11-14T15:15:00+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Amanda Caswell",
-      "categories": [
-        "AI",
-        "AI Strategy",
-        "Developer tools"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "Claude Fable 5.2 vs. GPT-6 Astra: A lower list price didn’t mean a lower bill",
-      "link": "https://thenewstack.io/claude-fable-5-2-vs-gpt-6-astra",
-      "summary": "Anthropic is positioning its new model, Claude Fable 5.2, for demanding coding and technical work. Anthropic launched Fable 5.2 on The post Claude Fable 5.2 vs. GPT-6 Astra: A lower list price didn’t mean a lower bill appeared first on The New Stack .",
-      "published": "2026-11-14T14:00:00+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Jessica Wachtel",
-      "categories": [
-        "AI",
-        "AI Agents",
-        "Anthropic",
-        "Large Language Models",
-        "Software Testing"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "Anthropic now lets you self-host Claude Managed Agents. The catch? 8 hours to act if it flags a safety risk in the software",
-      "link": "https://thenewstack.io/self-hosted-claude-managed-agents",
-      "summary": "Anthropic has unveiled a self-hosted version of its platform for building and running AI agents. Self-hosted Claude Managed Agents, as The post Anthropic now lets you self-host Claude Managed Agents. The catch? 8 hours to act if it flags a safety risk in the software appeared first on The New Stack...",
-      "published": "2026-11-13T21:29:30+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Paul Sawers",
-      "categories": [
-        "AI",
-        "AI Agents",
-        "AI Infrastructure",
-        "Security"
       ],
       "thumbnail": ""
     }
