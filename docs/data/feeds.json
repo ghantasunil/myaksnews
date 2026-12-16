@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "generated_at": "2026-12-14T23:58:30.786069+00:00",
-    "total_items": 324,
+    "generated_at": "2026-12-16T01:45:42.530661+00:00",
+    "total_items": 351,
     "sources": [
       "AKS (Official)",
       "AKS Newsletter",
@@ -21,6 +21,460 @@
     ]
   },
   "items": [
+    {
+      "title": "Inside ACR Artifact Cache: Minimizing Upstream Work",
+      "link": "https://techcommunity.microsoft.com/t5/apps-on-azure-blog/inside-acr-artifact-cache-minimizing-upstream-work/ba-p/4582548",
+      "summary": "By: Akash Singhal , Kiran Challa, Luis Dieguez , Nathan Anderson Introduction When a customer pulls an image directly from an upstream registry, the upstream performs the work needed to satisfy that pull. Pulling the same un-cached image through ACR Artifact Cache should not multiply that work just...",
+      "published": "2026-12-16T00:46:36+00:00",
+      "source": "Apps on Azure",
+      "type": "article",
+      "author": "akashsinghal",
+      "categories": [],
+      "thumbnail": ""
+    },
+    {
+      "title": "Why AWS and Hex are betting on DuckDB as AI agents drive up query costs",
+      "link": "https://thenewstack.io/hex-duckdb-agentic-analytics",
+      "summary": "Hex CEO and co-founder Barry McCardel explains how an agent-native architecture, DuckDB, and AWS infrastructure are making AI-powered data analytics faster, less expensive and more accessible. The post Why AWS and Hex are betting on DuckDB as AI agents drive up query costs appeared first on The New...",
+      "published": "2026-12-16T00:00:40+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Chris J. Preimesberger",
+      "categories": [
+        "AI Agents",
+        "AWS re:Invent",
+        "Data",
+        "Databases",
+        "Podcast",
+        "sponsor-amazon-web-services-aws",
+        "Sponsored",
+        "Video"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "Ask Datum Questions in Plain English | datumctl assistant | Edge Computing with Datum Cloud",
+      "link": "https://www.youtube.com/watch?v=XHzfVQnkJIM",
+      "summary": "Something's broken and you want answers fast. In this walkthrough, I'll use the datumctl assistant plugin to investigate a failing Datum Compute workload in plain English, have it cite the evidence and propose the smallest fix, then let it apply the change and confirm the workload is healthy...",
+      "published": "2026-12-15T23:24:05+00:00",
+      "source": "Rawkode Academy",
+      "type": "video",
+      "author": "Rawkode Academy",
+      "categories": [],
+      "thumbnail": "https://i.ytimg.com/vi/XHzfVQnkJIM/mqdefault.jpg"
+    },
+    {
+      "title": "AI rewrote legacy code and passed 4,339 tests — but the job wasn’t done",
+      "link": "https://thenewstack.io/ai-agents-rust-migration",
+      "summary": "When autonomous software development company Blitzy rewrote the Linux Bluetooth stack, BlueZ, from C to Rust, 4,339 tests passed without The post AI rewrote legacy code and passed 4,339 tests — but the job wasn’t done appeared first on The New Stack .",
+      "published": "2026-12-15T22:21:04+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Amanda Caswell",
+      "categories": [
+        "AI Agents",
+        "Rust",
+        "Software Testing"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "Nebius says model selection should be treated as a measurement problem",
+      "link": "https://thenewstack.io/open-model-inference-economics",
+      "summary": "Public benchmarks have become the default shorthand for judging open-weight models, but for engineers building production systems, they answer only The post Nebius says model selection should be treated as a measurement problem appeared first on The New Stack .",
+      "published": "2026-12-15T21:26:23+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Mark Chillingworth",
+      "categories": [
+        "AI",
+        "AI Agents",
+        "AI Engineering",
+        "AI Infrastructure",
+        "AI Models",
+        "Cloud Services",
+        "Podcast",
+        "sponsor-nebius",
+        "Sponsored",
+        "sponsored-podcast-video",
+        "Video"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "GitHub cooks up Noodles, a shared workspace for developers and their coding agents",
+      "link": "https://thenewstack.io/github-noodles-coding-agents",
+      "summary": "GitHub has announced a new collaboration tool that promises to help software development teams and their AI coding agents plan The post GitHub cooks up Noodles, a shared workspace for developers and their coding agents appeared first on The New Stack .",
+      "published": "2026-12-15T19:30:23+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Paul Sawers",
+      "categories": [
+        "AI",
+        "AI Agents",
+        "Developer tools",
+        "Software Development"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "Groundcover wants to make debugging production issues a multiplayer experience",
+      "link": "https://thenewstack.io/groundcover-ai-agents-observability",
+      "summary": "Groundcover co-founder and CEO Shahar Azulay explains how the company's new Investigations product brings engineers and AI agents together using observability to troubleshoot production issues and lay the groundwork for autonomous software operations. The post Groundcover wants to make debugging...",
+      "published": "2026-12-15T18:45:41+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Chris J. Preimesberger",
+      "categories": [
+        "AI Agents",
+        "AWS re:Invent",
+        "Observability",
+        "Operations",
+        "Podcast",
+        "sponsor-groundcover",
+        "Sponsored",
+        "sponsored-podcast",
+        "Video"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "Factory’s mobile app has no human owner — a fleet of AI agents runs it instead",
+      "link": "https://thenewstack.io/factory-workstreams-coding-agents",
+      "summary": "Factory is rolling out Workstreams, the successor to the one-shot Missions model it shipped in January. The persistent, model-agnostic harness The post Factory’s mobile app has no human owner — a fleet of AI agents runs it instead appeared first on The New Stack .",
+      "published": "2026-12-15T18:00:00+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Amanda Caswell",
+      "categories": [
+        "AI Agents",
+        "AI Engineering",
+        "Developer tools"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "Why open AI matters",
+      "link": "https://thenewstack.io/why-open-ai-matters",
+      "summary": "Read the technology press, and you’d be forgiven for thinking that there were but a few AI companies in the The post Why open AI matters appeared first on The New Stack .",
+      "published": "2026-12-15T17:57:20+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Alex Wilhelm",
+      "categories": [
+        "AI",
+        "Large Language Models",
+        "Open Source",
+        "Cautious Optimism"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "The stitched-together AI search pilot is dead. Here’s what comes next.",
+      "link": "https://thenewstack.io/elasticsearch-hybrid-vector-search",
+      "summary": "Enterprises can spend too much time and money assembling the infrastructure behind AI search. Preparing business data for retrieval is The post The stitched-together AI search pilot is dead. Here’s what comes next. appeared first on The New Stack .",
+      "published": "2026-12-15T16:55:39+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Dustin Coates",
+      "categories": [
+        "AI",
+        "AI Engineering",
+        "AI Infrastructure",
+        "Databases",
+        "sponsor-elastic",
+        "Sponsored",
+        "sponsored-post"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "AKS Community Calls - December 2026",
+      "link": "https://www.youtube.com/watch?v=vaZLwiYG_YM",
+      "summary": "",
+      "published": "2026-12-15T16:47:44+00:00",
+      "source": "AKS (Official)",
+      "type": "video",
+      "author": "Azure Kubernetes Service (AKS)",
+      "categories": [],
+      "thumbnail": "https://i.ytimg.com/vi/vaZLwiYG_YM/mqdefault.jpg"
+    },
+    {
+      "title": "Why Checkmarx says the most severe vulnerability may not be the first to fix",
+      "link": "https://thenewstack.io/checkmarx-ai-vulnerability-prioritization",
+      "summary": "Checkmarx VP of Product Management Frank Emery explains how AI-powered vulnerability detection, intelligent prioritization and automated remediation are reshaping application security for developers. The post Why Checkmarx says the most severe vulnerability may not be the first to fix appeared...",
+      "published": "2026-12-15T16:38:07+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Chris J. Preimesberger",
+      "categories": [
+        "AI",
+        "AWS re:Invent",
+        "Developer tools",
+        "Security",
+        "Podcast",
+        "sponsor-checkmarx",
+        "Sponsored",
+        "sponsored-podcast",
+        "Video"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "What’s on the agenda in Barcelona? The KubeCon + CloudNativeCon Europe 2027 schedule is live",
+      "link": "https://www.cncf.io/blog/2026/12/15/whats-on-the-agenda-in-barcelona-the-kubecon-cloudnativecon-europe-2027-schedule-is-live",
+      "summary": "What happens when AI agents become another workload that platform teams need to manage? How do we balance the growing demand for compute with the realities of infrastructure costs? And how do we maintain trust and...",
+      "published": "2026-12-15T16:27:28+00:00",
+      "source": "CNCF Blog",
+      "type": "article",
+      "author": "epower",
+      "categories": [
+        "Blog"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "Nvidia’s new Nemotron decision model gives AI agents two modes to choose from",
+      "link": "https://thenewstack.io/nvidia-nemotron-decision-model",
+      "summary": "Nvidia on Tuesday launched Nemotron 3.5 Decision, a new open decision model based on Mistral that aims to be small The post Nvidia’s new Nemotron decision model gives AI agents two modes to choose from appeared first on The New Stack .",
+      "published": "2026-12-15T16:20:57+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Frederic Lardinois",
+      "categories": [
+        "AI",
+        "AI Agents",
+        "AI Models",
+        "Open Source"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "Ops agents have arrived. The operating model hasn’t.",
+      "link": "https://thenewstack.io/multicloud-ai-ops-agents",
+      "summary": "During my 14 years building developer platforms and eCommerce services at eBay and Amazon, the most costly outages were rarely The post Ops agents have arrived. The operating model hasn’t. appeared first on The New Stack .",
+      "published": "2026-12-15T16:20:18+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Raj Nagarajan",
+      "categories": [
+        "AI Agents",
+        "AI Operations",
+        "AWS re:Invent",
+        "Platform Engineering",
+        "partner-article",
+        "sponsor-stackgen",
+        "Sponsored",
+        "sponsored-post-contributed"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "“The age of outcome engineering”: Cognition gives Devin Bots KPIs and budgets",
+      "link": "https://thenewstack.io/cognition-devin-outcomes-budgets",
+      "summary": "How do you let an AI agent work autonomously for weeks without it losing sight of its goal or running The post “The age of outcome engineering”: Cognition gives Devin Bots KPIs and budgets appeared first on The New Stack .",
+      "published": "2026-12-15T16:13:54+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Paul Sawers",
+      "categories": [
+        "AI",
+        "AI Agents",
+        "AI Engineering",
+        "FinOps"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "Teleport Zero to Hero | Day 1: Zero Trust Explained + Install & First Login",
+      "link": "https://www.youtube.com/watch?v=XixSIMpiimE",
+      "summary": "Get started with Teleport for FREE:\nhttps://fandf.co/4iTIlHH\n\nThis video is sponsored by Teleport.\n\nDay 1 of Teleport Zero to Hero:\nWhat Teleport is?\nWhy zero trust matters?\nTeleport architecture\nInstall + configure it with a live CLI.\n\nIf you're a DevOps, Cloud, or infrastructure platform engineer...",
+      "published": "2026-12-15T15:55:56+00:00",
+      "source": "Abhishek Veeramalla",
+      "type": "video",
+      "author": "Abhishek.Veeramalla",
+      "categories": [],
+      "thumbnail": "https://i.ytimg.com/vi/XixSIMpiimE/mqdefault.jpg"
+    },
+    {
+      "title": "How much are you paying your agents to relearn your logs?",
+      "link": "https://thenewstack.io/agent-log-template-mining",
+      "summary": "Better skills and runbooks won’t stop an agent from spending the opening turns of an investigation relearning what’s in your The post How much are you paying your agents to relearn your logs? appeared first on The New Stack .",
+      "published": "2026-12-15T15:30:00+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Franz Knupfer",
+      "categories": [
+        "AI",
+        "AI Agents",
+        "AI Operations",
+        "Observability",
+        "sponsor-hydrolix",
+        "Sponsored",
+        "sponsored-post"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "Fewer bugs per change, more incidents: the math of agentic development",
+      "link": "https://thenewstack.io/agentic-development-incident-math",
+      "summary": "Incident.io shared a number this fall that every engineering leader running coding agents should look at closely. In September, the The post Fewer bugs per change, more incidents: the math of agentic development appeared first on The New Stack .",
+      "published": "2026-12-15T15:30:00+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Arjun Iyer",
+      "categories": [
+        "AI Engineering",
+        "Platform Engineering",
+        "Software Testing",
+        "sponsor-signadot",
+        "sponsored-post-contributed"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "200X lower write delays: Why tiket.com replaced Postgres with ScyllaDB",
+      "link": "https://thenewstack.io/tiket-postgres-scylladb-migration",
+      "summary": "Behind all the hotels and flights that you book online, there’s a data layer processing billions of rows of dynamic The post 200X lower write delays: Why tiket.com replaced Postgres with ScyllaDB appeared first on The New Stack .",
+      "published": "2026-12-15T14:30:00+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Cynthia Dunlop",
+      "categories": [
+        "Backend development",
+        "Data",
+        "Databases",
+        "sponsor-scylladb",
+        "sponsored-post-contributed"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "From On-Premises to AKS: A GitOps Playbook for Modernizing Apps on Azure",
+      "link": "https://techcommunity.microsoft.com/t5/apps-on-azure-blog/from-on-premises-to-aks-a-gitops-playbook-for-modernizing-apps/ba-p/4582360",
+      "summary": "Why this post: Moving an application from an on-premises Kubernetes cluster or a set of virtual machines to Azure Kubernetes Service (AKS) is rarely a lift-and-shift. In most enterprises the target is a shared, governed container platform that already has opinions about identity, networking,...",
+      "published": "2026-12-15T14:03:45+00:00",
+      "source": "Apps on Azure",
+      "type": "article",
+      "author": "shwetayadav",
+      "categories": [],
+      "thumbnail": ""
+    },
+    {
+      "title": "New Zero to Hero series - Teleport Zero to Hero",
+      "link": "https://www.youtube.com/watch?v=MDqY2vcAUfA",
+      "summary": "Get started with Teleport for FREE:\nhttps://fandf.co/3X2EctJ\n\nThis video is sponsored by Teleport.\n\nAnnouncing a brand-new FREE series: Teleport Zero to Hero 🚀\n\nLearn how to securely manage access to your entire infrastructure: SSH, Kubernetes, databases, cloud consoles, and even AI agents.\n\nIf...",
+      "published": "2026-12-15T13:54:02+00:00",
+      "source": "Abhishek Veeramalla",
+      "type": "video",
+      "author": "Abhishek.Veeramalla",
+      "categories": [],
+      "thumbnail": "https://i.ytimg.com/vi/MDqY2vcAUfA/mqdefault.jpg"
+    },
+    {
+      "title": "AI coding agents keep hammering live APIs; LocalStack has a local fix",
+      "link": "https://thenewstack.io/localstack-saas-application-emulators",
+      "summary": "LocalStack styles itself as a local cloud development specialist. A slightly tautological term, we can define local cloud in this The post AI coding agents keep hammering live APIs; LocalStack has a local fix appeared first on The New Stack .",
+      "published": "2026-12-15T13:30:00+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Adrian Bridgwater",
+      "categories": [
+        "AI Agents",
+        "Cloud Native Ecosystem",
+        "Software Testing"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "“It’s never just SAP”: what SAP’s own executives really think about AI agent context",
+      "link": "https://thenewstack.io/sap-agents-business-context",
+      "summary": "SAP’s pitch for managing a business’ AI agents rests on a straightforward argument: The company also runs many of the The post “It’s never just SAP”: what SAP’s own executives really think about AI agent context appeared first on The New Stack .",
+      "published": "2026-12-15T13:00:00+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Frederic Lardinois",
+      "categories": [
+        "AI Agents",
+        "AI Strategy",
+        "Data",
+        "sponsor-sap",
+        "Sponsored",
+        "sponsored-post"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "The platform must account for what its agents do",
+      "link": "https://www.cncf.io/blog/2026/12/15/the-platform-must-account-for-what-its-agents-do",
+      "summary": "Implementing the Safe Operating Model with cloud native technologies In our previous article, The boundary problem in agentic AI is a platform problem, we established that bounded autonomy is a property of the platform an agent...",
+      "published": "2026-12-15T12:30:00+00:00",
+      "source": "CNCF Blog",
+      "type": "article",
+      "author": "William Rizzo (Kairos Maintainer | CNCF Ambassador) & Kasper Borg Nissen (CNCF and AAIF Ambassador)",
+      "categories": [
+        "Blog"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "Your company automated file transfers, so why are you still bothering someone on vacation?",
+      "link": "https://thenewstack.io/ai-file-transfer-troubleshooting",
+      "summary": "“Sorry to bother you on vacation.” Few words in the English language are as effective at ruining an otherwise perfectly The post Your company automated file transfers, so why are you still bothering someone on vacation? appeared first on The New Stack .",
+      "published": "2026-12-15T12:30:00+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Nick Lucchesi",
+      "categories": [
+        "AI",
+        "AI Operations",
+        "eBook Series Article",
+        "Observability",
+        "sponsor-fortra",
+        "Sponsored",
+        "sponsored-post"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "Why Wispr taught its AI the difference between “Carrie” and “carry”",
+      "link": "https://thenewstack.io/wispr-canto-speech-recognition",
+      "summary": "How much time do you really save dictating a message if you have to go back and edit it before The post Why Wispr taught its AI the difference between “Carrie” and “carry” appeared first on The New Stack .",
+      "published": "2026-12-15T12:00:00+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Adrian Bridgwater",
+      "categories": [
+        "AI",
+        "AI Models",
+        "Software Development"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "Kubernetes 1.38 Turns On HTTP/2 Cleartext (h2c) Probes by Default: Tested",
+      "link": "https://collabnix.com/kubernetes-1-38-h2c-http2-probes",
+      "summary": "Kubernetes 1.38 enables H2CContainerProbe by default, so httpGet probes can speak HTTP/2 cleartext with protocol: HTTP2. We ran the kubelet's own transport setup against three servers.",
+      "published": "2026-12-15T10:13:38+00:00",
+      "source": "Collabnix",
+      "type": "article",
+      "author": "Collabnix Team",
+      "categories": [
+        "Kubernetes"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "Joint Statement on sorona.xyz and Vulnerability Disclosures",
+      "link": "https://kubernetes.io/blog/2026/12/15/sorona-statement",
+      "summary": "What Happened On December 10, we learned that a website called sorona.xyz was presenting itself as a channel for the disclosure of Kubernetes and etcd vulnerabilities and providing a bug bounty for those vulnerabilities. They were subsequently contacted and asked to delist both. The only authorized...",
+      "published": "2026-12-15T00:00:00+00:00",
+      "source": "Kubernetes Blog",
+      "type": "article",
+      "author": "",
+      "categories": [],
+      "thumbnail": ""
+    },
     {
       "title": "OpenCode wants to stop AI coding agents from rewriting the same code over and over",
       "link": "https://thenewstack.io/opencode-persistent-javascript-repl",
@@ -4817,42 +5271,6 @@
         "Security",
         "Service Mesh",
         "mTLS"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "DuckDB has an answer to “bloated” database messages",
-      "link": "https://thenewstack.io/duckdb-quack-database-protocol",
-      "summary": "Older database protocols were built before big data. Some still send results row by row, repeating details like column names The post DuckDB has an answer to “bloated” database messages appeared first on The New Stack .",
-      "published": "2026-11-15T15:05:56+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Jennifer Riggins",
-      "categories": [
-        "Backend development",
-        "Data",
-        "Databases",
-        "Podcast",
-        "sponsor-aws-marketplace",
-        "Sponsored",
-        "sponsored-podcast",
-        "Video"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "Claude Fable 5.2 vs. Opus 5.5: Same scores at almost 4x the cost",
-      "link": "https://thenewstack.io/claude-fable-5-2-vs-opus-5-5",
-      "summary": "Anthropic released Claude Fable 5.2 on November 9 and said it beats Claude Opus 5.5 in almost every capability the The post Claude Fable 5.2 vs. Opus 5.5: Same scores at almost 4x the cost appeared first on The New Stack .",
-      "published": "2026-11-15T15:00:00+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Jessica Wachtel",
-      "categories": [
-        "AI",
-        "Large Language Models",
-        "Software Development",
-        "Software Testing"
       ],
       "thumbnail": ""
     }
