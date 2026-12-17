@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "generated_at": "2026-12-16T16:30:22.202190+00:00",
-    "total_items": 353,
+    "generated_at": "2026-12-17T12:07:35.964248+00:00",
+    "total_items": 351,
     "sources": [
       "AKS (Official)",
       "AKS Newsletter",
@@ -21,6 +21,200 @@
     ]
   },
   "items": [
+    {
+      "title": "Agentic ITOps in Practice: Morning CVE Checks with Azure SRE Agent",
+      "link": "https://techcommunity.microsoft.com/t5/apps-on-azure-blog/agentic-itops-in-practice-morning-cve-checks-with-azure-sre/ba-p/4583217",
+      "summary": "Whenever a critical CVSS 10.0 vulnerability drops overnight (like CVE-2026-125690 ), my morning starts with the same questions. Did we install that package on any of our Azure VMs? What about VMs that are currently stopped? And if the vendor ships separate fixes per release branch ( 15.84.7 for...",
+      "published": "2026-12-17T10:44:52+00:00",
+      "source": "Apps on Azure",
+      "type": "article",
+      "author": "yama_pan",
+      "categories": [],
+      "thumbnail": ""
+    },
+    {
+      "title": "Kubernetes 1.38: A Second kubectl delete With a Shorter Grace Period Now Really Works",
+      "link": "https://collabnix.com/kubernetes-1-38-kubelet-honors-shorter-grace-period",
+      "summary": "In Kubernetes 1.37 and older, a second delete with a shorter grace period could sit waiting on a slow HTTP preStop hook. 1.38 fixes that. We read the kubelet code for both versions and replayed it against a real slow endpoint.",
+      "published": "2026-12-17T03:43:34+00:00",
+      "source": "Collabnix",
+      "type": "article",
+      "author": "Collabnix Team",
+      "categories": [
+        "Kubernetes",
+        "kubelet",
+        "kubernetes",
+        "kubernetes-1-38",
+        "pod-termination",
+        "prestop"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "How Linux Namespaces and cgroups Make a Container",
+      "link": "https://kodekloud.com/blog/linux-namespaces-and-cgroups",
+      "summary": "A container is a Linux process that the kernel isolates with namespaces and limits with cgroups. Build one by hand with unshare and cgroup v2, then see Docker do the same.",
+      "published": "2026-12-17T03:00:00+00:00",
+      "source": "KodeKloud",
+      "type": "article",
+      "author": "Pramodh Kumar M",
+      "categories": [
+        "Linux",
+        "Docker",
+        "Containers"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "Google’s Gemini Live Duplex 1 can listen, watch, and talk at the same time",
+      "link": "https://thenewstack.io/gemini-live-duplex-voice",
+      "summary": "Google on Wednesday launched Gemini Live 1 and Gemini Live Duplex 1, two new AI models for powering real-time voice The post Google’s Gemini Live Duplex 1 can listen, watch, and talk at the same time appeared first on The New Stack .",
+      "published": "2026-12-16T23:01:14+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Frederic Lardinois",
+      "categories": [
+        "AI",
+        "AI Agents",
+        "AI Models"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "Anthropic wants AI agents to control physical hardware — interest was 46 times higher than expected",
+      "link": "https://thenewstack.io/anthropic-arm-hardware-standard",
+      "summary": "Anthropic announced Wednesday that Arm is a leading co-developer of the Model Hardware Standard (MHS), extending the specification to let The post Anthropic wants AI agents to control physical hardware — interest was 46 times higher than expected appeared first on The New Stack .",
+      "published": "2026-12-16T22:25:06+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Amanda Caswell",
+      "categories": [
+        "AI Agents",
+        "Emerging technologies",
+        "Hardware"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "Developers are putting AI agents to work. Can they see the full picture?",
+      "link": "https://thenewstack.io/opensearchcon-2027-europe-speaker-proposals",
+      "summary": "OpenSearchCon Europe is back for another two-day event on April 7-8, 2027, in Berlin, bringing together the growing OpenSearch community The post Developers are putting AI agents to work. Can they see the full picture? appeared first on The New Stack .",
+      "published": "2026-12-16T18:05:47+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Bill Doerrfeld",
+      "categories": [
+        "AI",
+        "AI Agents",
+        "Observability",
+        "Road to OpenSearchCon",
+        "sponsor-opensearch",
+        "Sponsored",
+        "sponsored-post"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "Google gave researchers 48 hours with Gemini Titanium — they found more than 100 zero-days",
+      "link": "https://thenewstack.io/gemini-titanium-cybersecurity-model",
+      "summary": "Five security researchers and research groups discovered and reported more than 100 zero-day vulnerabilities during 48 hours of early access The post Google gave researchers 48 hours with Gemini Titanium — they found more than 100 zero-days appeared first on The New Stack .",
+      "published": "2026-12-16T17:52:46+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Amanda Caswell",
+      "categories": [
+        "AI Agents",
+        "AI Models",
+        "Security"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "Frederic Lardinois is The New Stack’s new editor-in-chief",
+      "link": "https://thenewstack.io/frederic-lardinois-editor-in-chief",
+      "summary": "Frederic has covered developer tools, cloud platforms and AI for 17 years at TechCrunch, ReadWriteWeb and TNS. Now he runs The New Stack. The post Frederic Lardinois is The New Stack’s new editor-in-chief appeared first on The New Stack .",
+      "published": "2026-12-16T17:00:39+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Matthew Burns",
+      "categories": [
+        "Tech Careers"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "Kubernetes 1.38 conditional authorization, explained with Cedar",
+      "link": "https://thenewstack.io/kubernetes-conditional-authorization-cedar",
+      "summary": "A Kubernetes role can let a deployment bot update an application. That’s useful right up until someone asks a more The post Kubernetes 1.38 conditional authorization, explained with Cedar appeared first on The New Stack .",
+      "published": "2026-12-16T17:00:32+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Chris J. Preimesberger",
+      "categories": [
+        "AI Agents",
+        "Kubecon Cloudnativecon NA 2026",
+        "Kubernetes",
+        "Security",
+        "Podcast",
+        "sponsor-amazon-web-services-aws",
+        "Sponsored",
+        "Video"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "Give Claude Code Access to Datum | Datum MCP | Edge Computing with Datum Cloud",
+      "link": "https://www.youtube.com/watch?v=KWYKLUQDS_U",
+      "summary": "Your coding agent can know about your infrastructure, not just the docs. In this walkthrough, I'll add the Datum MCP server to Claude Code, sign in, and ask it about the DNS zones and records in my Datum project, with every tool call visible.\n\n00:00 Overview\n00:54 Add Datum MCP to Claude Code\n01:23...",
+      "published": "2026-12-16T17:00:22+00:00",
+      "source": "Rawkode Academy",
+      "type": "video",
+      "author": "Rawkode Academy",
+      "categories": [],
+      "thumbnail": "https://i.ytimg.com/vi/KWYKLUQDS_U/mqdefault.jpg"
+    },
+    {
+      "title": "11 tech leaders share their best advice for developers in the age of AI agents",
+      "link": "https://thenewstack.io/developer-advice-ai-agents",
+      "summary": "Over the past month, The New Stack recorded podcast interviews at two conferences: AGNTCon + MCPCon in San Jose, California, The post 11 tech leaders share their best advice for developers in the age of AI agents appeared first on The New Stack .",
+      "published": "2026-12-16T17:00:00+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "TNS Staff",
+      "categories": [
+        "AI Agents",
+        "Software Development",
+        "Tech Careers"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "Teleport Day 2: Secure access to VMs, Apps and Database (Demo included)",
+      "link": "https://www.youtube.com/watch?v=H-oMW-dWjK8",
+      "summary": "Get started for FREE:\nhttps://fandf.co/4D5TZII\n\nThis video is sponsored by Teleport.\n\nThis is Day 2 of the Teleport Zero to Hero series.\nIn this video, we secure real infrastructure with Teleport: enroll a Linux server and connect with zero SSH keys, publish a private Grafana application without...",
+      "published": "2026-12-16T16:59:33+00:00",
+      "source": "Abhishek Veeramalla",
+      "type": "video",
+      "author": "Abhishek.Veeramalla",
+      "categories": [],
+      "thumbnail": "https://i.ytimg.com/vi/H-oMW-dWjK8/mqdefault.jpg"
+    },
+    {
+      "title": "Google’s Gemini Decision 2 model glides to joint first on AI leaderboard. Nvidia’s open rival lands mid-table.",
+      "link": "https://thenewstack.io/gemini-decision-2-model-leaderboard",
+      "summary": "Decision models are all the rage. While traditional large language models (LLMs) are designed to generate content and reason through The post Google’s Gemini Decision 2 model glides to joint first on AI leaderboard. Nvidia’s open rival lands mid-table. appeared first on The New Stack .",
+      "published": "2026-12-16T16:41:57+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Paul Sawers",
+      "categories": [
+        "AI",
+        "AI Agents",
+        "AI Engineering",
+        "AI Models"
+      ],
+      "thumbnail": ""
+    },
     {
       "title": "Microsoft takes on the challenge of governing AI agents at scale",
       "link": "https://thenewstack.io/microsoft-ignite-2026-agentic-observability",
@@ -141,6 +335,17 @@
         "Sponsored",
         "Video"
       ],
+      "thumbnail": ""
+    },
+    {
+      "title": "Kubernetes v1.38: The Lotus of the Heart",
+      "link": "https://kubernetes.io/blog/2026/12/16/kubernetes-v1-38-release",
+      "summary": "Editors: Aaron Braundmeier, Arsh Sharma, Kirti Goyal, Omar Nasser, Sayan Chowdhury, Urvashi\nChoubey Similar to previous releases, the release of Kubernetes v1.38 introduces new\nStable, Beta, and Alpha features. The consistent delivery of high-quality releases underscores the\nstrength of our...",
+      "published": "2026-12-16T00:00:00+00:00",
+      "source": "Kubernetes Blog",
+      "type": "article",
+      "author": "",
+      "categories": [],
       "thumbnail": ""
     },
     {
@@ -5057,255 +5262,6 @@
       "author": "Diana Todea (CNCF Ambassador, OpenTelemetry Documentation approver, Romanian Localization maintainer)",
       "categories": [
         "Blog"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "Drift Detection When a Second Team Touches Prod: Reconciling Out-of-Hours Manual Fixes in GitOps",
-      "link": "https://collabnix.com/drift-detection-when-a-second-team-touches-prod-reconciling-out-of-hours-manual-fixes-in-gitops",
-      "summary": "GitOps has transformed how organizations manage infrastructure and application deployments by enabling declarative configurations, version control, and...",
-      "published": "2026-11-17T09:14:58+00:00",
-      "source": "Collabnix",
-      "type": "article",
-      "author": "Tanvir Kour",
-      "categories": [
-        "DevOps",
-        "Kubernetes",
-        "Argo CD",
-        "Drift Detection",
-        "Gitops",
-        "kubernetes"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "Myth vs Reality: Kubernetes Alone Does Not Make Your Workloads Portable",
-      "link": "https://collabnix.com/myth-vs-reality-kubernetes-alone-does-not-make-your-workloads-portable",
-      "summary": "Kubernetes has become synonymous with container orchestration and application deployment in the cloud-native era.",
-      "published": "2026-11-17T09:14:41+00:00",
-      "source": "Collabnix",
-      "type": "article",
-      "author": "Tanvir Kour",
-      "categories": [
-        "Kubernetes",
-        "kubernetes",
-        "Multi-Cloud",
-        "Platform Engineering",
-        "Portability"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "A Quarterly Upgrade Calendar for Clusters, Node Images and the Dependencies Nobody Owns",
-      "link": "https://collabnix.com/a-quarterly-upgrade-calendar-for-clusters-node-images-and-the-dependencies-nobody-owns",
-      "summary": "In today’s rapidly evolving digital landscape, organizations heavily reliant on Kubernetes clusters face the daunting task of managing upgrades - not just of...",
-      "published": "2026-11-17T09:13:39+00:00",
-      "source": "Collabnix",
-      "type": "article",
-      "author": "Tanvir Kour",
-      "categories": [
-        "DevOps",
-        "Kubernetes",
-        "Kubernetes Upgrades",
-        "Node Images",
-        "Patch Management",
-        "Platform Engineering"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "Network Policies Are Off by Default: Segmenting Namespaces Before an Auditor Asks",
-      "link": "https://collabnix.com/network-policies-are-off-by-default-segmenting-namespaces-before-an-auditor-asks",
-      "summary": "In the evolving landscape of cloud-native applications, Kubernetes has become the cornerstone for orchestrating containerized workloads.",
-      "published": "2026-11-17T09:13:10+00:00",
-      "source": "Collabnix",
-      "type": "article",
-      "author": "Tanvir Kour",
-      "categories": [
-        "Kubernetes",
-        "Security",
-        "Compliance",
-        "kubernetes security",
-        "Namespaces",
-        "network policies"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "Testing Restores, Not Backups: A Cluster State and Persistent Volume Recovery Drill",
-      "link": "https://collabnix.com/testing-restores-not-backups-a-cluster-state-and-persistent-volume-recovery-drill",
-      "summary": "Most teams can tell you whether last night's backup job finished. Far fewer can tell you whether they could rebuild a cluster from it.",
-      "published": "2026-11-17T09:12:48+00:00",
-      "source": "Collabnix",
-      "type": "article",
-      "author": "Tanvir Kour",
-      "categories": [
-        "DevOps",
-        "Kubernetes",
-        "Backup and Restore",
-        "Disaster Recovery",
-        "Kubernetes Backup",
-        "Persistent Volumes"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "Ransomware Meets the Cluster: Where Stateful Workloads and Object Storage Are Exposed",
-      "link": "https://collabnix.com/ransomware-meets-the-cluster-where-stateful-workloads-and-object-storage-are-exposed",
-      "summary": "Kubernetes earned its reputation on stateless services you could kill and reschedule without a second thought. That assumption aged badly.",
-      "published": "2026-11-17T09:11:45+00:00",
-      "source": "Collabnix",
-      "type": "article",
-      "author": "Tanvir Kour",
-      "categories": [
-        "Kubernetes",
-        "Security",
-        "backup",
-        "kubernetes security",
-        "Object Storage",
-        "Ransomware"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "Inside the architecture: How connectors work with Azure Functions",
-      "link": "https://techcommunity.microsoft.com/t5/apps-on-azure-blog/inside-the-architecture-how-connectors-work-with-azure-functions/ba-p/4573964",
-      "summary": "Say you run a shared support inbox. Each time a customer writes in, you want a function to read the email, pick out the important parts, and post a summary in your team's Teams channel. The business logic might be twenty lines. The rest is authorization, change detection, event delivery, and a...",
-      "published": "2026-11-17T07:52:23+00:00",
-      "source": "Apps on Azure",
-      "type": "article",
-      "author": "swapnil_nagar",
-      "categories": [],
-      "thumbnail": ""
-    },
-    {
-      "title": "Task queues in Durable Task Scheduler",
-      "link": "https://techcommunity.microsoft.com/t5/apps-on-azure-blog/task-queues-in-durable-task-scheduler/ba-p/4573962",
-      "summary": "Task queues in Durable Task Scheduler: control the pace of your work As teams scale their workflows on Durable Task Scheduler (DTS), many of them hit the same problem: the scheduler is fast, but the systems they call are not. A batch job starts 50,000 orchestrations. Each one calls a partner API...",
-      "published": "2026-11-17T05:47:27+00:00",
-      "source": "Apps on Azure",
-      "type": "article",
-      "author": "Anirudh Garg",
-      "categories": [],
-      "thumbnail": ""
-    },
-    {
-      "title": "Announcing Azure Observability Skills Plugin at Ignite 2026",
-      "link": "https://techcommunity.microsoft.com/t5/apps-on-azure-blog/announcing-azure-observability-skills-plugin-at-ignite-2026/ba-p/4573940",
-      "summary": "What if you could start troubleshooting without first figuring out how to assemble the entire observability toolbox? Your API is slow. Your agent is failing. An alert just fired. Before you can investigate, you may need to work out which telemetry source, MCP server, API, or skill can answer your...",
-      "published": "2026-11-17T01:24:42+00:00",
-      "source": "Apps on Azure",
-      "type": "article",
-      "author": "nuzhat-minhaz",
-      "categories": [],
-      "thumbnail": ""
-    },
-    {
-      "title": "Your runtime security tool is not your baseline: Silos dressed as autonomy in cloud native teams",
-      "link": "https://www.cncf.io/blog/2026/11/16/your-runtime-security-tool-is-not-your-baseline-silos-dressed-as-autonomy-in-cloud-native-teams",
-      "summary": "A deadline creates pressure, and a team decides to solve its part of the problem directly. I once saw this play out in a Kubernetes security initiative. The team had capable engineers, a clear objective and...",
-      "published": "2026-11-17T00:00:00+00:00",
-      "source": "CNCF Blog",
-      "type": "article",
-      "author": "Matteo Bisi, Reevo",
-      "categories": [
-        "Blog"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "AI agents were all over KubeCon. Production is another story",
-      "link": "https://thenewstack.io/cncf-bryce-ai-agents",
-      "summary": "AI agents are testing systems that were originally built for people, and Jonathan Bryce thinks the cloud-native community has a The post AI agents were all over KubeCon. Production is another story appeared first on The New Stack .",
-      "published": "2026-11-16T22:08:42+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Frederic Lardinois",
-      "categories": [
-        "AI",
-        "AI Agents",
-        "Cloud Native Ecosystem",
-        "Kubecon Cloudnativecon NA 2026",
-        "Podcast",
-        "sponsor-cncf",
-        "sponsored-video",
-        "Video"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "Google found hackers using autonomous AI agents to turn security patches into exploits",
-      "link": "https://thenewstack.io/autonomous-ai-exploit-agents",
-      "summary": "Google’s Threat Intelligence Group says attackers are using autonomous AI agents to reverse-engineer security patches, generate exploits, and attempt to The post Google found hackers using autonomous AI agents to turn security patches into exploits appeared first on The New Stack .",
-      "published": "2026-11-16T21:27:38+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Amanda Caswell",
-      "categories": [
-        "AI Agents",
-        "Model Context Protocol (MCP)",
-        "Security"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "Scheduling the removal of the kube-proxy IPVS backend",
-      "link": "https://kubernetes.io/blog/2026/11/16/ipvs-removal",
-      "summary": "The ipvs backend for kube-proxy was an experiment in providing a\nservice proxy implementation with better performance than the iptables backend. While it succeeded in that goal, the kernel IPVS\nAPI has turned out to be a bad match for the Kubernetes Services API,\nand the ipvs backend was never able...",
-      "published": "2026-11-16T18:35:00+00:00",
-      "source": "Kubernetes Blog",
-      "type": "article",
-      "author": "",
-      "categories": [],
-      "thumbnail": ""
-    },
-    {
-      "title": "DuckDB 2.0 goes client-server and adds an Agent Mode for coding agents",
-      "link": "https://thenewstack.io/duckdb-storage-compatibility-agents",
-      "summary": "DuckDB has always been the database you don’t have to set up: Import it into your code and start querying. The post DuckDB 2.0 goes client-server and adds an Agent Mode for coding agents appeared first on The New Stack .",
-      "published": "2026-11-16T18:22:41+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Jennifer Riggins",
-      "categories": [
-        "AI Agents",
-        "Databases",
-        "Open Source",
-        "Podcast",
-        "sponsor-amazon-web-services-aws",
-        "Sponsored",
-        "sponsored-podcast",
-        "Video"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "Dax Raad rebuilt his browser tool in Rust for $60. Then memory use fell 97%.",
-      "link": "https://thenewstack.io/opencode-browse-rust-rewrite",
-      "summary": "OpenCode developer Dax Raad says he rebuilt the project’s browser automation tool in Rust for $60, replacing the parts of The post Dax Raad rebuilt his browser tool in Rust for $60. Then memory use fell 97%. appeared first on The New Stack .",
-      "published": "2026-11-16T17:59:39+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Amanda Caswell",
-      "categories": [
-        "AI Agents",
-        "Developer tools",
-        "Rust"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "With Qwen4-Max, Alibaba puts the open source jacket back on the hanger",
-      "link": "https://thenewstack.io/qwen4-max-alibaba-open-weights",
-      "summary": "Alibaba has officially unveiled Qwen4-Max, the first model in its next-generation Qwen4 family, with a focus on complex professional tasks The post With Qwen4-Max, Alibaba puts the open source jacket back on the hanger appeared first on The New Stack .",
-      "published": "2026-11-16T16:54:17+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Paul Sawers",
-      "categories": [
-        "AI",
-        "AI Models",
-        "Open Source"
       ],
       "thumbnail": ""
     }
