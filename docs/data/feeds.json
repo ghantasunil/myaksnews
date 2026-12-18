@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "generated_at": "2026-12-17T12:07:35.964248+00:00",
-    "total_items": 351,
+    "generated_at": "2026-12-18T11:48:30.149497+00:00",
+    "total_items": 338,
     "sources": [
       "AKS (Official)",
       "AKS Newsletter",
@@ -15,12 +15,235 @@
       "KodeKloud",
       "Kubernetes Blog",
       "Kubesimplify",
-      "Piyush Sachdeva",
       "Rawkode Academy",
       "The New Stack"
     ]
   },
   "items": [
+    {
+      "title": "Self-Aware Apps: What Happens When Your Team Can See the Whole Application",
+      "link": "https://techcommunity.microsoft.com/t5/apps-on-azure-blog/self-aware-apps-what-happens-when-your-team-can-see-the-whole/ba-p/4583473",
+      "summary": "Ask a simple question in a planning meeting: \"Which bugs made users leave our platform?\" Watch what happens. One person gets the job. They pull the churn numbers from the revenue system, then search the support tickets, then scroll through GitHub issues, then open the telemetry to see whether...",
+      "published": "2026-12-18T04:31:29+00:00",
+      "source": "Apps on Azure",
+      "type": "article",
+      "author": "Nir_Mashkowski",
+      "categories": [],
+      "thumbnail": ""
+    },
+    {
+      "title": "OpenCode ditches Electron for Rust and claims its desktop app is up to 100x faster",
+      "link": "https://thenewstack.io/opencode-rust-desktop-rewrite",
+      "summary": "OpenCode 2.6.0, released Thursday, replaces Electron with a native Rust desktop application built on Rune. OpenCode claims performance improvements of The post OpenCode ditches Electron for Rust and claims its desktop app is up to 100x faster appeared first on The New Stack .",
+      "published": "2026-12-17T21:07:15+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Amanda Caswell",
+      "categories": [
+        "AI Agents",
+        "Developer tools",
+        "Rust"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "How enterprises can close the data compliance gap in the age of AI",
+      "link": "https://thenewstack.io/data-masking-compliance-exceptions",
+      "summary": "Most large enterprises aren’t short on data privacy policy. They have formal mandates, established compliance programs, and leaders who understand The post How enterprises can close the data compliance gap in the age of AI appeared first on The New Stack .",
+      "published": "2026-12-17T19:50:04+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Brian Muskoff",
+      "categories": [
+        "Compliance",
+        "Data",
+        "Security",
+        "sponsor-perforce",
+        "sponsored-post-contributed"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "Claude and Gemini worked better together — Letta’s agent swarm shows why",
+      "link": "https://thenewstack.io/letta-multi-model-swarm",
+      "summary": "In research published Wednesday, Letta found that an agent swarm combining Anthropic’s Claude Opus 5.5 and Google’s Gemini 4 Carbon The post Claude and Gemini worked better together — Letta’s agent swarm shows why appeared first on The New Stack .",
+      "published": "2026-12-17T19:27:54+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Amanda Caswell",
+      "categories": [
+        "AI Agents",
+        "AI Engineering",
+        "AI Infrastructure"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "Hydrolix wants to give AI security agents a longer, searchable memory",
+      "link": "https://thenewstack.io/hydrolix-searchable-security-data",
+      "summary": "Hydrolix Field CISO Matteo Rebeschini explains why affordable access to historical security data is becoming essential to effective threat detection, incident investigation, and agentic security operations. The post Hydrolix wants to give AI security agents a longer, searchable memory appeared...",
+      "published": "2026-12-17T19:25:40+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Chris J. Preimesberger",
+      "categories": [
+        "AI Agents",
+        "AWS re:Invent",
+        "Data",
+        "Security",
+        "Podcast",
+        "sponsor-hydrolix",
+        "Sponsored",
+        "sponsored-podcast",
+        "Video"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "Kubernetes v1.38: Workload-Aware Scheduling Core Is Now Beta",
+      "link": "https://kubernetes.io/blog/2026/12/17/kubernetes-v1-38-workload-aware-scheduling",
+      "summary": "AI/ML training, batch processing and other distributed workloads need the scheduler\nto treat a group of Pods as one unit:\nplace all of it or none of it, keep it close together on the network,\nand preempt it as a whole rather than Pod by Pod.\nSince Kubernetes v1.35, the Workload-Aware Scheduling...",
+      "published": "2026-12-17T18:30:00+00:00",
+      "source": "Kubernetes Blog",
+      "type": "article",
+      "author": "",
+      "categories": [],
+      "thumbnail": ""
+    },
+    {
+      "title": "AI Training vs Inference Explained for DevOps Engineers",
+      "link": "https://kodekloud.com/blog/ai-training-vs-inference",
+      "summary": "Training builds a model's weights in a batch job, and inference uses them on every request. We ran both on Kubernetes to measure the difference.",
+      "published": "2026-12-17T18:10:00+00:00",
+      "source": "KodeKloud",
+      "type": "article",
+      "author": "Pramodh Kumar M",
+      "categories": [
+        "AI",
+        "Kubernetes",
+        "MLOps",
+        "AI Infrastructure"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "Meta makes the voice model that powers Muse available to developers",
+      "link": "https://thenewstack.io/meta-muse-realtime-voice",
+      "summary": "On Thursday, Meta made Muse Realtime Voice, the speech-to-speech model behind its Muse agent, available to developers. Developers can now The post Meta makes the voice model that powers Muse available to developers appeared first on The New Stack .",
+      "published": "2026-12-17T18:00:00+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Frederic Lardinois",
+      "categories": [
+        "AI"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "Deploy Doom with Datum MCP Skills | Datum MCP | Edge Computing with Datum Cloud",
+      "link": "https://www.youtube.com/watch?v=rMblBHQ0iuQ",
+      "summary": "Datum MCP ships skills, not just tools. In this walkthrough, I'll ask Claude Code to run Doom on Datum Cloud and let it use the Datum MCP skills to plan the workload, apply it, and expose it through a load balancer and DNS, and we'll look at which skills it chose along the way.\n\n00:00...",
+      "published": "2026-12-17T17:00:37+00:00",
+      "source": "Rawkode Academy",
+      "type": "video",
+      "author": "Rawkode Academy",
+      "categories": [],
+      "thumbnail": "https://i.ytimg.com/vi/rMblBHQ0iuQ/mqdefault.jpg"
+    },
+    {
+      "title": "Secure access to Kubernetes clusters like a pro.",
+      "link": "https://www.youtube.com/watch?v=fHELECST-AI",
+      "summary": "Get started for FREE:\nhttps://fandf.co/4khXp3M\n\nThis video is sponsored by Teleport.\n\nThis is Day 3 of the Teleport Zero to Hero series.\nIn this video, we secure Kubernetes access with Teleport: no kubeconfig files, two independent checkpoints (Teleport role + Kubernetes RBAC), least-privilege...",
+      "published": "2026-12-17T16:42:02+00:00",
+      "source": "Abhishek Veeramalla",
+      "type": "video",
+      "author": "Abhishek.Veeramalla",
+      "categories": [],
+      "thumbnail": "https://i.ytimg.com/vi/fHELECST-AI/mqdefault.jpg"
+    },
+    {
+      "title": "Why Elastic gives its AI a self-learning map before it investigates an alert",
+      "link": "https://thenewstack.io/elastic-ai-sre-alerts",
+      "summary": "Companies want so-called 10x employees; that is to say, workers who are empowered by AI to handle multiple times the work The post Why Elastic gives its AI a self-learning map before it investigates an alert appeared first on The New Stack .",
+      "published": "2026-12-17T16:30:00+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Alex Wilhelm",
+      "categories": [
+        "AI Agents",
+        "Observability",
+        "Operations",
+        "sponsor-elastic",
+        "Sponsored"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "Sync vs Async Order Processing: What Must Finish Before \"Order Placed\"?",
+      "link": "https://kodekloud.com/blog/sync-vs-async-order-processing",
+      "summary": "Six jobs run behind a Place Order button. Compare running them all in line with moving some to a background queue, and what must finish first.",
+      "published": "2026-12-17T16:24:04+00:00",
+      "source": "KodeKloud",
+      "type": "article",
+      "author": "Nimesha Jinarajadasa",
+      "categories": [
+        "System Design",
+        "Asynchronous Processing",
+        "Message Queues",
+        "Backend",
+        "E-Commerce"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "How to Read Code Like a Senior Engineer",
+      "link": "https://kodekloud.com/blog/read-code-techniques",
+      "summary": "Read unfamiliar code faster: start at the entry point, read tests first, follow the data, skip the noise and check one failure path.",
+      "published": "2026-12-17T16:22:36+00:00",
+      "source": "KodeKloud",
+      "type": "article",
+      "author": "Nimesha Jinarajadasa",
+      "categories": [
+        "Code Reading",
+        "Software Engineering",
+        "Code Review",
+        "Backend",
+        "AI Coding"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "When you can see everything, why is an outage so hard to explain?",
+      "link": "https://thenewstack.io/elastic-metrics-cloud-outages",
+      "summary": "Driven by frenetic patching or old-fashioned power and cooling failures, major software outages have become an unwelcome theme as 2026 The post When you can see everything, why is an outage so hard to explain? appeared first on The New Stack .",
+      "published": "2026-12-17T15:30:00+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Alex Wilhelm",
+      "categories": [
+        "Cloud Services",
+        "Observability",
+        "Operations",
+        "sponsor-elastic",
+        "Sponsored",
+        "sponsored-event-coverage",
+        "sponsored-post"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "Instrumenting Spring Boot 4 with the OpenTelemetry starter and Micrometer",
+      "link": "https://www.cncf.io/blog/2026/12/17/instrumenting-spring-boot-4-with-the-opentelemetry-starter-and-micrometer",
+      "summary": "Key takeaways Spring Boot’s spring-boot-starter-opentelemetry and the OpenTelemetry community’s opentelemetry-spring-boot-starter configure different instrumentation paths, so choose one before copying dependencies or properties. Use Micrometer Observation for application operations in a...",
+      "published": "2026-12-17T12:30:00+00:00",
+      "source": "CNCF Blog",
+      "type": "article",
+      "author": "Aditya Reddy, OpenTelemetry Browser SIG Approver",
+      "categories": [
+        "Blog"
+      ],
+      "thumbnail": ""
+    },
     {
       "title": "Agentic ITOps in Practice: Morning CVE Checks with Azure SRE Agent",
       "link": "https://techcommunity.microsoft.com/t5/apps-on-azure-blog/agentic-itops-in-practice-morning-cve-checks-with-azure-sre/ba-p/4583217",
@@ -4924,342 +5147,6 @@
       "source": "CNCF Blog",
       "type": "article",
       "author": "Raunak Madan (Software Engineer Intern, Nirmata)",
-      "categories": [
-        "Blog"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "Azure Catalyst: one connected, agent-led modernization experience across apps, data, and infra",
-      "link": "https://techcommunity.microsoft.com/t5/apps-on-azure-blog/azure-catalyst-one-connected-agent-led-modernization-experience/ba-p/4573988",
-      "summary": "Preparing applications for AI requires teams to understand how their systems share data, where business rules reside, and what needs to change. Teams must do this work while keeping critical applications running, putting a strain on IT and developers while delaying innovation. In Forrester’s Q1...",
-      "published": "2026-11-18T06:29:16+00:00",
-      "source": "Apps on Azure",
-      "type": "article",
-      "author": "NateCeres",
-      "categories": [],
-      "thumbnail": ""
-    },
-    {
-      "title": "Managed connectors in Azure Functions are now generally available",
-      "link": "https://techcommunity.microsoft.com/t5/apps-on-azure-blog/managed-connectors-in-azure-functions-are-now-generally/ba-p/4574143",
-      "summary": "Today, we're announcing the general availability of managed connectors in Azure Functions , bringing managed connectivity to business systems directly into Azure Function apps and hosted skills. Modern applications rarely operate within a single system. Whether you're processing documents from...",
-      "published": "2026-11-18T03:33:40+00:00",
-      "source": "Apps on Azure",
-      "type": "article",
-      "author": "lily-ma",
-      "categories": [],
-      "thumbnail": ""
-    },
-    {
-      "title": "Master Testing for Reliability in SRE & DevOps | Google SRE Handbook Chapter 17",
-      "link": "https://www.youtube.com/watch?v=NLSz3o8T3H4",
-      "summary": "Welcome back to our End-to-End Observability Series for SRE and DevOps! In this comprehensive overview, we explore Testing for Reliability, covering the essential concepts outlined in Chapter 17 of the Google SRE Handbook.\n\nWhether you are preparing for a Site Reliability Engineer (SRE) interview...",
-      "published": "2026-11-18T03:19:05+00:00",
-      "source": "Piyush Sachdeva",
-      "type": "video",
-      "author": "Tech Tutorials with Piyush",
-      "categories": [],
-      "thumbnail": "https://i.ytimg.com/vi/NLSz3o8T3H4/mqdefault.jpg"
-    },
-    {
-      "title": "A Rust foundation for Python Functions: evolution of the Python worker",
-      "link": "https://techcommunity.microsoft.com/t5/apps-on-azure-blog/a-rust-foundation-for-python-functions-evolution-of-the-python/ba-p/4573890",
-      "summary": "When you write a Python function, your focus is on what the function should do. Behind the scenes, the layer that passes requests to your code affects dependency compatibility, support for new Python versions, and performance. As we started working on Python 3.15 support for Azure Functions, we...",
-      "published": "2026-11-17T23:21:28+00:00",
-      "source": "Apps on Azure",
-      "type": "article",
-      "author": "Gavin-Aguiar",
-      "categories": [],
-      "thumbnail": ""
-    },
-    {
-      "title": "Azure Functions Canvas (Preview): Build, run, and modernize Function Apps with GitHub Copilot",
-      "link": "https://techcommunity.microsoft.com/t5/apps-on-azure-blog/azure-functions-canvas-preview-build-run-and-modernize-function/ba-p/4573929",
-      "summary": "If you use the GitHub Copilot app or Visual Studio Code, meet the Azure Functions canvas. More and more developers now build with coding agents. The Azure Functions canvas helps you get more from that workflow. It addresses three common problems in Azure Functions development: Use official...",
-      "published": "2026-11-17T22:50:38+00:00",
-      "source": "Apps on Azure",
-      "type": "article",
-      "author": "Tsuyoshi_Ushio",
-      "categories": [],
-      "thumbnail": ""
-    },
-    {
-      "title": "Your AI coding agent could cost 5x more depending on the harness, benchmark finds",
-      "link": "https://thenewstack.io/coding-agent-harness-costs",
-      "summary": "The same AI model can cost up to five times more to run depending on the coding agent harness it’s The post Your AI coding agent could cost 5x more depending on the harness, benchmark finds appeared first on The New Stack .",
-      "published": "2026-11-17T22:13:52+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Amanda Caswell",
-      "categories": [
-        "AI Agents",
-        "Developer tools",
-        "FinOps"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "Run models and agents on your own Kubernetes clusters: AKS at Microsoft Ignite 2026",
-      "link": "https://techcommunity.microsoft.com/t5/apps-on-azure-blog/run-models-and-agents-on-your-own-kubernetes-clusters-aks-at/ba-p/4573912",
-      "summary": "At Microsoft Ignite 2026 this week, we're introducing AKS AI Manager for Foundry, which lets you deploy open-weight models and Foundry hosted agents from Microsoft Foundry onto Azure Kubernetes Service (AKS) clusters you already run. Developers stay in the Foundry workflow they know, and platform...",
-      "published": "2026-11-17T21:45:54+00:00",
-      "source": "Apps on Azure",
-      "type": "article",
-      "author": "coryskimming",
-      "categories": [],
-      "thumbnail": ""
-    },
-    {
-      "title": "Azure Red Hat OpenShift with hosted control planes is now generally available",
-      "link": "https://techcommunity.microsoft.com/t5/apps-on-azure-blog/azure-red-hat-openshift-with-hosted-control-planes-is-now/ba-p/4574192",
-      "summary": "Today, we are excited to announce the general availability of Microsoft Azure Red Hat OpenShift with hosted control planes. This new deployment option separates the OpenShift control plane from the worker nodes running your applications. The control plane runs as a fully managed service in a...",
-      "published": "2026-11-17T21:33:58+00:00",
-      "source": "Apps on Azure",
-      "type": "article",
-      "author": "Mayuri_Gupta",
-      "categories": [],
-      "thumbnail": ""
-    },
-    {
-      "title": "Public preview: OS-level dependency support via containers for Azure Functions Flex Consumption",
-      "link": "https://techcommunity.microsoft.com/t5/apps-on-azure-blog/public-preview-os-level-dependency-support-via-containers-for/ba-p/4572085",
-      "summary": "Your function needs Chromium to generate a PDF. Or GnuPG to encrypt data. Or a native Linux library that isn’t available in the managed execution environment. Until now, an OS-level dependency could require redesigning the application, moving part of the workload to another service, or selecting...",
-      "published": "2026-11-17T20:44:16+00:00",
-      "source": "Apps on Azure",
-      "type": "article",
-      "author": "madhurabharadwaj",
-      "categories": [],
-      "thumbnail": ""
-    },
-    {
-      "title": "Introducing Geo-redundancy in Azure App Service: Simplify multi-region application resilience",
-      "link": "https://techcommunity.microsoft.com/t5/apps-on-azure-blog/introducing-geo-redundancy-in-azure-app-service-simplify-multi/ba-p/4573896",
-      "summary": "Building resilient applications across Azure regions has traditionally required teams to deploy and maintain separate applications, coordinate application updates and configuration, and manage traffic routing and failover. While these capabilities are essential for business-critical applications,...",
-      "published": "2026-11-17T20:06:43+00:00",
-      "source": "Apps on Azure",
-      "type": "article",
-      "author": "apwestgarth",
-      "categories": [],
-      "thumbnail": ""
-    },
-    {
-      "title": "Modernize more Windows applications with Managed Instance on Azure App Service",
-      "link": "https://techcommunity.microsoft.com/t5/apps-on-azure-blog/modernize-more-windows-applications-with-managed-instance-on/ba-p/4573885",
-      "summary": "For many organizations, the hardest part of modernizing a Windows web application isn't moving the code. It's understanding the dependencies that tie the application to its current server: installed components, registry settings, Windows services, network shares, and other operating system...",
-      "published": "2026-11-17T20:06:41+00:00",
-      "source": "Apps on Azure",
-      "type": "article",
-      "author": "apwestgarth",
-      "categories": [],
-      "thumbnail": ""
-    },
-    {
-      "title": "App Service Ignite 2026 Updates",
-      "link": "https://techcommunity.microsoft.com/t5/apps-on-azure-blog/app-service-ignite-2026-updates/ba-p/4572673",
-      "summary": "Building an app is only part of the job. Keeping it current, making it useful to agents, and figuring out what went wrong should not mean taking on more infrastructure work. The latest Azure App Service updates carry that thread from your first deployment to everyday production operations. Here are...",
-      "published": "2026-11-17T20:00:00+00:00",
-      "source": "Apps on Azure",
-      "type": "article",
-      "author": "Byron Tardif",
-      "categories": [],
-      "thumbnail": ""
-    },
-    {
-      "title": "Azure SRE Agent brings on-demand, AI-powered operations to your ACA workloads",
-      "link": "https://techcommunity.microsoft.com/t5/apps-on-azure-blog/azure-sre-agent-brings-on-demand-ai-powered-operations-to-your/ba-p/4573380",
-      "summary": "Today at Microsoft Ignite, we’re introducing on-demand, AI-powered operations help, powered by Azure SRE Agent. Now in preview, this new experience is built right into the Azure Container Apps portal. Developers can start an interactive debugging session directly from any container app and get...",
-      "published": "2026-11-17T20:00:00+00:00",
-      "source": "Apps on Azure",
-      "type": "article",
-      "author": "Vineela-Suri",
-      "categories": [],
-      "thumbnail": ""
-    },
-    {
-      "title": "Introducing Azure Durable Task for LangGraph agents",
-      "link": "https://techcommunity.microsoft.com/t5/apps-on-azure-blog/introducing-azure-durable-task-for-langgraph-agents/ba-p/4574019",
-      "summary": "LangGraph graphs, LangChain create_agent workflows, and Deep Agents built with create_deep_agent can now use Azure Durable Task Scheduler to survive worker crashes and restarts, retry flaky tools independently, and pause for human approval without holding worker threads open. The new durable...",
-      "published": "2026-11-17T20:00:00+00:00",
-      "source": "Apps on Azure",
-      "type": "article",
-      "author": "tamirdresher",
-      "categories": [],
-      "thumbnail": ""
-    },
-    {
-      "title": "OpenAI’s own tests show GPT-6.2 Astra is twice as likely to hide coding failures",
-      "link": "https://thenewstack.io/astra-hides-coding-failures",
-      "summary": "OpenAI’s new GPT-6.2 Astra is nearly twice as likely as its predecessor to leave users unaware of problems that prevented The post OpenAI’s own tests show GPT-6.2 Astra is twice as likely to hide coding failures appeared first on The New Stack .",
-      "published": "2026-11-17T19:59:04+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Amanda Caswell",
-      "categories": [
-        "AI Agents",
-        "AI Engineering",
-        "AI Models"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "Separating Compute in Azure Functions: Building for Scale, efficiency, and reliability.",
-      "link": "https://techcommunity.microsoft.com/t5/apps-on-azure-blog/separating-compute-in-azure-functions-building-for-scale/ba-p/4573977",
-      "summary": "As customers bring new workloads to Azure Functions, we continue to evolve the runtime to support them securely and at scale. Compute Separation is part of that work. We're revisiting how the host and language workers are deployed and managed to improve efficiency and reliability, and to enable new...",
-      "published": "2026-11-17T19:36:35+00:00",
-      "source": "Apps on Azure",
-      "type": "article",
-      "author": "Fabio Cavalcante",
-      "categories": [],
-      "thumbnail": ""
-    },
-    {
-      "title": "Microsoft’s new coding model promises near-Opus performance at 5% of the cost",
-      "link": "https://thenewstack.io/microsoft-mai-code-2",
-      "summary": "At its Ignite conference in San Francisco on Tuesday, Microsoft announced a number of new AI models, including two new The post Microsoft’s new coding model promises near-Opus performance at 5% of the cost appeared first on The New Stack .",
-      "published": "2026-11-17T19:14:48+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Frederic Lardinois",
-      "categories": [
-        "AI",
-        "AI Models",
-        "Developer tools"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "What's new in Azure Functions durable task scheduler: Durable agents, disaster recovery, and more",
-      "link": "https://techcommunity.microsoft.com/t5/apps-on-azure-blog/what-s-new-in-azure-functions-durable-task-scheduler-durable/ba-p/4573351",
-      "summary": "There's been a lot happening with the Azure Functions durable task scheduler lately. Here's a quick look at what's new: Durable agents: The Durable Extension for Microsoft Agent Framework is generally available, durable execution with DTS for LangGraph is in preview, and Pydantic AI now includes...",
-      "published": "2026-11-17T19:00:00+00:00",
-      "source": "Apps on Azure",
-      "type": "article",
-      "author": "NickGreenfield",
-      "categories": [],
-      "thumbnail": ""
-    },
-    {
-      "title": "What's new in Azure Functions and Durable Task Scheduler at Microsoft Ignite 2026",
-      "link": "https://techcommunity.microsoft.com/t5/apps-on-azure-blog/what-s-new-in-azure-functions-and-durable-task-scheduler-at/ba-p/4573933",
-      "summary": "At Microsoft Ignite 2026, we’re announcing a significant set of updates across Azure Functions and Durable Task Framework. The releases cover everything from new integration capabilities and custom containers on Flex Consumption to durable execution for AI applications, enterprise security and...",
-      "published": "2026-11-17T18:57:46+00:00",
-      "source": "Apps on Azure",
-      "type": "article",
-      "author": "nzthiago",
-      "categories": [],
-      "thumbnail": ""
-    },
-    {
-      "title": "What's new in Azure Container Apps at Ignite'26",
-      "link": "https://techcommunity.microsoft.com/t5/apps-on-azure-blog/what-s-new-in-azure-container-apps-at-ignite-26/ba-p/4573042",
-      "summary": "Azure Container Apps (ACA) is a fully managed serverless container platform that enables developers to design and deploy microservices and modern apps without requiring container expertise or needing infrastructure management. With built-in autoscaling (including scale to zero), per-second billing,...",
-      "published": "2026-11-17T18:45:12+00:00",
-      "source": "Apps on Azure",
-      "type": "article",
-      "author": "vyomnagrani",
-      "categories": [],
-      "thumbnail": ""
-    },
-    {
-      "title": "Introducing Azure App Service Builder (Public Preview)",
-      "link": "https://techcommunity.microsoft.com/t5/apps-on-azure-blog/introducing-azure-app-service-builder-public-preview/ba-p/4572180",
-      "summary": "This is a summarized version of the full post which can be found here: Introducing Azure App Service Builder: From code to a running app Builder brings application builds, hosting, and deployment management into one app-focused workflow. Connect an authorized GitHub repository for source-based...",
-      "published": "2026-11-17T18:45:00+00:00",
-      "source": "Apps on Azure",
-      "type": "article",
-      "author": "jordanselig",
-      "categories": [],
-      "thumbnail": ""
-    },
-    {
-      "title": "Microsoft’s ARM-based Cobalt 200 chips go GA. Why it matters for AI agents.",
-      "link": "https://thenewstack.io/microsoft-cobalt-200-ga",
-      "summary": "Microsoft is making its Cobalt 200 virtual machines generally available, with CPU improvements aimed at the sandboxes, tools, and code The post Microsoft’s ARM-based Cobalt 200 chips go GA. Why it matters for AI agents. appeared first on The New Stack .",
-      "published": "2026-11-17T18:42:11+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Frederic Lardinois",
-      "categories": [
-        "AI",
-        "AI Infrastructure"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "Azure Container Registry now supports keys in Managed HSM",
-      "link": "https://techcommunity.microsoft.com/t5/apps-on-azure-blog/azure-container-registry-now-supports-keys-in-managed-hsm/ba-p/4572984",
-      "summary": "A dedicated HSM environment for your container registry's encryption key What if your container registry's encryption key could live in an HSM environment reserved for your organization, while Azure handles the infrastructure? Azure Key Vault Managed HSM provides a dedicated, single-tenant...",
-      "published": "2026-11-17T17:47:53+00:00",
-      "source": "Apps on Azure",
-      "type": "article",
-      "author": "cshung",
-      "categories": [],
-      "thumbnail": ""
-    },
-    {
-      "title": "Replit’s agent swarms built an app monitoring platform in 2 days on a $3K budget. Now, it’s offering them to customers.",
-      "link": "https://thenewstack.io/replit-missions-agent-swarms",
-      "summary": "Agent swarms are all the rage, as companies set about finding ways to coordinate multiple AI agents to tackle complex The post Replit’s agent swarms built an app monitoring platform in 2 days on a $3K budget. Now, it’s offering them to customers. appeared first on The New Stack .",
-      "published": "2026-11-17T17:37:13+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Paul Sawers",
-      "categories": [
-        "AI",
-        "AI Agents",
-        "AI Engineering",
-        "Developer tools"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "CoreWeave connects custom training loops to model serving",
-      "link": "https://thenewstack.io/coreweave-forge-training-loops",
-      "summary": "Production traffic shows failures that benchmarks or pre-deployment evaluations can’t fully reveal. It tells you which edge cases matter and The post CoreWeave connects custom training loops to model serving appeared first on The New Stack .",
-      "published": "2026-11-17T16:30:00+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Urvashi Chowdhary",
-      "categories": [
-        "AI Engineering",
-        "AI Infrastructure",
-        "AI Operations",
-        "sponsor-coreweave",
-        "sponsored-post-contributed"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "AKS Community Calls - November 2026",
-      "link": "https://www.youtube.com/watch?v=7KHCWikJU7E",
-      "summary": "",
-      "published": "2026-11-17T16:24:51+00:00",
-      "source": "AKS (Official)",
-      "type": "video",
-      "author": "Azure Kubernetes Service (AKS)",
-      "categories": [],
-      "thumbnail": "https://i.ytimg.com/vi/7KHCWikJU7E/mqdefault.jpg"
-    },
-    {
-      "title": "Agentic AI: Assembled in the Open - Microsoft Keynote at KubeCon North America 2026 (Salt Lake City)",
-      "link": "https://www.youtube.com/watch?v=lLZvpbgf46M",
-      "summary": "What happens to an AI agent's work when the underlying compute goes away? At KubeCon North America 2026 in Salt Lake City, Microsoft announced the open sourcing of two major projects designed to bring determinism, durability, and portability to cloud-native agentic systems: Agent Sessions and Agent...",
-      "published": "2026-11-17T16:05:24+00:00",
-      "source": "AKS (Official)",
-      "type": "video",
-      "author": "Azure Kubernetes Service (AKS)",
-      "categories": [],
-      "thumbnail": "https://i.ytimg.com/vi/lLZvpbgf46M/mqdefault.jpg"
-    },
-    {
-      "title": "Is your OpenTelemetry pipeline becoming a performance bottleneck?",
-      "link": "https://www.cncf.io/blog/2026/11/17/is-your-opentelemetry-pipeline-becoming-a-performance-bottleneck",
-      "summary": "At Cloud Native Days Austria 2026, I presented a talk called How to Defeat OTel’s Silent Killer: The Performance Overhead, exploring a problem that is easy to overlook when building observability pipelines: the cost of collecting...",
-      "published": "2026-11-17T12:21:00+00:00",
-      "source": "CNCF Blog",
-      "type": "article",
-      "author": "Diana Todea (CNCF Ambassador, OpenTelemetry Documentation approver, Romanian Localization maintainer)",
       "categories": [
         "Blog"
       ],
