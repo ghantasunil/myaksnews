@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "generated_at": "2026-12-18T11:48:30.149497+00:00",
-    "total_items": 338,
+    "generated_at": "2026-12-19T11:15:44.567723+00:00",
+    "total_items": 337,
     "sources": [
       "AKS (Official)",
       "AKS Newsletter",
@@ -20,6 +20,260 @@
     ]
   },
   "items": [
+    {
+      "title": "Ask your Azure SRE Agent where the money goes: The new FinOps plugin",
+      "link": "https://techcommunity.microsoft.com/t5/apps-on-azure-blog/ask-your-azure-sre-agent-where-the-money-goes-the-new-finops/ba-p/4583731",
+      "summary": "Your Azure SRE Agent already watches the health of your apps. With the new azure-finops plugin, it can also watch what they cost. You install the plugin, type one sentence in chat, and the agent builds a cost dashboard for you and keeps it fresh every day. FinOps (short for \"financial operations\")...",
+      "published": "2026-12-19T00:03:16+00:00",
+      "source": "Apps on Azure",
+      "type": "article",
+      "author": "puneetguptams",
+      "categories": [],
+      "thumbnail": ""
+    },
+    {
+      "title": "Meta’s Muse Glimmer 1.5 lets you run a Haiku-level coding model locally on your Mac",
+      "link": "https://thenewstack.io/meta-muse-glimmer-1-5-local",
+      "summary": "On Friday, Meta launched Muse Glimmer 1.5, a new dense 30B open-weight model that easily outperforms recent Chinese models in The post Meta’s Muse Glimmer 1.5 lets you run a Haiku-level coding model locally on your Mac appeared first on The New Stack .",
+      "published": "2026-12-18T21:00:00+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Frederic Lardinois",
+      "categories": [
+        "AI",
+        "AI Engineering",
+        "AI Models"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "Why JetBrains is betting on a future beyond the IDE",
+      "link": "https://thenewstack.io/jetbrains-ai-technical-debt",
+      "summary": "JetBrains VP of Strategy Anastasia Zemskova explains why scaling AI across engineering organizations requires more than coding agents, faster code generation and generous token budgets. The post Why JetBrains is betting on a future beyond the IDE appeared first on The New Stack .",
+      "published": "2026-12-18T19:13:52+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Chris J. Preimesberger",
+      "categories": [
+        "AI Agents",
+        "AWS re:Invent",
+        "Developer tools",
+        "Software Development",
+        "Podcast",
+        "sponsor-jetbrains",
+        "Sponsored",
+        "Video"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "Kubernetes v1.38: A Better Way to Configure File Owner of Volume Files",
+      "link": "https://kubernetes.io/blog/2026/12/18/kubernetes-v1-38-atomic-write-volume-user-fields-beta",
+      "summary": "With the recent release Kubernetes v1.38, file user ownership (UID) fields for configMap , secret , downwardAPI and projected volumes were promoted to beta. This feature is enabled by default via the AtomicWriteVolumeUserFields feature gate. The problem Many popular software requires strict file...",
+      "published": "2026-12-18T18:30:00+00:00",
+      "source": "Kubernetes Blog",
+      "type": "article",
+      "author": "",
+      "categories": [],
+      "thumbnail": ""
+    },
+    {
+      "title": "OpenAI’s new voice agent can hear you say ‘stop’ and keep working anyway",
+      "link": "https://thenewstack.io/openai-gpt-live-video",
+      "summary": "By the time you finish correcting an AI voice agent, it may have already written the wrong information to your The post OpenAI’s new voice agent can hear you say ‘stop’ and keep working anyway appeared first on The New Stack .",
+      "published": "2026-12-18T18:10:53+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Amanda Caswell",
+      "categories": [
+        "AI Agents",
+        "AI Engineering",
+        "AI Models"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "How to choose the best coding LLM for your team",
+      "link": "https://thenewstack.io/choose-best-coding-llm",
+      "summary": "The tests passed. Would you merge the code? When METR asked four open source maintainers to review 296 AI-generated pull The post How to choose the best coding LLM for your team appeared first on The New Stack .",
+      "published": "2026-12-18T18:00:00+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Prasenjit A. Sarkar",
+      "categories": [
+        "AI Engineering",
+        "Large Language Models",
+        "Software Testing",
+        "sponsor-sonarsource",
+        "sponsored-post-contributed"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "ChatGPT outgrew Markdown, and HTML was too slow. So OpenAI built a compiler for a more intelligent UI",
+      "link": "https://thenewstack.io/chatgpt-intelligent-ui-compiler",
+      "summary": "“Seeing is believing,” “a picture is worth a thousand words,” “actions speak louder than words,” and a million other sayings The post ChatGPT outgrew Markdown, and HTML was too slow. So OpenAI built a compiler for a more intelligent UI appeared first on The New Stack .",
+      "published": "2026-12-18T17:00:00+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Paul Sawers",
+      "categories": [
+        "AI",
+        "AI Engineering",
+        "Frontend Development",
+        "Large Language Models"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "Tokens, trust and ROI: Business lessons from 11 tech leaders on AI",
+      "link": "https://thenewstack.io/tokens-trust-roi-ai",
+      "summary": "Over the past month, The New Stack recorded podcast interviews at two conferences: AGNTCon + MCPCon in San Jose, California, The post Tokens, trust and ROI: Business lessons from 11 tech leaders on AI appeared first on The New Stack .",
+      "published": "2026-12-18T17:00:00+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "TNS Staff",
+      "categories": [
+        "AI Agents",
+        "AI Strategy",
+        "FinOps"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "Google’s Gemini Helium arrives 5 weeks after Hydrogen: same price, better benchmarks, fewer tokens",
+      "link": "https://thenewstack.io/google-gemini-helium-model",
+      "summary": "Google on Friday launched Gemini Helium, a new mid-tier model built for coding agents and other high-volume work. For most The post Google’s Gemini Helium arrives 5 weeks after Hydrogen: same price, better benchmarks, fewer tokens appeared first on The New Stack .",
+      "published": "2026-12-18T16:53:08+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Frederic Lardinois",
+      "categories": [
+        "AI",
+        "AI Agents",
+        "AI Models",
+        "Large Language Models"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "DeepSeek-V4.1-Flash-1214 vs. Claude Haiku 5.5: One wins again at a third of the cost",
+      "link": "https://thenewstack.io/deepseek-v4-1-flash-1214-vs-claude-haiku-5-5",
+      "summary": "When DeepSeek released DeepSeek-V4.1-Flash-1214 on December 14, it also stopped hosting its predecessor, DeepSeek-V4.1-Flash-1017. Because Flash is an open-weight model, The post DeepSeek-V4.1-Flash-1214 vs. Claude Haiku 5.5: One wins again at a third of the cost appeared first on The New Stack .",
+      "published": "2026-12-18T16:30:00+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Jessica Wachtel",
+      "categories": [
+        "AI Models",
+        "Large Language Models",
+        "Software Testing"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "Azure Weekly Update - 18th December 2026",
+      "link": "https://www.youtube.com/watch?v=jlJur2uREQg",
+      "summary": "Really quick update!\n\n🔎 Looking for content on a particular topic? Search the channel. If I have something it will be there!\n\n▬▬▬▬▬▬  C H A P T E R S ⏰  ▬▬▬▬▬▬\n00:00 - Introduction\n00:14 - New videos\n00:51 - NSP inbound access rules Service Tag support\n01:31 - Database for PostgreSQL storage...",
+      "published": "2026-12-18T16:13:32+00:00",
+      "source": "John Savill",
+      "type": "video",
+      "author": "John Savill's Technical Training",
+      "categories": [],
+      "thumbnail": "https://i.ytimg.com/vi/jlJur2uREQg/mqdefault.jpg"
+    },
+    {
+      "title": "How Aiven’s heaviest AI users cut their spending by 80%",
+      "link": "https://thenewstack.io/aiven-ai-token-costs-open-weight-models",
+      "summary": "You might be perfectly happy to pay for a frontier model to figure out why a test failed. How much The post How Aiven’s heaviest AI users cut their spending by 80% appeared first on The New Stack .",
+      "published": "2026-12-18T16:11:27+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Matthew Panzarino",
+      "categories": [
+        "AI Engineering",
+        "DevOps",
+        "Open Source",
+        "Platform Engineering",
+        "sponsor-aiven",
+        "sponsored-webinar"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "Perplexity’s new coding agent outscores Claude Code and Antigravity on a leading coding benchmark",
+      "link": "https://thenewstack.io/perplexity-engineering-coding-agent",
+      "summary": "Perplexity is the latest company to throw its hat in the AI coding agent ring with Thursday’s launch of Perplexity The post Perplexity’s new coding agent outscores Claude Code and Antigravity on a leading coding benchmark appeared first on The New Stack .",
+      "published": "2026-12-18T16:01:47+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Paul Sawers",
+      "categories": [
+        "AI",
+        "AI Agents",
+        "AI Models",
+        "Developer tools"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "Cost observability is the missing link between your AI pipeline and your CFO",
+      "link": "https://thenewstack.io/ai-cost-observability-cfo",
+      "summary": "Fifty-six percent of CEOs say AI still hasn’t moved the needle on revenue or cost, according to PwC’s 29th Global The post Cost observability is the missing link between your AI pipeline and your CFO appeared first on The New Stack .",
+      "published": "2026-12-18T16:00:00+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Shubham Thakur",
+      "categories": [
+        "AI Engineering",
+        "FinOps",
+        "Observability",
+        "sponsor-acceldata",
+        "sponsored-post-contributed"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "GPT-6.3 Astra vs. Claude Fable 5.2: One wins the rematch at one-tenth the cost",
+      "link": "https://thenewstack.io/gpt-6-3-astra-vs-claude-fable-5-2",
+      "summary": "Last month, I tested OpenAI’s GPT-6.2 Astra against Anthropic’s Claude Fable 5.2. Fable 5.2 won by two points, but those The post GPT-6.3 Astra vs. Claude Fable 5.2: One wins the rematch at one-tenth the cost appeared first on The New Stack .",
+      "published": "2026-12-18T15:37:15+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Jessica Wachtel",
+      "categories": [
+        "AI Models",
+        "Large Language Models",
+        "Software Testing"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "Kubernetes 1.38: Name Your Pod Failure Policy Rules (and What the Changelog Gets Wrong)",
+      "link": "https://collabnix.com/kubernetes-1-38-name-your-pod-failure-policy-rules-and-what-the-changelog-gets-wrong",
+      "summary": "Kubernetes 1.38 adds an alpha name field to Job podFailurePolicy rules. I ran the controller logic with the gate on and off, checked what happens when the gate is off, and built a manifest checker.",
+      "published": "2026-12-18T14:22:18+00:00",
+      "source": "Collabnix",
+      "type": "article",
+      "author": "Collabnix Team",
+      "categories": [
+        "Kubernetes"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "Istio PQC Update",
+      "link": "https://www.cncf.io/blog/2026/12/18/istio-pqc-update",
+      "summary": "Discussion regarding the recent NSA advisory on post-quantum cryptography and its implications for Istio. The Istio Product Security Working Group (PSWG), Steering Committee and Technical Oversight Committee would like to acknowledge and discuss the recent NSA...",
+      "published": "2026-12-18T12:30:00+00:00",
+      "source": "CNCF Blog",
+      "type": "article",
+      "author": "Jackie Maertens, Mitch Connors, and Francisco Herrera on behalf of the Istio PSWG, Steering Committee, and Technical Oversight Committee",
+      "categories": [
+        "Blog"
+      ],
+      "thumbnail": ""
+    },
     {
       "title": "Self-Aware Apps: What Happens When Your Team Can See the Whole Application",
       "link": "https://techcommunity.microsoft.com/t5/apps-on-azure-blog/self-aware-apps-what-happens-when-your-team-can-see-the-whole/ba-p/4583473",
@@ -4868,285 +5122,6 @@
       "source": "CNCF Blog",
       "type": "article",
       "author": "Adam Zahorscak, Fairwinds",
-      "categories": [
-        "Blog"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "Why groundcover’s CEO says agents are the power users of observability",
-      "link": "https://thenewstack.io/groundcover-coding-agents-observability",
-      "summary": "An AI coding agent can write a patch in minutes. Ask it whether that patch slows down the API endpoint The post Why groundcover’s CEO says agents are the power users of observability appeared first on The New Stack .",
-      "published": "2026-11-19T03:15:24+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Chris J. Preimesberger",
-      "categories": [
-        "AI Agents",
-        "Kubecon Cloudnativecon NA 2026",
-        "Kubernetes",
-        "Observability",
-        "Podcast",
-        "sponsor-groundcover",
-        "Sponsored",
-        "sponsored-podcast",
-        "Video"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "What to Put in .dockerignore: Heavy, Secret and Noisy Files",
-      "link": "https://kodekloud.com/blog/dockerignore",
-      "summary": "Learn what to put in .dockerignore: node_modules, .env secrets and the .git folder, why image layers keep deleted files, and the .gitignore trap.",
-      "published": "2026-11-19T03:13:55+00:00",
-      "source": "KodeKloud",
-      "type": "article",
-      "author": "Nimesha Jinarajadasa",
-      "categories": [
-        "Docker",
-        "Dockerignore",
-        "Containers",
-        "DevOps",
-        "Security"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "Google’s Gemini 4 Neon tripled its coding score without changing the model",
-      "link": "https://thenewstack.io/gemini-neon-antigravity-harness",
-      "summary": "Google’s new Gemini 4 Neon resolved 12.8% of the SWE-sweep coding benchmark using the mini-SWE harness, but that score jumped The post Google’s Gemini 4 Neon tripled its coding score without changing the model appeared first on The New Stack .",
-      "published": "2026-11-19T00:45:11+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Amanda Caswell",
-      "categories": [
-        "AI Agents",
-        "AI Models",
-        "Developer tools"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "Microsoft says Bing serves 1B people. Its next search engine isn’t for them.",
-      "link": "https://thenewstack.io/microsoft-web-iq-agents",
-      "summary": "Microsoft says its Bing search engine now has one billion monthly users. The company says those are humans — not The post Microsoft says Bing serves 1B people. Its next search engine isn’t for them. appeared first on The New Stack .",
-      "published": "2026-11-18T20:38:31+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Frederic Lardinois",
-      "categories": [
-        "AI",
-        "AI Agents",
-        "AI Strategy"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "Enable and manage Gateway API on Azure Portal",
-      "link": "https://techcommunity.microsoft.com/t5/apps-on-azure-blog/enable-and-manage-gateway-api-on-azure-portal/ba-p/4574567",
-      "summary": "Gateway API is the long-term Kubernetes standard for ingress and L7 traffic management. Compared with the traditional Ingress resource, Gateway API separates infrastructure entry points from routing configuration, giving platform and application teams clearer ownership boundaries and a more...",
-      "published": "2026-11-18T20:32:19+00:00",
-      "source": "Apps on Azure",
-      "type": "article",
-      "author": "mjranda",
-      "categories": [],
-      "thumbnail": ""
-    },
-    {
-      "title": "“The best escape room players that you’ve ever met”: What Red Hat’s AI architect really thinks about agents.",
-      "link": "https://thenewstack.io/openshell-ai-agent-security",
-      "summary": "Last week at KubeCon + CloudNativeCon North America, a major gathering of the open-source and cloud-native communities, many speakers — The post “The best escape room players that you’ve ever met”: What Red Hat’s AI architect really thinks about agents. appeared first on The New Stack .",
-      "published": "2026-11-18T20:25:18+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Steven J. Vaughan-Nichols",
-      "categories": [
-        "AI Agents",
-        "Containers",
-        "Kubecon Cloudnativecon NA 2026",
-        "Security"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "Qwen4-Max vs. Claude Opus 5.5: The cheaper model costs you somewhere else.",
-      "link": "https://thenewstack.io/qwen4-max-vs-claude-opus-5-5",
-      "summary": "Qwen4-Max, made available in preview to Token Plan subscribers on November 11 and generally released on November 16, is quite The post Qwen4-Max vs. Claude Opus 5.5: The cheaper model costs you somewhere else. appeared first on The New Stack .",
-      "published": "2026-11-18T19:10:39+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Jessica Wachtel",
-      "categories": [
-        "AI",
-        "AI Models",
-        "Anthropic",
-        "Large Language Models",
-        "Software Testing"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "OpenAI spent $1.2 million finding nearly 1,000 Linux security flaws. Sam Altman says this is just the beginning.",
-      "link": "https://thenewstack.io/openai-entire-ai-stack",
-      "summary": "OpenAI spent approximately $1.2 million in API costs to generate working exploits for 948 Linux kernel vulnerabilities. At The New The post OpenAI spent $1.2 million finding nearly 1,000 Linux security flaws. Sam Altman says this is just the beginning. appeared first on The New Stack .",
-      "published": "2026-11-18T18:17:50+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Amanda Caswell",
-      "categories": [
-        "AI Agents",
-        "AI Infrastructure",
-        "AI Strategy"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "AI needs fresh data. Vector indexing is getting in the way",
-      "link": "https://thenewstack.io/gpu-accelerated-vector-indexing",
-      "summary": "It’s not a revelation to say AI workflows are changing enterprise infrastructure. What gets less attention, though, is how they’re The post AI needs fresh data. Vector indexing is getting in the way appeared first on The New Stack .",
-      "published": "2026-11-18T17:11:35+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Meredith Shubel",
-      "categories": [
-        "AI",
-        "AI Infrastructure",
-        "Databases",
-        "Hardware",
-        "sponsor-elastic",
-        "Sponsored",
-        "sponsored-post"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "Azure SRE Agent now natively supports AWS and Google Cloud",
-      "link": "https://techcommunity.microsoft.com/t5/apps-on-azure-blog/azure-sre-agent-now-natively-supports-aws-and-google-cloud/ba-p/4569556",
-      "summary": "The alert is in Azure. The next clue may be in AWS. Imagine an inventory API running on Azure Container Apps starts returning errors. Azure telemetry shows requests failing, but the application reads its data from an Amazon DynamoDB table. Is the container app unhealthy, or is the database...",
-      "published": "2026-11-18T17:00:00+00:00",
-      "source": "Apps on Azure",
-      "type": "article",
-      "author": "Rajneeshmitharwal",
-      "categories": [],
-      "thumbnail": ""
-    },
-    {
-      "title": "How Orkes ParticleDB turns an impressive demo into a remarkable application",
-      "link": "https://thenewstack.io/orkes-particledb-agentic-database",
-      "summary": "Building an AI agent that performs an impressive demonstration is one thing. Building one that can reliably process financial transactions, The post How Orkes ParticleDB turns an impressive demo into a remarkable application appeared first on The New Stack .",
-      "published": "2026-11-18T16:54:44+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Chris J. Preimesberger",
-      "categories": [
-        "AI Agents",
-        "AI Infrastructure",
-        "Databases",
-        "Podcast",
-        "sponsor-orkes",
-        "Sponsored",
-        "sponsored-podcast",
-        "Video"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "200 OK is dead as an AI agent health signal. Here’s what comes next.",
-      "link": "https://thenewstack.io/silent-ai-agent-failures",
-      "summary": "A customer asks whether they can swap unworn boots for a size 10. The agent replies, in under a second, The post 200 OK is dead as an AI agent health signal. Here’s what comes next. appeared first on The New Stack .",
-      "published": "2026-11-18T16:00:00+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Boris Chabeda",
-      "categories": [
-        "AI Agents",
-        "AI Engineering",
-        "Observability",
-        "sponsor-andela",
-        "sponsored-post-contributed"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "S3 vs. ScyllaDB for tiny telemetry: What Red Canary learned the hard way",
-      "link": "https://thenewstack.io/scylladb-s3-tiny-telemetry",
-      "summary": "At Red Canary, storing large amounts of small data is a big deal.  Their Linux Endpoint Detection and Response (EDR) The post S3 vs. ScyllaDB for tiny telemetry: What Red Canary learned the hard way appeared first on The New Stack .",
-      "published": "2026-11-18T15:00:00+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Cynthia Dunlop",
-      "categories": [
-        "Databases",
-        "FinOps",
-        "Storage",
-        "sponsor-scylladb",
-        "sponsored-post-contributed"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "What’s new in Azure SRE Agent at Microsoft Ignite 2026",
-      "link": "https://techcommunity.microsoft.com/t5/apps-on-azure-blog/what-s-new-in-azure-sre-agent-at-microsoft-ignite-2026/ba-p/4573607",
-      "summary": "Over the past year, teams have moved Azure SRE Agent from exploratory pilots into the work that keeps their services running: incident response, debugging deployments, triaging new issues, and the routine, proactive work that happens between them. That shift changes what customers ask of us. The...",
-      "published": "2026-11-18T14:15:23+00:00",
-      "source": "Apps on Azure",
-      "type": "article",
-      "author": "sanchitmehta",
-      "categories": [],
-      "thumbnail": ""
-    },
-    {
-      "title": "Beyond the pilot: Scaling Azure SRE Agent across your enterprise",
-      "link": "https://techcommunity.microsoft.com/t5/apps-on-azure-blog/beyond-the-pilot-scaling-azure-sre-agent-across-your-enterprise/ba-p/4573349",
-      "summary": "For organizations modernizing with AI, deploying a successful first agent is only the beginning. The real test is moving from a pilot into the core workflows that keep the business running, such as incident response, change management, and on-call operations. That shift brings new questions into...",
-      "published": "2026-11-18T14:00:00+00:00",
-      "source": "Apps on Azure",
-      "type": "article",
-      "author": "Cary_Chai",
-      "categories": [],
-      "thumbnail": ""
-    },
-    {
-      "title": "Why verification, not generation, is your secret to AI coding ROI",
-      "link": "https://thenewstack.io/ai-code-verification-gap",
-      "summary": "For two years, the question around AI coding was whether agents could write good code. Developers have largely answered it: The post Why verification, not generation, is your secret to AI coding ROI appeared first on The New Stack .",
-      "published": "2026-11-18T14:00:00+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Anirban Chatterjee",
-      "categories": [
-        "AI Agents",
-        "AI Engineering",
-        "Software Development",
-        "sponsor-sonarsource",
-        "sponsored-post-contributed"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "“Collaboration over competition”: Hugging Face hands model inference traffic to OpenRouter",
-      "link": "https://thenewstack.io/hugging-face-openrouter-inference",
-      "summary": "Hugging Face and OpenRouter have announced a partnership that promises to make AI model inference faster and more reliable for The post “Collaboration over competition”: Hugging Face hands model inference traffic to OpenRouter appeared first on The New Stack .",
-      "published": "2026-11-18T13:39:13+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Paul Sawers",
-      "categories": [
-        "AI",
-        "AI Infrastructure",
-        "Large Language Models",
-        "Open Source"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "Optimizing Kubernetes admission control: Where Kyverno’s CEL admission cost actually goes",
-      "link": "https://www.cncf.io/blog/2026/11/18/optimizing-kubernetes-admission-control-where-kyvernos-cel-admission-cost-actually-goes",
-      "summary": "Kyverno’s CEL (Common Expression Language)-based engines exist to evaluate policy expressions. So when we profiled the admission path, we expected to find the bulk of the cost in CEL evaluation. It was not there. About 86%...",
-      "published": "2026-11-18T12:30:00+00:00",
-      "source": "CNCF Blog",
-      "type": "article",
-      "author": "Raunak Madan (Software Engineer Intern, Nirmata)",
       "categories": [
         "Blog"
       ],
