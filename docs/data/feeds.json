@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "generated_at": "2026-12-19T11:15:44.567723+00:00",
-    "total_items": 337,
+    "generated_at": "2026-12-20T11:25:04.259741+00:00",
+    "total_items": 328,
     "sources": [
       "AKS (Official)",
       "AKS Newsletter",
@@ -20,6 +20,83 @@
     ]
   },
   "items": [
+    {
+      "title": "Kubernetes 1.38: Ask the API Server to Skip managedFields With One Accept Header (ManagedFieldsOptOut)",
+      "link": "https://collabnix.com/kubernetes-1-38-drop-managedfields-accept-header",
+      "summary": "Kubernetes 1.38 lets clients add drop=metadata.managedFields to the Accept header so kube-apiserver strips managedFields before encoding. How the alpha gates work, what happens with wrong values, and a script to measure your savings. The post Kubernetes 1.38: Ask the API Server to Skip...",
+      "published": "2026-12-20T03:37:54+00:00",
+      "source": "Collabnix",
+      "type": "article",
+      "author": "Collabnix Team",
+      "categories": [
+        "Kubernetes"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "What Is a Reasoning Model and When Should You Use One",
+      "link": "https://kodekloud.com/blog/what-is-a-reasoning-model",
+      "summary": "How reasoning models think before they answer, what thinking tokens cost, and a hands on Ollama lab that runs one question with thinking on and off.",
+      "published": "2026-12-19T18:10:00+00:00",
+      "source": "KodeKloud",
+      "type": "article",
+      "author": "Pramodh Kumar M",
+      "categories": [
+        "AI Models",
+        "LLM",
+        "Generative AI"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "One engineer just rebuilt code review around his AI outages. Here’s why it matters for reviewers.",
+      "link": "https://thenewstack.io/ai-code-review-rubric-2",
+      "summary": "When AI writes most of the syntax, the scarce skill on an engineering team changes. Producing a working endpoint is The post One engineer just rebuilt code review around his AI outages. Here’s why it matters for reviewers. appeared first on The New Stack .",
+      "published": "2026-12-19T16:30:00+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Zziwa Raymond Ian",
+      "categories": [
+        "AI Engineering",
+        "Developer tools",
+        "Software Development",
+        "sponsor-andela",
+        "sponsored-post-contributed"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "Your agent’s answer was wrong. Every dashboard showed green.",
+      "link": "https://thenewstack.io/ai-agent-observability-decisions",
+      "summary": "Your agent answers a question. The answer is wrong. Every dashboard shows green. By every traditional measure, it worked. The The post Your agent’s answer was wrong. Every dashboard showed green. appeared first on The New Stack .",
+      "published": "2026-12-19T15:30:00+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Sonam Jain",
+      "categories": [
+        "AI Agents",
+        "AI Operations",
+        "Observability",
+        "sponsor-acceldata",
+        "sponsored-post-contributed"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "Anthropic built a programming language to verify AI-generated code — but there’s a catch",
+      "link": "https://thenewstack.io/anthropic-rattle-verified-language",
+      "summary": "Anthropic has released Rattle, a Rust-like programming language that incorporates formal verification into the build process, potentially changing how engineering The post Anthropic built a programming language to verify AI-generated code — but there’s a catch appeared first on The New Stack .",
+      "published": "2026-12-19T15:30:00+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Amanda Caswell",
+      "categories": [
+        "AI Engineering",
+        "Developer tools",
+        "Programming Languages"
+      ],
+      "thumbnail": ""
+    },
     {
       "title": "Ask your Azure SRE Agent where the money goes: The new FinOps plugin",
       "link": "https://techcommunity.microsoft.com/t5/apps-on-azure-blog/ask-your-azure-sre-agent-where-the-money-goes-the-new-finops/ba-p/4583731",
@@ -4899,229 +4976,6 @@
       "source": "CNCF Blog",
       "type": "article",
       "author": "Afzal Ansari (CNCF Ambassador)",
-      "categories": [
-        "Blog"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "Container vs Virtual Machine: What Each One Splits",
-      "link": "https://kodekloud.com/blog/container-vs-virtual-machine",
-      "summary": "VMs split a server's hardware so each gets its own OS. Containers split one OS into private rooms. See what each isolates, with diagrams.",
-      "published": "2026-11-20T08:22:04+00:00",
-      "source": "KodeKloud",
-      "type": "article",
-      "author": "Nimesha Jinarajadasa",
-      "categories": [
-        "Containers",
-        "Virtual Machines",
-        "Docker",
-        "Virtualization",
-        "DevOps"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "Introducing Azure SRE Agent in Azure Managed Grafana: The Dashboard as Command Center",
-      "link": "https://techcommunity.microsoft.com/t5/apps-on-azure-blog/introducing-azure-sre-agent-in-azure-managed-grafana-the/ba-p/4575039",
-      "summary": "We're introducing the Azure SRE Agent integration in Azure Managed Grafana , now in preview. Pair an Azure SRE Agent with your Grafana workspace, and an agent icon appears in the toolbar of your dashboards. Select it, and the agent opens in a pane beside the dashboard you're looking at. It reads...",
-      "published": "2026-11-20T06:01:47+00:00",
-      "source": "Apps on Azure",
-      "type": "article",
-      "author": "Wuyi_Weng",
-      "categories": [],
-      "thumbnail": ""
-    },
-    {
-      "title": "Does your AI agent need an LLM to decide what to do next?",
-      "link": "https://thenewstack.io/aws-decider-models-agents",
-      "summary": "Say “good morning” to an AI agent, and it might search its long-term memory before saying hello back. Somewhere in The post Does your AI agent need an LLM to decide what to do next? appeared first on The New Stack .",
-      "published": "2026-11-20T01:37:32+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Chris J. Preimesberger",
-      "categories": [
-        "AI Agents",
-        "AI Engineering",
-        "AI Models",
-        "Podcast",
-        "sponsor-amazon-web-services-aws",
-        "Sponsored",
-        "sponsored-podcast",
-        "Video"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "Google just gave Gemini the run of your Mac — three days after Apple tightened the rules",
-      "link": "https://thenewstack.io/gemini-mac-computer-use",
-      "summary": "Google is adding computer use to its Gemini app for macOS. The assistant can now work across desktop applications and The post Google just gave Gemini the run of your Mac — three days after Apple tightened the rules appeared first on The New Stack .",
-      "published": "2026-11-19T21:35:09+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Amanda Caswell",
-      "categories": [
-        "AI Agents",
-        "Emerging technologies",
-        "Security"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "An engineer didn’t message his AI for 22 of 44 days. It built an Android app anyway.",
-      "link": "https://thenewstack.io/cognition-devin-bots-management",
-      "summary": "Cognition has spent nearly three years developing Devin as an autonomous engineer that takes a ticket and ships a pull The post An engineer didn’t message his AI for 22 of 44 days. It built an Android app anyway. appeared first on The New Stack .",
-      "published": "2026-11-19T20:22:18+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Amanda Caswell",
-      "categories": [
-        "AI Agents",
-        "AI Engineering",
-        "Developer tools"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "“Be ready for change”: AAIF’s CTO on why the agent stack won’t settle",
-      "link": "https://thenewstack.io/agentic-ai-foundation-projects",
-      "summary": "If you’ve spent any time over the past year trying to get AI agents to talk to each other without The post “Be ready for change”: AAIF’s CTO on why the agent stack won’t settle appeared first on The New Stack .",
-      "published": "2026-11-19T18:24:12+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Chris J. Preimesberger",
-      "categories": [
-        "AI",
-        "AI Agents",
-        "AI Infrastructure",
-        "Open Source",
-        "Podcast",
-        "Sponsored",
-        "sponsored-podcast",
-        "Video"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "IDrive wants to back up your coding agents, too",
-      "link": "https://thenewstack.io/idrive-ai-agents-backup",
-      "summary": "Coding agents need backups, too, or at least that’s what IDrive is arguing. Backup and storage service IDrive on Thursday The post IDrive wants to back up your coding agents, too appeared first on The New Stack .",
-      "published": "2026-11-19T17:31:44+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Frederic Lardinois",
-      "categories": [
-        "AI",
-        "AI Agents",
-        "Developer tools"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "Day-9 | AI Agents Zero to Hero | AI Agent Observability with Demo",
-      "link": "https://www.youtube.com/watch?v=iJeF6fX5Wlo",
-      "summary": "Create your FREE account:\nhttps://fandf.co/46pq5QJ\n\nThis is the ninth episode of Building an AI Agent Zero to Hero using Google Cloud Gemini platform and Agents CLI.\nIn this video, we implement end-to-end observability for our AI agent - traces, logs, and metrics on Google Cloud. So, we can see...",
-      "published": "2026-11-19T17:30:06+00:00",
-      "source": "Abhishek Veeramalla",
-      "type": "video",
-      "author": "Abhishek.Veeramalla",
-      "categories": [],
-      "thumbnail": "https://i.ytimg.com/vi/iJeF6fX5Wlo/mqdefault.jpg"
-    },
-    {
-      "title": "A “headless Slack”: Vercel’s new message board lets Claude Code and Codex agents work together",
-      "link": "https://thenewstack.io/vercel-board-agent-swarms",
-      "summary": "For AI agents to work together effectively, they need a way to communicate and divvy up tasks — much as The post A “headless Slack”: Vercel’s new message board lets Claude Code and Codex agents work together appeared first on The New Stack .",
-      "published": "2026-11-19T16:58:48+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Paul Sawers",
-      "categories": [
-        "AI",
-        "AI Agents",
-        "Developer tools",
-        "Security"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "Where should AI workloads run? Probably next to the data.",
-      "link": "https://thenewstack.io/ai-workloads-data-gravity",
-      "summary": "AWS raised prices on EC2 Capacity Blocks, its reserved GPU capacity, by about 15% in January and about 20% in The post Where should AI workloads run? Probably next to the data. appeared first on The New Stack .",
-      "published": "2026-11-19T16:30:00+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Shubham Thakur",
-      "categories": [
-        "AI Infrastructure",
-        "AI Strategy",
-        "Data",
-        "sponsor-acceldata",
-        "sponsored-post-contributed"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "How Amazon ECS handles blue/green, canary, and linear deployments",
-      "link": "https://thenewstack.io/amazon-ecs-deployment-strategies",
-      "summary": "Deploying containers safely at scale can mean assembling your own system: traffic-splitting logic, alarm evaluation, rollback automation, approval gates. It’s The post How Amazon ECS handles blue/green, canary, and linear deployments appeared first on The New Stack .",
-      "published": "2026-11-19T16:00:00+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Simon Gao",
-      "categories": [
-        "CI/CD",
-        "Cloud Services",
-        "Containers",
-        "sponsor-aws-marketplace",
-        "sponsored-post-contributed"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "Agent security is product security, and your marketing site counts",
-      "link": "https://thenewstack.io/marketing-site-agent-security",
-      "summary": "A marketing site used to have two kinds of visitors: people and search crawlers. Now an agent can build a The post Agent security is product security, and your marketing site counts appeared first on The New Stack .",
-      "published": "2026-11-19T14:30:00+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Ankit Agrawal",
-      "categories": [
-        "AI Agents",
-        "AI Operations",
-        "Security",
-        "sponsor-webflow",
-        "sponsored-post-contributed"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "Groundcover Investigations lets engineers steer AI SRE agents",
-      "link": "https://thenewstack.io/groundcover-ai-incident-investigations",
-      "summary": "Groundcover, the eBPF-based observability startup, has introduced Investigations, giving agents and engineers one place to collaborate on incident response in The post Groundcover Investigations lets engineers steer AI SRE agents appeared first on The New Stack .",
-      "published": "2026-11-19T14:00:00+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Meredith Shubel",
-      "categories": [
-        "AI",
-        "AI Agents",
-        "DevOps",
-        "Observability",
-        "sponsor-groundcover",
-        "Sponsored",
-        "sponsored-post"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "How to support your app on Kubernetes environments you don’t control",
-      "link": "https://www.cncf.io/blog/2026/11/19/how-to-support-your-app-on-kubernetes-environments-you-dont-control",
-      "summary": "Running an application in Kubernetes is one thing, but supporting that application in Kubernetes environments your customers run is something else entirely. You don’t control the cluster configuration, its upgrade schedule, the surrounding tooling, or the...",
-      "published": "2026-11-19T11:18:00+00:00",
-      "source": "CNCF Blog",
-      "type": "article",
-      "author": "Adam Zahorscak, Fairwinds",
       "categories": [
         "Blog"
       ],
