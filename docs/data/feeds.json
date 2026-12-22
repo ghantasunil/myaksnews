@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "generated_at": "2026-12-21T13:52:29.087587+00:00",
-    "total_items": 333,
+    "generated_at": "2026-12-22T13:13:44.760705+00:00",
+    "total_items": 344,
     "sources": [
       "AKS (Official)",
       "AKS Newsletter",
@@ -20,6 +20,275 @@
     ]
   },
   "items": [
+    {
+      "title": "KubeCon + CloudNativeCon North America 2026: Observability notes from a 13,000-Kilometer journey to Salt Lake City",
+      "link": "https://www.cncf.io/blog/2026/12/22/kubecon-cloudnativecon-north-america-2026-observability-notes-from-a-13000-kilometer-journey-to-salt-lake-city",
+      "summary": "Team tracks to Salt Lake City KubeCon + CloudNativeCon North America 2026 brought the community back to Salt Lake City. It was my first trip to North America, and after a 15-hour flight, I joined my...",
+      "published": "2026-12-22T12:00:00+00:00",
+      "source": "CNCF Blog",
+      "type": "article",
+      "author": "Zhu Jiekun, VictoriaMetrivs",
+      "categories": [
+        "Blog"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "Inference providers were caught exposing user prompts. So OpenRouter is now planting canary credentials to catch leaks.",
+      "link": "https://thenewstack.io/openrouter-canary-tokens-zdr",
+      "summary": "OpenRouter has revealed that it’s now sending test prompts containing trackable credentials and links to all 1,436 inference endpoints on The post Inference providers were caught exposing user prompts. So OpenRouter is now planting canary credentials to catch leaks. appeared first on The New Stack .",
+      "published": "2026-12-22T08:00:56+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Paul Sawers",
+      "categories": [
+        "AI",
+        "AI Infrastructure",
+        "Compliance",
+        "Security"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "kubectl apply vs create vs replace Explained",
+      "link": "https://kodekloud.com/blog/kubectl-apply-vs-create",
+      "summary": "kubectl apply vs create vs replace: what each command does when you run one manifest twice, tested on a v1.38 cluster with dry runs and server side apply.",
+      "published": "2026-12-22T03:30:00+00:00",
+      "source": "KodeKloud",
+      "type": "article",
+      "author": "Pramodh Kumar M",
+      "categories": [
+        "Kubernetes",
+        "Kubectl",
+        "CKAD"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "CNCF Celebrates Successful Mentees from LFX Mentorship 2026 Term 3",
+      "link": "https://www.cncf.io/blog/2026/12/21/cncf-celebrates-successful-mentees-from-lfx-mentorship-2026-term-3",
+      "summary": "The Cloud Native Computing Foundation is thrilled to congratulate the 2026 Term 3 (September – November) CNCF LFX Mentorship Program mentees who have successfully completed the program! This term saw a fantastic cohort of 58 mentees...",
+      "published": "2026-12-21T22:26:26+00:00",
+      "source": "CNCF Blog",
+      "type": "article",
+      "author": "Nate Waddington, Head of Mentorships & Documentation",
+      "categories": [
+        "Blog"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "OpenAI’s GPT-6.2 Cyber can now patch software without access to source code",
+      "link": "https://thenewstack.io/gpt62-cyber-binary-scanning",
+      "summary": "“Scan what you ship” is OpenAI’s advice to software companies following the release of GPT-6.2 Cyber on Monday. The company’s The post OpenAI’s GPT-6.2 Cyber can now patch software without access to source code appeared first on The New Stack .",
+      "published": "2026-12-21T20:30:00+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Amanda Caswell",
+      "categories": [
+        "AI Agents",
+        "AI Models",
+        "Security"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "Deploying durable Kubernetes in the AI era",
+      "link": "https://thenewstack.io/kubernetes-cluster-maintenance-nutanix",
+      "summary": "You’ve installed Kubernetes. Now comes everything else. On The New Stack’s podcast, we sat down with Nutanix’s Paul Zerdilas Herrera The post Deploying durable Kubernetes in the AI era appeared first on The New Stack .",
+      "published": "2026-12-21T20:22:23+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Alex Wilhelm",
+      "categories": [
+        "Containers",
+        "Kubernetes",
+        "Platform Engineering",
+        "Podcast",
+        "sponsor-nutanix",
+        "sponsored-podcast",
+        "Video"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "Malicious Qwen4 model on Hugging Face targets coding agents",
+      "link": "https://thenewstack.io/qwen4-hugging-face-malware",
+      "summary": "JFrog reseachers found hidden prompt injection attacks in a repackaged Qwen4 model on Hugging Face. What you need to know. The post Malicious Qwen4 model on Hugging Face targets coding agents appeared first on The New Stack .",
+      "published": "2026-12-21T20:00:00+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Ritoban Mukherjee",
+      "categories": [
+        "AI"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "Anthropic’s new Claude Opus 5.6 beats Fable 5.2, with Sonnet 5.6 close behind",
+      "link": "https://thenewstack.io/anthropic-opus-sonnet-5-6",
+      "summary": "Anthropic launched Claude Opus 5.6 and Sonnet 5.6 on Monday, the latest versions of its mainstream models. The company describes The post Anthropic’s new Claude Opus 5.6 beats Fable 5.2, with Sonnet 5.6 close behind appeared first on The New Stack .",
+      "published": "2026-12-21T19:30:00+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Frederic Lardinois",
+      "categories": [
+        "AI",
+        "AI Models",
+        "Large Language Models"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "Anthropic’s Claude can now design 3D objects and simulate how they work",
+      "link": "https://thenewstack.io/claude-3d-builds-cad",
+      "summary": "Anthropic on Monday introduced Claude 3D Builds, a new type of artifact that lets users work with CAD models directly The post Anthropic’s Claude can now design 3D objects and simulate how they work appeared first on The New Stack .",
+      "published": "2026-12-21T19:30:00+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Amanda Caswell",
+      "categories": [
+        "AI Models",
+        "Emerging technologies",
+        "Hardware"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "Kubernetes v1.38: kubectl user preferences (kuberc) are now stable",
+      "link": "https://kubernetes.io/blog/2026/12/21/kubernetes-v1-38-kubectl-kuberc-stable",
+      "summary": "Kubernetes has always been rather strict when it comes to backwards compatibility.\nYou can read about it in the version skew policy or in the deprecation policy .\nOn the one hand, this strong guarantee ensures that our users can always rely on\nkubectl's behavior to be consistent across versions. At...",
+      "published": "2026-12-21T18:30:00+00:00",
+      "source": "Kubernetes Blog",
+      "type": "article",
+      "author": "",
+      "categories": [],
+      "thumbnail": ""
+    },
+    {
+      "title": "Beyond one Pod per Agent: Inside Agent Substrate on Kubernetes",
+      "link": "https://www.cncf.io/blog/2026/12/21/beyond-one-pod-per-agent-inside-agent-substrate-on-kubernetes",
+      "summary": "Platform teams know how to run stateless microservices and long-lived stateful databases on Kubernetes. Autonomous AI agents behave like neither. An AI agent, whether a coding assistant, a research workflow, or a stateful Model Context Protocol...",
+      "published": "2026-12-21T17:59:47+00:00",
+      "source": "CNCF Blog",
+      "type": "article",
+      "author": "Abdel Sghiouar (CNCF Ambassador)",
+      "categories": [
+        "Blog"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "Deploy a Workload to Datum Compute | Edge Computing with Datum Cloud",
+      "link": "https://www.youtube.com/watch?v=rY_EBeg0qiQ",
+      "summary": "Want to run your application on Datum Compute? \n\nGet this video's free resources at https://rawkode.academy/courses/edge-computing-with-datum-cloud/compute?utm_source=youtube&utm_medium=description\n\n🎙 *Hosts*\nDavid Flanagan · https://rawkode.academy/people/rawkode ·...",
+      "published": "2026-12-21T17:00:30+00:00",
+      "source": "Rawkode Academy",
+      "type": "video",
+      "author": "Rawkode Academy",
+      "categories": [],
+      "thumbnail": "https://i.ytimg.com/vi/rY_EBeg0qiQ/mqdefault.jpg"
+    },
+    {
+      "title": "Your traces look fine. Your context propagation is broken.",
+      "link": "https://thenewstack.io/context-propagation-silent-failures",
+      "summary": "Every request that crosses a service boundary must carry its context: the trace ID that ties its spans together and The post Your traces look fine. Your context propagation is broken. appeared first on The New Stack .",
+      "published": "2026-12-21T16:30:00+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Arjun Iyer",
+      "categories": [
+        "Microservices",
+        "Observability",
+        "Open Source",
+        "sponsor-signadot",
+        "sponsored-post-contributed"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "Every major cloud now has an MCP server, and each one logs agent actions differently",
+      "link": "https://thenewstack.io/mcp-server-security-checks",
+      "summary": "A six-month review of a read-only MCP server shows why security teams scrutinize an AI agent’s identity, reach, approvals and audit trail. The post Every major cloud now has an MCP server, and each one logs agent actions differently appeared first on The New Stack .",
+      "published": "2026-12-21T16:16:13+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Mike Bombard",
+      "categories": [
+        "AI",
+        "AI Agents",
+        "Model Context Protocol",
+        "sponsor-cloudbolt",
+        "Sponsored",
+        "sponsored-post"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "JetBrains says the IDE is “going away.” Here’s what it’s building instead.",
+      "link": "https://thenewstack.io/jetbrains-agentic-sdlc-announcement",
+      "summary": "JetBrains says that the IDE “as most people think of it, is going away.” Here's what it's building to keep up. The post JetBrains says the IDE is “going away.” Here’s what it’s building instead. appeared first on The New Stack .",
+      "published": "2026-12-21T16:00:00+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Ritoban Mukherjee",
+      "categories": [
+        "AI",
+        "AI Agents"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "Scanning more won’t save security teams from the AI vulnerability surge",
+      "link": "https://thenewstack.io/beyond-scanning-ai-vulnerabilities",
+      "summary": "Today the sheer number of vulnerabilities is exploding. Software is being developed and deployed much faster. An enormous share of The post Scanning more won’t save security teams from the AI vulnerability surge appeared first on The New Stack .",
+      "published": "2026-12-21T15:30:00+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Russ Andersson",
+      "categories": [
+        "AI",
+        "Open Source",
+        "Security",
+        "sponsor-rapidfort",
+        "sponsored-post-contributed"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "Store and query sensor data in Python without running a database",
+      "link": "https://thenewstack.io/python-sensor-data-influxdb",
+      "summary": "Reading a sensor from Python takes a few lines of code, but figuring out where to keep the readings is The post Store and query sensor data in Python without running a database appeared first on The New Stack .",
+      "published": "2026-12-21T14:30:00+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Charles Mahler",
+      "categories": [
+        "Data",
+        "Databases",
+        "Python",
+        "sponsor-influxdata",
+        "sponsored-post-contributed"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "AI agents can write the query. They still don’t know what “revenue” means.",
+      "link": "https://thenewstack.io/agentic-analytics-business-ontology",
+      "summary": "Ask an analytics agent for last quarter’s net revenue in EMEA, and watch what happens before it answers. It finds The post AI agents can write the query. They still don’t know what “revenue” means. appeared first on The New Stack .",
+      "published": "2026-12-21T14:00:00+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Carl Perry",
+      "categories": [
+        "AI Agents",
+        "AI Strategy",
+        "Data",
+        "sponsor-snowflake",
+        "sponsored-post-contributed"
+      ],
+      "thumbnail": ""
+    },
     {
       "title": "TCP vs UDP Explained Through WhatsApp Messages and Calls",
       "link": "https://kodekloud.com/blog/tcp-vs-udp",
@@ -4941,117 +5210,6 @@
         "Anthropic",
         "Large Language Models",
         "Software Testing"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "“It is a rollercoaster ride”: Angie Jones of the Agentic AI Foundation on keeping up with AI agents",
-      "link": "https://thenewstack.io/junior-developers-ai-agents-block",
-      "summary": "Only a few years ago, it would have been impossible to picture this scenario: A lead developer once gave 10 The post “It is a rollercoaster ride”: Angie Jones of the Agentic AI Foundation on keeping up with AI agents appeared first on The New Stack .",
-      "published": "2026-11-21T21:58:14+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Chris J. Preimesberger",
-      "categories": [
-        "AI Agents",
-        "Open Source",
-        "Tech Careers",
-        "Podcast",
-        "sponsor-cncf",
-        "Sponsored",
-        "sponsored-podcast",
-        "Video"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "Ignite 2026 Summary",
-      "link": "https://www.youtube.com/watch?v=S2owJynGRSI",
-      "summary": "This is not my Ignite 2026 Update Special, I'm working on that. Instead accept a summary overview while I continue working on the deep dive :-)\n\n🔎 Looking for content on a particular topic? Search the channel. If I have something it will be there!\n🤔  Due to the channel growth and number of people...",
-      "published": "2026-11-21T17:28:37+00:00",
-      "source": "John Savill",
-      "type": "video",
-      "author": "John Savill's Technical Training",
-      "categories": [],
-      "thumbnail": "https://i.ytimg.com/vi/S2owJynGRSI/mqdefault.jpg"
-    },
-    {
-      "title": "The DevOps Behind GTA 6",
-      "link": "https://www.youtube.com/watch?v=Osz8KcdqG8Y",
-      "summary": "Join our Discord for Career Guidance:\nwww.youtube.com/abhishekveeramalla/join\n\nThe DevOps behind GTA 6 is massive — the official credits list junior and senior DevOps engineers, build & release teams, Linux and Windows DevOps, sysadmins, network engineers and more. In this video I dig into why...",
-      "published": "2026-11-21T17:25:36+00:00",
-      "source": "Abhishek Veeramalla",
-      "type": "video",
-      "author": "Abhishek.Veeramalla",
-      "categories": [],
-      "thumbnail": "https://i.ytimg.com/vi/Osz8KcdqG8Y/mqdefault.jpg"
-    },
-    {
-      "title": "If we stop reading the code, what do we read?",
-      "link": "https://thenewstack.io/ai-agent-code-review",
-      "summary": "“Human beings are too slow when dealing with code. So if we’re going to move at the speed of the The post If we stop reading the code, what do we read? appeared first on The New Stack .",
-      "published": "2026-11-21T17:23:05+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Ankit Jain",
-      "categories": [
-        "AI Agents",
-        "AI Engineering",
-        "Software Development",
-        "sponsor-aviator",
-        "Sponsored",
-        "sponsored-post-contributed"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "GPT-6.2 Sol vs. Claude Opus 5.5: Not as accurate, but still might be the better buy",
-      "link": "https://thenewstack.io/gpt-6-2-sol-vs-claude-opus-5-5",
-      "summary": "Claude Opus 5.5 is the model everyone wants to beat, and it has a mixed record in my tests since The post GPT-6.2 Sol vs. Claude Opus 5.5: Not as accurate, but still might be the better buy appeared first on The New Stack .",
-      "published": "2026-11-21T17:08:44+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Jessica Wachtel",
-      "categories": [
-        "AI Models",
-        "Anthropic",
-        "Large Language Models",
-        "Software Testing"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "Dynatrace just laid out its AI observability playbook at KubeCon. Here’s why it matters for developers.",
-      "link": "https://thenewstack.io/ai-feature-flags-observability",
-      "summary": "A new AI model goes live for a small group of users. Some of them start seeing errors. The build The post Dynatrace just laid out its AI observability playbook at KubeCon. Here’s why it matters for developers. appeared first on The New Stack .",
-      "published": "2026-11-21T16:08:55+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Chris J. Preimesberger",
-      "categories": [
-        "AI Operations",
-        "DevOps",
-        "Observability",
-        "Podcast",
-        "sponsor-dynatrace",
-        "Sponsored",
-        "sponsored-podcast",
-        "Video"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "Nvidia used 20,000 training examples to fix its AI’s mistakes. Its coding score jumped.",
-      "link": "https://thenewstack.io/nvidia-droid-harness-nemotron",
-      "summary": "Nvidia used Factory’s Droid coding-agent harness to generate roughly 20,000 rows of post-training data for Nemotron 3 Ultra, the 550-billion-parameter The post Nvidia used 20,000 training examples to fix its AI’s mistakes. Its coding score jumped. appeared first on The New Stack .",
-      "published": "2026-11-21T15:30:00+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Amanda Caswell",
-      "categories": [
-        "AI Agents",
-        "AI Engineering",
-        "AI Models"
       ],
       "thumbnail": ""
     }
