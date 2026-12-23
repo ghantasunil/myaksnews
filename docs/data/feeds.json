@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "generated_at": "2026-12-22T13:13:44.760705+00:00",
-    "total_items": 344,
+    "generated_at": "2026-12-23T12:54:35.715188+00:00",
+    "total_items": 352,
     "sources": [
       "AKS (Official)",
       "AKS Newsletter",
@@ -20,6 +20,175 @@
     ]
   },
   "items": [
+    {
+      "title": "Remediating CVEs across the stack",
+      "link": "https://www.cncf.io/blog/2026/12/23/remediating-cves-across-the-stack",
+      "summary": "Back-to-back CVE announcements bring a stack of work: identify affected components, test the fixes, track upstream releases, and get patches into production. When the vulnerabilities affect different layers of your Kubernetes environments, each update comes with...",
+      "published": "2026-12-23T12:00:00+00:00",
+      "source": "CNCF Blog",
+      "type": "article",
+      "author": "Munib Ali, Director of Engineering - SRE, Fairwinds",
+      "categories": [
+        "Blog"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "gRPC vs REST: How They Compare in a Ride-Sharing Backend",
+      "link": "https://kodekloud.com/blog/grpc-vs-rest",
+      "summary": "gRPC vs REST in a ride-sharing backend: JSON vs protobuf size, docs vs .proto contracts, streaming, and why most companies use both.",
+      "published": "2026-12-23T06:41:09+00:00",
+      "source": "KodeKloud",
+      "type": "article",
+      "author": "Nimesha Jinarajadasa",
+      "categories": [
+        "gRPC",
+        "REST API",
+        "Protobuf",
+        "Microservices",
+        "System Design",
+        "API Design"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "Privileged Access Management with Teleport | JIT Access",
+      "link": "https://www.youtube.com/watch?v=BYqtrpwU-Pk",
+      "summary": "Get started with Teleport for FREE - https://fandf.co/4aae43k\n\nThis video is sponsored by Teleport.\n\nPrivileged Access Management (PAM) is how you control and monitor access to sensitive systems like production servers. In this video, you will learn PAM fundamentals and implement a modern PAM...",
+      "published": "2026-12-23T05:33:39+00:00",
+      "source": "Abhishek Veeramalla",
+      "type": "video",
+      "author": "Abhishek.Veeramalla",
+      "categories": [],
+      "thumbnail": "https://i.ytimg.com/vi/BYqtrpwU-Pk/mqdefault.jpg"
+    },
+    {
+      "title": "Google monitored 30 million AI coding agent actions — here’s what it caught",
+      "link": "https://thenewstack.io/deepmind-security-oversight-agent",
+      "summary": "Google’s security oversight agent cut successful attacks by 75% compared with an AI-only monitor in adversarial testing. While cleaning up The post Google monitored 30 million AI coding agent actions — here’s what it caught appeared first on The New Stack .",
+      "published": "2026-12-22T18:33:41+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Amanda Caswell",
+      "categories": [
+        "AI Agents",
+        "Developer tools",
+        "Security"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "Kubernetes v1.38: Seccomp profiles from OCI registries (alpha)",
+      "link": "https://kubernetes.io/blog/2026/12/22/kubernetes-v1-38-seccomp-profiles-from-oci-registries-alpha",
+      "summary": "A seccomp profile restricts which system\ncalls a container can make. Kubernetes v1.38 lets a Pod pull its seccomp profile\nfrom an OCI registry, the same way it pulls its container images. With the\nalpha SecurityProfileOCI feature gate enabled, you set the type of the seccompProfile to OCI and point...",
+      "published": "2026-12-22T18:30:00+00:00",
+      "source": "Kubernetes Blog",
+      "type": "article",
+      "author": "",
+      "categories": [],
+      "thumbnail": ""
+    },
+    {
+      "title": "Replit’s AI agents cut billing writes by 77% — but a 5-cent error could have slipped through",
+      "link": "https://thenewstack.io/replit-billing-agent-swarms",
+      "summary": "If you have enough credits in your Replit account to run an AI agent for five minutes, running 10 agents The post Replit’s AI agents cut billing writes by 77% — but a 5-cent error could have slipped through appeared first on The New Stack .",
+      "published": "2026-12-22T17:48:03+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Amanda Caswell",
+      "categories": [
+        "AI Agents",
+        "AI Engineering",
+        "Software Testing"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "Claude Code broke out last Christmas. Here are 7 other coding agents to try going into 2027",
+      "link": "https://thenewstack.io/claude-code-antigravity-codex-open-source",
+      "summary": "Codex, Antigravity and Grok Build are the big names, and four more are open source. In one new study, the same model cost less than half as much in Pi as it did in Claude Code. The post Claude Code broke out last Christmas. Here are 7 other coding agents to try going into 2027 appeared first on The...",
+      "published": "2026-12-22T17:13:30+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Matthew Burns",
+      "categories": [
+        "AI"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "Build a Custom datumctl Plugin | datumctl | Edge Computing with Datum Cloud",
+      "link": "https://www.youtube.com/watch?v=WxwboO5LQq8",
+      "summary": "Almost anything can be a datumctl plugin. In this walkthrough, I’ll build course-check, a small Go plugin that checks whether a DNS zone exists. We’ll write the plugin manifest and a Cobra subcommand, test and build it, put it on your PATH, trust it, and run it against a zone that exists and one...",
+      "published": "2026-12-22T16:58:04+00:00",
+      "source": "Rawkode Academy",
+      "type": "video",
+      "author": "Rawkode Academy",
+      "categories": [],
+      "thumbnail": "https://i.ytimg.com/vi/WxwboO5LQq8/mqdefault.jpg"
+    },
+    {
+      "title": "Tech in Five - What is Hybrid Cryptography?",
+      "link": "https://www.youtube.com/watch?v=VGdqcYlykN0",
+      "summary": "A look at hybrid cryptography and crypto-agility!\n\n🔎 Looking for content on a particular topic? Search the channel. If I have something it will be there!\n\n▬▬▬▬▬▬  C H A P T E R S ⏰  ▬▬▬▬▬▬\n00:00 - Introduction\n00:12 - Types of cryptography\n01:05 - Why math matters\n01:46 - Quantum computing and...",
+      "published": "2026-12-22T16:49:57+00:00",
+      "source": "John Savill",
+      "type": "video",
+      "author": "John Savill's Technical Training",
+      "categories": [],
+      "thumbnail": "https://i.ytimg.com/vi/VGdqcYlykN0/mqdefault.jpg"
+    },
+    {
+      "title": "What I expect from enterprise AI in 2027",
+      "link": "https://thenewstack.io/enterprise-ai-shifts-2027",
+      "summary": "I can’t tell you which AI model your company will use by the end of 2027. I doubt anyone can. The post What I expect from enterprise AI in 2027 appeared first on The New Stack .",
+      "published": "2026-12-22T16:30:00+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Walid Abu-Hadba",
+      "categories": [
+        "AI Agents",
+        "AI Operations",
+        "AI Strategy",
+        "sponsor-precisely",
+        "sponsored-post-contributed"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "The kill switch that AI forgot: refactoring an agent that kept retrying after it should have stopped",
+      "link": "https://thenewstack.io/ai-agent-kill-switch",
+      "summary": "AI-assisted development often produces retry logic that looks resilient on the surface while quietly bypassing the limits meant to control The post The kill switch that AI forgot: refactoring an agent that kept retrying after it should have stopped appeared first on The New Stack .",
+      "published": "2026-12-22T15:30:00+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Oladimeji Sowole",
+      "categories": [
+        "AI Agents",
+        "AI Engineering",
+        "Python",
+        "sponsor-andela",
+        "sponsored-post-contributed"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "Your AI agents don’t know about the hidden data debt of an acquisition",
+      "link": "https://thenewstack.io/acquisition-data-debt-ai",
+      "summary": "Buy a company, and you buy its data. All of it. The customers it serves, the prospects it never contacted, The post Your AI agents don’t know about the hidden data debt of an acquisition appeared first on The New Stack .",
+      "published": "2026-12-22T14:30:00+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Dave Shuman",
+      "categories": [
+        "AI Agents",
+        "AI Strategy",
+        "Data",
+        "sponsor-precisely",
+        "sponsored-post-contributed"
+      ],
+      "thumbnail": ""
+    },
     {
       "title": "KubeCon + CloudNativeCon North America 2026: Observability notes from a 13,000-Kilometer journey to Salt Lake City",
       "link": "https://www.cncf.io/blog/2026/12/22/kubecon-cloudnativecon-north-america-2026-observability-notes-from-a-13000-kilometer-journey-to-salt-lake-city",
@@ -5161,55 +5330,6 @@
         "Containers",
         "Linux",
         "DevOps"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "M365 Resilience Overview",
-      "link": "https://www.youtube.com/watch?v=OzCKCAV3eWU",
-      "summary": "A walkthrough of M365 architecture, the layers of resiliency and how they work together.\n\n▬▬▬▬▬▬  C H A P T E R S ⏰  ▬▬▬▬▬▬\n00:00 - Introduction\n00:38 - The client\n01:16 - DNS service\n02:24 - Frontend\n02:51 - Client Access Front End (CAFE)\n06:01 - Azure Front Door\n07:17 - Failover option\n09:03 -...",
-      "published": "2026-11-23T10:50:34+00:00",
-      "source": "John Savill",
-      "type": "video",
-      "author": "John Savill's Technical Training",
-      "categories": [],
-      "thumbnail": "https://i.ytimg.com/vi/OzCKCAV3eWU/mqdefault.jpg"
-    },
-    {
-      "title": "Azure Weekly Update - 22nd November 2026 - Ignite 2026 Special",
-      "link": "https://www.youtube.com/watch?v=jOlR3eTnzjs",
-      "summary": "HUGE update to cover Ignite 2026.\n\n🔎 Looking for content on a particular topic? Search the channel. If I have something it will be there!\n🤔  Due to the channel growth and number of people wanting help I no longer can answer or even read questions and they will just stay in the moderation queue...",
-      "published": "2026-11-22T18:35:22+00:00",
-      "source": "John Savill",
-      "type": "video",
-      "author": "John Savill's Technical Training",
-      "categories": [],
-      "thumbnail": "https://i.ytimg.com/vi/jOlR3eTnzjs/mqdefault.jpg"
-    },
-    {
-      "title": "Microsoft Outage Explained",
-      "link": "https://www.youtube.com/watch?v=5Vu4tw4Ka8I",
-      "summary": "Join our Discord for Career Guidance:\nwww.youtube.com/abhishekveeramalla/join\n\nPreliminary PIR (November 15):\nhttps://www.365fanatic.com/wp-content/uploads/2026/11/postincidentreport.pdf\n\nFinal PIR (November...",
-      "published": "2026-11-22T16:43:21+00:00",
-      "source": "Abhishek Veeramalla",
-      "type": "video",
-      "author": "Abhishek.Veeramalla",
-      "categories": [],
-      "thumbnail": "https://i.ytimg.com/vi/5Vu4tw4Ka8I/mqdefault.jpg"
-    },
-    {
-      "title": "GPT-6.2 Astra vs. Claude Fable 5.2: Astra’s launch got mixed reviews, but it tested well here",
-      "link": "https://thenewstack.io/gpt-6-2-astra-vs-claude-fable-5-2",
-      "summary": "When I compared Anthropic’s Fable 5.2 vs. OpenAI’s GPT-6 Astra last week, Fable 5.2 was slightly more accurate (149 points The post GPT-6.2 Astra vs. Claude Fable 5.2: Astra’s launch got mixed reviews, but it tested well here appeared first on The New Stack .",
-      "published": "2026-11-22T15:00:00+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Jessica Wachtel",
-      "categories": [
-        "AI Models",
-        "Anthropic",
-        "Large Language Models",
-        "Software Testing"
       ],
       "thumbnail": ""
     }
