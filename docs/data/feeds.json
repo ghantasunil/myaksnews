@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "generated_at": "2026-12-23T12:54:35.715188+00:00",
-    "total_items": 352,
+    "generated_at": "2026-12-24T12:58:48.604967+00:00",
+    "total_items": 350,
     "sources": [
       "AKS (Official)",
       "AKS Newsletter",
@@ -14,12 +14,188 @@
       "John Savill",
       "KodeKloud",
       "Kubernetes Blog",
-      "Kubesimplify",
       "Rawkode Academy",
       "The New Stack"
     ]
   },
   "items": [
+    {
+      "title": "Kubernetes 1.38 Env Files: The fileKeyRef Change That Can Stop Your Containers",
+      "link": "https://collabnix.com/kubernetes-1-38-env-files-filekeyref-change",
+      "summary": "Kubernetes 1.38 is stricter about fileKeyRef env files. See which lines now stop a container, what was fixed, and check your files with a tested script. The post Kubernetes 1.38 Env Files: The fileKeyRef Change That Can Stop Your Containers appeared first on Collabnix .",
+      "published": "2026-12-24T09:02:49+00:00",
+      "source": "Collabnix",
+      "type": "article",
+      "author": "Collabnix Team",
+      "categories": [
+        "Kubernetes"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "Azure SRE Agent expands inference options with Anthropic EU data zone and OpenAI Direct",
+      "link": "https://techcommunity.microsoft.com/t5/apps-on-azure-blog/azure-sre-agent-expands-inference-options-with-anthropic-eu-data/ba-p/4584936",
+      "summary": "As we've expanded Azure SRE Agent to more Azure regions, teams have gained more choice about where to deploy their agents. But for teams in Europe that wanted to use Anthropic models, deploying an agent in the EU wasn't enough: they also needed the model to process investigation data there. We're...",
+      "published": "2026-12-24T06:16:04+00:00",
+      "source": "Apps on Azure",
+      "type": "article",
+      "author": "Cary_Chai",
+      "categories": [],
+      "thumbnail": ""
+    },
+    {
+      "title": "Ordinary Rust beat hand-tuned CUDA by up to 18% on Nvidia GPUs — but there’s a catch",
+      "link": "https://thenewstack.io/rust-beats-cuda-gpus",
+      "summary": "On Wednesday, VectorWare published its first performance benchmarks for running ordinary Rust code on Nvidia GPUs. The startup says that The post Ordinary Rust beat hand-tuned CUDA by up to 18% on Nvidia GPUs — but there’s a catch appeared first on The New Stack .",
+      "published": "2026-12-23T22:25:48+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Amanda Caswell",
+      "categories": [
+        "AI Infrastructure",
+        "Hardware",
+        "Rust"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "Kubernetes v1.38: Per-Pod PID Limits in Alpha",
+      "link": "https://kubernetes.io/blog/2026/12/23/kubernetes-v1-38-per-pod-pid-limits",
+      "summary": "Kubernetes v1.38 introduces an Alpha feature that lets individual Pods set their\nown process ID (PID) limits. This builds on the node-level PID limiting that\nhas been available since Kubernetes 1.14, filling a gap that cluster operators\nand application developers have felt as workloads have grown...",
+      "published": "2026-12-23T18:30:00+00:00",
+      "source": "Kubernetes Blog",
+      "type": "article",
+      "author": "",
+      "categories": [],
+      "thumbnail": ""
+    },
+    {
+      "title": "Anthropic’s AI safeguards blocked just 15% of 861 simulated attacks in an independent security test",
+      "link": "https://thenewstack.io/metr-anthropic-agent-monitoring",
+      "summary": "“We are no longer confident that internally deployed agents aren’t capable of exploiting these vulnerabilities undetected,” researchers at METR wrote The post Anthropic’s AI safeguards blocked just 15% of 861 simulated attacks in an independent security test appeared first on The New Stack .",
+      "published": "2026-12-23T18:11:58+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Amanda Caswell",
+      "categories": [
+        "AI Agents",
+        "AI Operations",
+        "Security"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "The Christmas 2026 Song",
+      "link": "https://www.youtube.com/watch?v=QjVR2dA4Ha0",
+      "summary": "Because no one wanted it :-) You can sing along though!!!\n\n#fun",
+      "published": "2026-12-23T17:31:27+00:00",
+      "source": "John Savill",
+      "type": "video",
+      "author": "John Savill's Technical Training",
+      "categories": [],
+      "thumbnail": "https://i.ytimg.com/vi/QjVR2dA4Ha0/mqdefault.jpg"
+    },
+    {
+      "title": "Find Out What Changed | datumctl activity | Edge Computing with Datum Cloud",
+      "link": "https://www.youtube.com/watch?v=7FA9h9GC8Ws",
+      "summary": "Something broke. What changed, when, and who changed it? In this walkthrough, I'll use datumctl activity to investigate a broken workload: the activity feed for human changes, a timeline of what the system did next, resource history to find the field that changed, and the audit log to find the...",
+      "published": "2026-12-23T17:00:26+00:00",
+      "source": "Rawkode Academy",
+      "type": "video",
+      "author": "Rawkode Academy",
+      "categories": [],
+      "thumbnail": "https://i.ytimg.com/vi/7FA9h9GC8Ws/mqdefault.jpg"
+    },
+    {
+      "title": "Claude Opus 5.6 vs. Opus 5.5: Anthropic said it’s substantially better, so we tested it",
+      "link": "https://thenewstack.io/claude-opus-5-6-tested",
+      "summary": "Anthropic launched Claude Opus 5.6 on Monday, December 21st, calling it a substantial improvement over Claude Opus 5.5. With what The post Claude Opus 5.6 vs. Opus 5.5: Anthropic said it’s substantially better, so we tested it appeared first on The New Stack .",
+      "published": "2026-12-23T17:00:00+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Jessica Wachtel",
+      "categories": [
+        "AI",
+        "AI Models",
+        "Large Language Models"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "How to Design a Payment System: Idempotency, Ledger and Webhooks",
+      "link": "https://kodekloud.com/blog/payment-system-design",
+      "summary": "Payment system design step by step: stop duplicate charges with idempotency keys, keep an immutable ledger, and handle Stripe webhooks safely.",
+      "published": "2026-12-23T15:41:20+00:00",
+      "source": "KodeKloud",
+      "type": "article",
+      "author": "Nimesha Jinarajadasa",
+      "categories": [
+        "Payment Systems",
+        "Idempotency",
+        "Webhooks",
+        "Stripe",
+        "System Design",
+        "Backend"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "Fighting maintainer fatigue in Kyverno: Automation first, AI second, and an OpenShell sandbox around it all",
+      "link": "https://www.cncf.io/blog/2026/12/23/fighting-maintainer-fatigue-in-kyverno-automation-first-ai-second-and-an-openshell-sandbox-around-it-all",
+      "summary": "AI made writing code cheap, and open source is feeling it: anyone can turn an issue into a pull request in minutes, and projects are seeing a flood of PRs, issues and security reports as a...",
+      "published": "2026-12-23T15:11:51+00:00",
+      "source": "CNCF Blog",
+      "type": "article",
+      "author": "Suhaani Agarwal (LFX Mentee, Kyverno)",
+      "categories": [
+        "Blog"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "Agentic AI resilience requires more than automating SRE firefighting",
+      "link": "https://thenewstack.io/agentic-ai-sre-resilience",
+      "summary": "Using artificial intelligence for site reliability engineering — AI SRE — is an obvious and increasingly popular use of the The post Agentic AI resilience requires more than automating SRE firefighting appeared first on The New Stack .",
+      "published": "2026-12-23T15:00:00+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Jason Bloomberg",
+      "categories": [
+        "AI Agents",
+        "AI Operations",
+        "Operations",
+        "sponsor-gremlin",
+        "Sponsored",
+        "sponsored-post"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "Hyrum’s law: When AI coding choices become dependencies",
+      "link": "https://thenewstack.io/inferred-behavior-ai-authored-code",
+      "summary": "AI coding agents fill gaps in your specifications with their own decisions. Here's how to spot, ratify or override that inferred behavior before users depend on it. The post Hyrum’s law: When AI coding choices become dependencies appeared first on The New Stack .",
+      "published": "2026-12-23T14:30:00+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Steve Fenton",
+      "categories": [
+        "AI",
+        "AI Agents",
+        "AI Engineering"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "Secure AI Agents in 15 minutes like a pro with Teleport",
+      "link": "https://www.youtube.com/watch?v=oqD-mUuNpgE",
+      "summary": "Get started with Teleport for FREE - https://fandf.co/3Yk4NmI\n\nThis video is sponsored by Teleport.\n\nFree Course on the channel\n==============================\n- Free DevOps Playlist: https://www.youtube.com/playlist?list=PLdpzxOOAlwvIKMhk8WhzN1pYoJ1YU8Csa\n- AWS Zero to Hero Playlist:...",
+      "published": "2026-12-23T13:47:37+00:00",
+      "source": "Abhishek Veeramalla",
+      "type": "video",
+      "author": "Abhishek.Veeramalla",
+      "categories": [],
+      "thumbnail": "https://i.ytimg.com/vi/oqD-mUuNpgE/mqdefault.jpg"
+    },
     {
       "title": "Remediating CVEs across the stack",
       "link": "https://www.cncf.io/blog/2026/12/23/remediating-cves-across-the-stack",
@@ -5113,223 +5289,6 @@
         "Sponsored",
         "sponsored-podcast",
         "Video"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "OpenClaw at one: its chief architect on a year of explosive growth, wooing the enterprise, and being Meta’s muse",
-      "link": "https://thenewstack.io/openclaw-vincent-koc-interview",
-      "summary": "It’s been a whirlwind 12 months for OpenClaw, the open source personal AI agent used for everything from managing calendars The post OpenClaw at one: its chief architect on a year of explosive growth, wooing the enterprise, and being Meta’s muse appeared first on The New Stack .",
-      "published": "2026-11-24T12:39:32+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Paul Sawers",
-      "categories": [
-        "AI",
-        "AI Agents",
-        "AI Infrastructure",
-        "Open Source"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "Vercel will make AI providers prove they don’t keep prompts. Here’s why it matters for developers.",
-      "link": "https://thenewstack.io/vercel-audited-zdr-inference",
-      "summary": "Since April, developers using Vercel’s AI Gateway have been able to request provider-level zero data retention (ZDR). Vercel says its The post Vercel will make AI providers prove they don’t keep prompts. Here’s why it matters for developers. appeared first on The New Stack .",
-      "published": "2026-11-24T12:00:00+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Luke James",
-      "categories": [
-        "AI Infrastructure",
-        "Compliance",
-        "Security"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "I Gave a Devin Bot 160 KubeCon Talks. It Built a Map",
-      "link": "https://www.youtube.com/watch?v=Th2ntxwM2WI",
-      "summary": "KubeCon NA 2026 put more than 56 hours of talks on YouTube(more content is added and the bot is working as I am posting the video to add another 280 talks). Instead of watching them all, I gave the job to a Devin Bot called KubeCon Watcher. By the end of the day it had gone through 160 talks,...",
-      "published": "2026-11-24T11:09:15+00:00",
-      "source": "Kubesimplify",
-      "type": "video",
-      "author": "Kubesimplify",
-      "categories": [],
-      "thumbnail": "https://i.ytimg.com/vi/Th2ntxwM2WI/mqdefault.jpg"
-    },
-    {
-      "title": "Postgres ALTER TABLE Lock Queue: How One Empty Column Blocks Reads",
-      "link": "https://kodekloud.com/blog/postgres-alter-table-lock",
-      "summary": "Why adding one nullable column can block every Postgres query: ALTER waits for an ACCESS EXCLUSIVE lock, and lock_timeout stops the pile-up.",
-      "published": "2026-11-24T08:13:48+00:00",
-      "source": "KodeKloud",
-      "type": "article",
-      "author": "Nimesha Jinarajadasa",
-      "categories": [
-        "PostgreSQL",
-        "Databases",
-        "Database Migrations",
-        "Locking",
-        "DevOps"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "Running OpenObserve in Production with Prabhat Sharma",
-      "link": "https://www.youtube.com/watch?v=WyQqHlHhqPA",
-      "summary": "Is your observability bill growing faster than the infrastructure it watches? \nI am joined by Prabhat Sharma, founder and CEO of OpenObserve. As a solutions architect at AWS, Prabhat worked with hundreds of customers and kept hearing the same Elasticsearch stories: shard planning on day 1, then...",
-      "published": "2026-11-24T05:06:41+00:00",
-      "source": "Kubesimplify",
-      "type": "video",
-      "author": "Kubesimplify",
-      "categories": [],
-      "thumbnail": "https://i.ytimg.com/vi/WyQqHlHhqPA/mqdefault.jpg"
-    },
-    {
-      "title": "GitOps vs Traditional CD: Why the Pull Loop Matters",
-      "link": "https://kodekloud.com/blog/gitops-vs-cd",
-      "summary": "CD pipelines push and never see drift. See how GitOps agents like Argo CD and Flux pull from Git, catch drift and turn rollback into git revert.",
-      "published": "2026-11-24T04:18:15+00:00",
-      "source": "KodeKloud",
-      "type": "article",
-      "author": "Nimesha Jinarajadasa",
-      "categories": [
-        "GitOps",
-        "Argo CD",
-        "Kubernetes",
-        "Continuous Deployment",
-        "DevOps"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "Anthropic’s Claude Ship lets Claude approve routine pull requests",
-      "link": "https://thenewstack.io/anthropic-claude-ship-approvals",
-      "summary": "Anthropic on Monday launched Claude Ship, a set of three agents that can review pull requests (PRs), fix them, and approve The post Anthropic’s Claude Ship lets Claude approve routine pull requests appeared first on The New Stack .",
-      "published": "2026-11-23T20:24:17+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Frederic Lardinois",
-      "categories": [
-        "AI",
-        "AI Agents",
-        "AI Engineering"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "Google’s AI agents cut quantum computing costs 290-fold — now you can check their work",
-      "link": "https://thenewstack.io/deepmind-lean-quantum-verification",
-      "summary": "Google DeepMind has open-sourced the Lean 4 framework used to verify quantum algorithms developed by its Gemini 4 agents, including The post Google’s AI agents cut quantum computing costs 290-fold — now you can check their work appeared first on The New Stack .",
-      "published": "2026-11-23T20:08:34+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Amanda Caswell",
-      "categories": [
-        "AI Agents",
-        "Open Source",
-        "Science"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "Z.ai ran the same 28 layers twice — and claims its 750B model can rival a 3-trillion-parameter one",
-      "link": "https://thenewstack.io/zai-glm54-loop-transformer",
-      "summary": "Z.ai released GLM-5.4 on Monday, introducing a Loop Transformer architecture that executes the same layers multiple times to increase computational The post Z.ai ran the same 28 layers twice — and claims its 750B model can rival a 3-trillion-parameter one appeared first on The New Stack .",
-      "published": "2026-11-23T18:46:42+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Amanda Caswell",
-      "categories": [
-        "AI Engineering",
-        "AI Models",
-        "Large Language Models"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "AWS launches 5 new open decision models for AI agents",
-      "link": "https://thenewstack.io/aws-strands-decider-v2",
-      "summary": "AWS on Monday launched Strands Decider v2, a family of five open decision models. The release comes only seven weeks The post AWS launches 5 new open decision models for AI agents appeared first on The New Stack .",
-      "published": "2026-11-23T18:00:00+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Frederic Lardinois",
-      "categories": [
-        "AI"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "Max Heap Extract Max: How the Next Largest Gets Promoted",
-      "link": "https://kodekloud.com/blog/max-heap-extract-max",
-      "summary": "How extract max works in a max heap: pop the root, move the last node up, then sift down by swapping with the bigger child, in O(log n).",
-      "published": "2026-11-23T17:12:57+00:00",
-      "source": "KodeKloud",
-      "type": "article",
-      "author": "Nimesha Jinarajadasa",
-      "categories": [
-        "Max Heap",
-        "Data Structures",
-        "Algorithms",
-        "Heaps",
-        "Coding Interview"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "Kubernetes v1.38 Sneak Peek",
-      "link": "https://kubernetes.io/blog/2026/11/23/kubernetes-v1-38-sneak-peek",
-      "summary": "As we get closer to the release date for Kubernetes v1.38, the project develops and matures,\nfeatures may be deprecated, removed, or replaced with better ones for the project's overall health.\nThis blog post outlines some of the planned changes for the Kubernetes v1.38 release that the\nrelease team...",
-      "published": "2026-11-23T16:00:00+00:00",
-      "source": "Kubernetes Blog",
-      "type": "article",
-      "author": "",
-      "categories": [],
-      "thumbnail": ""
-    },
-    {
-      "title": "Reachy Mini Unboxing: I Built Hugging Face's Robot and It Woke Up!",
-      "link": "https://www.youtube.com/watch?v=uWkT4dK8rSs",
-      "summary": "Reachy Mini is finally here! I unbox the Reachy Mini Wireless Kit from Pollen Robotics and Hugging Face, build it over two days (it ships as a kit, so yes, some assembly required), then fight my way through the first setup until it lifts its head and says hello.\n\nA huge thanks to Utho Cloud and my...",
-      "published": "2026-11-23T15:38:38+00:00",
-      "source": "Kubesimplify",
-      "type": "video",
-      "author": "Kubesimplify",
-      "categories": [],
-      "thumbnail": "https://i.ytimg.com/vi/uWkT4dK8rSs/mqdefault.jpg"
-    },
-    {
-      "title": "Palo Alto and Elastic snap up AI startups. The prize? Enterprise trust and control.",
-      "link": "https://thenewstack.io/palo-alto-applied-computer-elastic-honeyhive",
-      "summary": "They say that to understand where an industry is heading, you have to follow the money. And two acquisitions announced The post Palo Alto and Elastic snap up AI startups. The prize? Enterprise trust and control. appeared first on The New Stack .",
-      "published": "2026-11-23T15:22:07+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Paul Sawers",
-      "categories": [
-        "AI",
-        "AI Infrastructure",
-        "AI Operations",
-        "Observability"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "Docker vs Podman: The Daemon Makes the Difference",
-      "link": "https://kodekloud.com/blog/podman-vs-docker",
-      "summary": "Docker routes every command through a root daemon; Podman is daemonless. See what that means for failure, security, pods and which to use.",
-      "published": "2026-11-23T13:32:05+00:00",
-      "source": "KodeKloud",
-      "type": "article",
-      "author": "Nimesha Jinarajadasa",
-      "categories": [
-        "Podman",
-        "Docker",
-        "Containers",
-        "Linux",
-        "DevOps"
       ],
       "thumbnail": ""
     }
