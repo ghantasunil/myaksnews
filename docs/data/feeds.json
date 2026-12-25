@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated_at": "2026-12-24T12:58:48.604967+00:00",
+    "generated_at": "2026-12-25T12:51:57.525560+00:00",
     "total_items": 350,
     "sources": [
       "AKS (Official)",
@@ -14,11 +14,141 @@
       "John Savill",
       "KodeKloud",
       "Kubernetes Blog",
+      "Kubesimplify",
       "Rawkode Academy",
       "The New Stack"
     ]
   },
   "items": [
+    {
+      "title": "When can you retire a signing algorithm?",
+      "link": "https://www.cncf.io/blog/2026/12/25/when-can-you-retire-a-signing-algorithm",
+      "summary": "A path to cryptoagility with SPIRE If you maintain a software library, you probably know when you last shipped a security fix. It’s usually harder to say when the last application that depends on your library...",
+      "published": "2026-12-25T12:30:00+00:00",
+      "source": "CNCF Blog",
+      "type": "article",
+      "author": "Andrés Vega and Ryan Hurst, Messier 42 (M42)",
+      "categories": [
+        "Blog"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "When OpenTelemetry context survives a message broker, and when it doesn’t",
+      "link": "https://www.cncf.io/blog/2026/12/25/when-opentelemetry-context-survives-a-message-broker-and-when-it-doesnt",
+      "summary": "A request comes in over HTTP, a service publishes a message to Kafka, and another service picks it up. Both services create spans and nothing logs an error. But the consumer’s spans are in a different...",
+      "published": "2026-12-25T12:00:00+00:00",
+      "source": "CNCF Blog",
+      "type": "article",
+      "author": "Joe Horsnell, Signadot",
+      "categories": [
+        "Blog"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "Top 5 Kubernetes Resources on the Internet (2026)",
+      "link": "https://collabnix.com/top-5-kubernetes-resources",
+      "summary": "Five Kubernetes resources worth your time: the official docs, Kubezilla, Killercoda, CNCF talks and Kubernetes The Hard Way, plus what each is best for and the order to use them. The post Top 5 Kubernetes Resources on the Internet (2026) appeared first on Collabnix .",
+      "published": "2026-12-25T09:06:23+00:00",
+      "source": "Collabnix",
+      "type": "article",
+      "author": "Collabnix Team",
+      "categories": [
+        "Kubernetes"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "Docker Exit Code 137: How to Find What Killed Your Container",
+      "link": "https://kodekloud.com/blog/docker-exit-code-137",
+      "summary": "Docker exit code 137 means SIGKILL. Learn who sent it, how to confirm OOMKilled with docker inspect and dmesg, and what exit 143 and 139 mean.",
+      "published": "2026-12-25T02:57:15+00:00",
+      "source": "KodeKloud",
+      "type": "article",
+      "author": "Nimesha Jinarajadasa",
+      "categories": [
+        "Docker",
+        "Containers",
+        "Exit Codes",
+        "Troubleshooting",
+        "Linux",
+        "DevOps"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "How to build your own DBaaS",
+      "link": "https://www.cncf.io/blog/2026/12/24/how-to-build-your-own-dbaas",
+      "summary": "First of all, we need to understand why users decide to use fully managed databases delivered by hyperscalers or managed service providers. There are a lot of perks, including reduced operational overhead, automated backups, built-in high...",
+      "published": "2026-12-24T20:24:41+00:00",
+      "source": "CNCF Blog",
+      "type": "article",
+      "author": "Diogo Recharte, Founding Engineer, Solanica and Marcin Gwozdz Head of GTM, Solanica",
+      "categories": [
+        "Blog"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "Claude boosted an open-weight AI agent’s success rate from 6.7% to 77.8% — without retraining it",
+      "link": "https://thenewstack.io/letta-frontiermemory-kimi-benchmark",
+      "summary": "Moonshot AI’s Kimi K3.1 Pro passed only three out of 45 trials on Letta’s FrontierMemory benchmark, with or without access The post Claude boosted an open-weight AI agent’s success rate from 6.7% to 77.8% — without retraining it appeared first on The New Stack .",
+      "published": "2026-12-24T20:17:09+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Amanda Caswell",
+      "categories": [
+        "AI Agents",
+        "AI Engineering",
+        "AI Models"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "A startup shrank a 26B reasoning model to 4.8GB — it now runs on a MacBook Air",
+      "link": "https://thenewstack.io/fermion-neutrino-2-local",
+      "summary": "On Wednesday, Fermion Research released Neutrino-2. This compressed version of Thinking Machines Lab’s 26.4-billion-parameter reasoning model, Inkling-2-Mini, lowers the model’s The post A startup shrank a 26B reasoning model to 4.8GB — it now runs on a MacBook Air appeared first on The New Stack .",
+      "published": "2026-12-24T19:09:02+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Amanda Caswell",
+      "categories": [
+        "AI Infrastructure",
+        "AI Models",
+        "Hardware"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "Can Kubernetes Use the Apple GPU? Native Metal Inference on a Mac with Kiac",
+      "link": "https://www.youtube.com/watch?v=Q-pHGD4HL5E",
+      "summary": "I have been experimenting with Kubernetes on Apple Silicon and wanted to see if a Linux Pod could actually request work on my Mac's GPU.\n\nIn this video, we build a local cluster using KIAC, explain the two GPU paths (Vulkan via Venus and the native Metal service), then use Kubernetes Dynamic...",
+      "published": "2026-12-24T15:57:21+00:00",
+      "source": "Kubesimplify",
+      "type": "video",
+      "author": "Kubesimplify",
+      "categories": [],
+      "thumbnail": "https://i.ytimg.com/vi/Q-pHGD4HL5E/mqdefault.jpg"
+    },
+    {
+      "title": "Zombie vs Orphan Processes in Linux: Why kill -9 Does Nothing",
+      "link": "https://kodekloud.com/blog/zombie-vs-orphan-process",
+      "summary": "Zombie vs orphan process in Linux: why kill -9 can't remove a defunct process, how PID 1 reaps it, and why containers need docker run --init.",
+      "published": "2026-12-24T14:29:47+00:00",
+      "source": "KodeKloud",
+      "type": "article",
+      "author": "Nimesha Jinarajadasa",
+      "categories": [
+        "Linux",
+        "Processes",
+        "Docker",
+        "Troubleshooting",
+        "Interview Questions",
+        "DevOps"
+      ],
+      "thumbnail": ""
+    },
     {
       "title": "Kubernetes 1.38 Env Files: The fileKeyRef Change That Can Stop Your Containers",
       "link": "https://collabnix.com/kubernetes-1-38-env-files-filekeyref-change",
@@ -5138,157 +5268,6 @@
         "Git",
         "Team Culture",
         "DevOps"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "🚀 The story behind “Drone 2”: My KubeCon + CloudNativeCon North America 2026 keynote",
-      "link": "https://www.cncf.io/blog/2026/11/25/%f0%9f%9a%80-the-story-behind-drone-2-my-kubecon-cloudnativecon-north-america-2026-keynote",
-      "summary": "An open source adventure featuring Kubernetes, agent-substrate, kagent, AI agents, drones, and more! Just 30 seconds before going live for the KubeCon + CloudNativeCon NA 2026 closing keynote, “Cloud Native Without Limits: What Can AI Agents...",
-      "published": "2026-11-25T12:30:00+00:00",
-      "source": "CNCF Blog",
-      "type": "article",
-      "author": "Lin Sun (CNCF Ambassador and KubeCon + CloudNativeCon Co-Chair)",
-      "categories": [
-        "Blog"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "Managed vs Self-Managed Kubernetes: Who Runs the Control Plane",
-      "link": "https://kodekloud.com/blog/managed-vs-self-managed-kubernetes",
-      "summary": "EKS, GKE or AKS run your Kubernetes control plane. Self-managed puts etcd, upgrades and 3am pages on you. k3s, Talos and RKE2 sit in between.",
-      "published": "2026-11-25T09:40:48+00:00",
-      "source": "KodeKloud",
-      "type": "article",
-      "author": "Nimesha Jinarajadasa",
-      "categories": [
-        "Kubernetes",
-        "Managed Kubernetes",
-        "AWS EKS",
-        "k3s",
-        "DevOps"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "10 Career-Boosting Certifications to Earn Before 2027",
-      "link": "https://kodekloud.com/blog/devops-cloud-ai-certifications",
-      "summary": "The 10 DevOps, cloud and AI certifications worth earning now, with real exam prices, formats and the dates that matter before 2027.",
-      "published": "2026-11-25T04:52:38+00:00",
-      "source": "KodeKloud",
-      "type": "article",
-      "author": "Nimesha Jinarajadasa",
-      "categories": [
-        "Certifications",
-        "DevOps",
-        "Kubernetes",
-        "AWS",
-        "Azure",
-        "Career"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "Please don’t give the robot my SSH keys: How to keep AI out of trouble",
-      "link": "https://thenewstack.io/teleport-agent-delegated-identity",
-      "summary": "Say a developer asks an AI agent to find out why a Kubernetes pod keeps crashing. The agent needs logs. The post Please don’t give the robot my SSH keys: How to keep AI out of trouble appeared first on The New Stack .",
-      "published": "2026-11-24T21:57:58+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Chris J. Preimesberger",
-      "categories": [
-        "AI Agents",
-        "Kubernetes",
-        "Security",
-        "Podcast",
-        "sponsor-teleport",
-        "Sponsored",
-        "sponsored-podcast",
-        "Video"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "Move fast, don’t break 100 apps: Dan Garfield on keeping AI-powered coding on the rails",
-      "link": "https://thenewstack.io/ai-coding-delivery-bottleneck",
-      "summary": "An AI coding agent can give a product manager a working prototype before the next planning meeting. Which is great! The post Move fast, don’t break 100 apps: Dan Garfield on keeping AI-powered coding on the rails appeared first on The New Stack .",
-      "published": "2026-11-24T19:48:46+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Chris J. Preimesberger",
-      "categories": [
-        "AI",
-        "CI/CD",
-        "DevOps",
-        "Open Source",
-        "Podcast",
-        "Video"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "Confluent spent 3 months rewriting Kafka’s Java client in Rust with AI — and had to start over",
-      "link": "https://thenewstack.io/confluent-kafka-rust-agents",
-      "summary": "Confluent spent nearly three months using AI coding agents to translate Apache Kafka’s Java client into Rust. The engineers discarded The post Confluent spent 3 months rewriting Kafka’s Java client in Rust with AI — and had to start over appeared first on The New Stack .",
-      "published": "2026-11-24T19:26:18+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Amanda Caswell",
-      "categories": [
-        "AI Agents",
-        "Data Streaming",
-        "Rust"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "Anthropic’s Claude Ship tackles the pull request bottleneck created by AI coding agents",
-      "link": "https://thenewstack.io/claude-ship-automated-approvals",
-      "summary": "A year after Claude Code creator Boris Cherny began relying on AI to write all his code, he’s looking to The post Anthropic’s Claude Ship tackles the pull request bottleneck created by AI coding agents appeared first on The New Stack .",
-      "published": "2026-11-24T18:15:59+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Amanda Caswell",
-      "categories": [
-        "AI Agents",
-        "CI/CD",
-        "Developer tools"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "As MCP turns two, Claude gets Skills over MCP and better support for long-running tasks",
-      "link": "https://thenewstack.io/mcp-skills-tasks-claude",
-      "summary": "Anthropic on Tuesday marked the second anniversary of the Model Context Protocol (MCP) by bringing support for skills, long-running tasks, The post As MCP turns two, Claude gets Skills over MCP and better support for long-running tasks appeared first on The New Stack .",
-      "published": "2026-11-24T18:08:34+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Frederic Lardinois",
-      "categories": [
-        "AI",
-        "AI Agents",
-        "Model Context Protocol (MCP)"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "Getting a GPU is only the beginning. Ask AWS EKS.",
-      "link": "https://thenewstack.io/kubernetes-gpu-inference-startup",
-      "summary": "Eight minutes is a long time to wait for another copy of an AI model to start serving traffic. It The post Getting a GPU is only the beginning. Ask AWS EKS. appeared first on The New Stack .",
-      "published": "2026-11-24T17:17:12+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Chris J. Preimesberger",
-      "categories": [
-        "AI Infrastructure",
-        "Cloud Services",
-        "Kubernetes",
-        "Podcast",
-        "sponsor-amazon-web-services-aws",
-        "Sponsored",
-        "sponsored-podcast",
-        "Video"
       ],
       "thumbnail": ""
     }
