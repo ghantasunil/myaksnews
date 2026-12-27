@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "generated_at": "2026-12-26T12:09:26.048374+00:00",
-    "total_items": 349,
+    "generated_at": "2026-12-27T12:24:19.732798+00:00",
+    "total_items": 346,
     "sources": [
       "AKS (Official)",
       "AKS Newsletter",
@@ -20,6 +20,67 @@
     ]
   },
   "items": [
+    {
+      "title": "Kubernetes User Namespaces: The subuid Range That Stops the New kubelet From Starting",
+      "link": "https://collabnix.com/kubernetes-1-38-kubelet-subuid-range-user-namespaces",
+      "summary": "A bad subuid range or one stuck Pod can stop the kubelet after upgrading to 1.38, 1.37.3, 1.36.7 or 1.35.11. Check your nodes with a tested script. The post Kubernetes User Namespaces: The subuid Range That Stops the New kubelet From Starting appeared first on Collabnix .",
+      "published": "2026-12-27T03:38:39+00:00",
+      "source": "Collabnix",
+      "type": "article",
+      "author": "Collabnix Team",
+      "categories": [
+        "Kubernetes"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "Init Containers: Prepare a Pod Before the App Starts | CKA Exam Prep Scenario 3",
+      "link": "https://www.youtube.com/watch?v=kdoPWuK14JI",
+      "summary": "Write a page before nginx starts, with an init container and a shared volume.\n\nCKA exam prep, scenario 3 of 38. In this hands-on walkthrough:\n- Pod init-web in the namespace book-cka-pods\n- Init container sam-init writes hello world into a shared emptyDir\n- nginx mounts the same volume as its web...",
+      "published": "2026-12-26T16:30:01+00:00",
+      "source": "Kubesimplify",
+      "type": "video",
+      "author": "Kubesimplify",
+      "categories": [],
+      "thumbnail": "https://i.ytimg.com/vi/kdoPWuK14JI/mqdefault.jpg"
+    },
+    {
+      "title": "Perplexity’s AI agents audit its code every morning — session switching is now 37% faster",
+      "link": "https://thenewstack.io/perplexity-agents-faster-sessions",
+      "summary": "While investigating the reason why Perplexity’s web app was running slower in Safari, one of the company’s coding agents exposed The post Perplexity’s AI agents audit its code every morning — session switching is now 37% faster appeared first on The New Stack .",
+      "published": "2026-12-26T15:00:00+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Amanda Caswell",
+      "categories": [
+        "AI Agents",
+        "AI Engineering",
+        "Frontend Development"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "Create a Pod and Extract Its Image with JSONPath | CKA Exam Prep Scenario 2",
+      "link": "https://www.youtube.com/watch?v=awnaat3jwu4",
+      "summary": "Run a Pod, wait for Ready, and save only its image with JSONPath.\n\nCKA exam prep, scenario 2 of 38. In this hands-on walkthrough:\n- Pod saiyam with the image nginx:1.28.0\n- In the namespace book-cka-pods, and Ready\n- Save only its container image to image.txt\n\nTry it yourself in the free Killercoda...",
+      "published": "2026-12-26T14:30:26+00:00",
+      "source": "Kubesimplify",
+      "type": "video",
+      "author": "Kubesimplify",
+      "categories": [],
+      "thumbnail": "https://i.ytimg.com/vi/awnaat3jwu4/mqdefault.jpg"
+    },
+    {
+      "title": "Create a Kubernetes Cluster with kubeadm and Cilium | CKA Exam Prep Scenario 1",
+      "link": "https://www.youtube.com/watch?v=ziNz1sviVXA",
+      "summary": "kubeadm init, a network plugin, and the proof that counts: one Pod reaching another by its Service name.\n\nCKA exam prep, scenario 1 of 38. In this hands-on walkthrough:\n- Build a single-node cluster with kubeadm. Node name: cka01\n- Install the Cilium network plugin\n- Run nginx, and reach it by its...",
+      "published": "2026-12-26T12:30:26+00:00",
+      "source": "Kubesimplify",
+      "type": "video",
+      "author": "Kubesimplify",
+      "categories": [],
+      "thumbnail": "https://i.ytimg.com/vi/ziNz1sviVXA/mqdefault.jpg"
+    },
     {
       "title": "Kubernetes 1.38 defaultUser: Mount Secrets Your Non-Root App Can Own",
       "link": "https://collabnix.com/kubernetes-1-38-defaultuser-secret-file-owner",
@@ -5132,122 +5193,6 @@
         "Caching",
         "PostgreSQL",
         "Backend"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "Control the harness, own your sovereignty",
-      "link": "https://www.cncf.io/blog/2026/11/27/control-the-harness-own-your-sovereignty",
-      "summary": "AI has grown up fast. It’s not a lab experiment anymore – it’s running in production, powering real decisions, in every industry one can name. But sit in on any conversation about scaling AI and it...",
-      "published": "2026-11-27T09:44:00+00:00",
-      "source": "CNCF Blog",
-      "type": "article",
-      "author": "Ravish Rathod, Infosys",
-      "categories": [
-        "Blog"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "Plakar: Back Up Kubernetes and PostgreSQL with Omar Polo | Rawkode Live",
-      "link": "https://www.youtube.com/watch?v=Vr-RpaSpiN4",
-      "summary": "Backups that cover Kubernetes, PostgreSQL and everything else you run, in one tool. Omar Polo from Plakar joins David Flanagan live to put Plakar, the open-source backup engine, to work on the Rawkode Academy production cluster.\n\nPlakar treats backup as a primitive: pluggable connectors...",
-      "published": "2026-11-27T08:01:02+00:00",
-      "source": "Rawkode Academy",
-      "type": "video",
-      "author": "Rawkode Academy",
-      "categories": [],
-      "thumbnail": "https://i.ytimg.com/vi/Vr-RpaSpiN4/mqdefault.jpg"
-    },
-    {
-      "title": "Cloudflare now lets websites add search for AI agents with a single toggle. Site owners foot the query bill.",
-      "link": "https://thenewstack.io/cloudflare-agent-search-endpoint",
-      "summary": "Cloudflare has announced a new feature that makes it easier for AI agents to find and retrieve relevant information from The post Cloudflare now lets websites add search for AI agents with a single toggle. Site owners foot the query bill. appeared first on The New Stack .",
-      "published": "2026-11-26T18:46:47+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Paul Sawers",
-      "categories": [
-        "AI",
-        "AI Agents",
-        "API Management",
-        "Edge Computing"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "AI wrote the code. Can your test data tell you if it works?",
-      "link": "https://thenewstack.io/protecting-enterprise-ai-data",
-      "summary": "As organizations invest in AI, many are discovering a new bottleneck: obtaining data that is both protected and useful. Engineering The post AI wrote the code. Can your test data tell you if it works? appeared first on The New Stack .",
-      "published": "2026-11-26T16:18:49+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Mayank Ahluwalia",
-      "categories": [
-        "AI Strategy",
-        "Compliance",
-        "Data",
-        "sponsor-perforce",
-        "sponsored-post-contributed"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "A developer ran 50 agents at once. Then his Mac became the bottleneck.",
-      "link": "https://thenewstack.io/ai-agents-remote-sandboxes",
-      "summary": "As developers move from working with individual AI coding agents to orchestrating dozens of concurrent sessions, the hardware they use The post A developer ran 50 agents at once. Then his Mac became the bottleneck. appeared first on The New Stack .",
-      "published": "2026-11-26T16:12:29+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Amanda Caswell",
-      "categories": [
-        "AI Agents",
-        "AI Infrastructure",
-        "Developer tools"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "Best platform for learning Cybersecurity practically | PHP2Shell reproduced",
-      "link": "https://www.youtube.com/watch?v=g4ijx1TbP7w",
-      "summary": "Black Friday Sale - 40 Percent off (Limited time)\nhttps://tryhackme.com/AbhishekVeeramallaBF\n\nIn this video, I will show you how to reproduce the PHP2Shell vulnerability using the practical hands-on labs provided by TryHackMe platform.\n\nFree Course on the channel\n==============================\n-...",
-      "published": "2026-11-26T16:04:11+00:00",
-      "source": "Abhishek Veeramalla",
-      "type": "video",
-      "author": "Abhishek.Veeramalla",
-      "categories": [],
-      "thumbnail": "https://i.ytimg.com/vi/g4ijx1TbP7w/mqdefault.jpg"
-    },
-    {
-      "title": "What to Build on KodeBox: 9 Projects for Learners, POCs and After-Office Experiments",
-      "link": "https://kodekloud.com/blog/kodebox-project-ideas",
-      "summary": "Nine hands-on KodeBox projects for cert prep, uni work, POCs and GPU experiments, with the right template and the steps for each.",
-      "published": "2026-11-26T13:41:11+00:00",
-      "source": "KodeKloud",
-      "type": "article",
-      "author": "Nimesha Jinarajadasa",
-      "categories": [
-        "KodeBox",
-        "Kubernetes",
-        "GPU",
-        "AI",
-        "DevOps",
-        "Linux"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "Cognition’s new engineers aren’t even downloading code anymore — they build entirely through Devin",
-      "link": "https://thenewstack.io/cognition-devin-automated-engineering",
-      "summary": "Some engineers joining Cognition no longer set up local development environments. Instead, Devin has become their primary interface for software The post Cognition’s new engineers aren’t even downloading code anymore — they build entirely through Devin appeared first on The New Stack .",
-      "published": "2026-11-26T12:53:43+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Amanda Caswell",
-      "categories": [
-        "AI Agents",
-        "AI Engineering",
-        "AI Operations"
       ],
       "thumbnail": ""
     }
