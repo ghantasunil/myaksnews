@@ -1,10 +1,9 @@
 {
   "metadata": {
-    "generated_at": "2026-12-27T12:24:19.732798+00:00",
-    "total_items": 346,
+    "generated_at": "2026-12-28T15:11:47.543539+00:00",
+    "total_items": 347,
     "sources": [
       "AKS (Official)",
-      "AKS Newsletter",
       "Abhishek Veeramalla",
       "Apps on Azure",
       "CNCF Blog",
@@ -20,6 +19,138 @@
     ]
   },
   "items": [
+    {
+      "title": "The biggest barrier to agentic AI will be security data, not intelligence",
+      "link": "https://thenewstack.io/agentic-ai-security-data",
+      "summary": "For cybersecurity teams building an agentic SOC, Hydrolix Field CISO Matteo Rebeschini says success in 2027 depends on what AI agents can access, not how sophisticated their models are. The post The biggest barrier to agentic AI will be security data, not intelligence appeared first on The New...",
+      "published": "2026-12-28T14:32:00+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Adrian Bridgwater",
+      "categories": [
+        "AI",
+        "AI Agents",
+        "Security",
+        "sponsor-hydrolix",
+        "sponsored-post"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "kubectl top: Find the Pod Using the Most Memory | CKA Exam Prep Scenario 8",
+      "link": "https://www.youtube.com/watch?v=wi3-clS7Fa8",
+      "summary": "Find the Pod that uses the most memory in the whole cluster, and save exactly what the task asks for.\n\nCKA exam prep, scenario 8 of 38. In this hands-on walkthrough:\n- Find the Pod using the most memory, across all namespaces\n- Live usage, not requests or limits\n- Save its namespace and its name,...",
+      "published": "2026-12-28T14:30:38+00:00",
+      "source": "Kubesimplify",
+      "type": "video",
+      "author": "Kubesimplify",
+      "categories": [],
+      "thumbnail": "https://i.ytimg.com/vi/wi3-clS7Fa8/mqdefault.jpg"
+    },
+    {
+      "title": "Claude Fable 5 vs Mythos 5: Same Model, Different Safeguards",
+      "link": "https://kodekloud.com/blog/claude-fable-vs-mythos",
+      "summary": "Claude Fable 5 vs Mythos 5: same model, context and price, different safeguards. See the classifiers, API refusals, fallbacks and billing.",
+      "published": "2026-12-28T13:32:56+00:00",
+      "source": "KodeKloud",
+      "type": "article",
+      "author": "Nimesha Jinarajadasa",
+      "categories": [
+        "Claude",
+        "Anthropic",
+        "AI Security",
+        "LLM",
+        "AI Safety",
+        "API"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "Static Pods: Pods the Kubelet Runs on Its Own | CKA Exam Prep Scenario 7",
+      "link": "https://www.youtube.com/watch?v=JN3Epl1bJkk",
+      "summary": "Run a Pod from a file on the node, find its mirror in the API, then delete it and watch.\n\nCKA exam prep, scenario 7 of 38. In this hands-on walkthrough:\n- Create a static Pod book-cka-static running nginx\n- A manifest file in the kubelet's directory, no kubectl apply\n- Save its mirror Pod's name in...",
+      "published": "2026-12-28T12:30:19+00:00",
+      "source": "Kubesimplify",
+      "type": "video",
+      "author": "Kubesimplify",
+      "categories": [],
+      "thumbnail": "https://i.ytimg.com/vi/JN3Epl1bJkk/mqdefault.jpg"
+    },
+    {
+      "title": "Policy as code for multi-tenant AI inference with Kyverno and the Gateway API",
+      "link": "https://www.cncf.io/blog/2026/12/28/policy-as-code-for-multi-tenant-ai-inference-with-kyverno-and-the-gateway-api",
+      "summary": "Platform teams run AI models on shared Kubernetes clusters. With the Gateway API Inference Extension, a team routes traffic to a model the same way it routes traffic to any other backend: an HTTPRoute points at...",
+      "published": "2026-12-28T12:00:00+00:00",
+      "source": "CNCF Blog",
+      "type": "article",
+      "author": "Alessandro Fael Garcia and Ciara Stacke, F5",
+      "categories": [
+        "Blog"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "How Claude Fable 5 Was Built to Handle Dangerous Questions",
+      "link": "https://kodekloud.com/blog/claude-fable-5-safeguards",
+      "summary": "Claude Fable 5 safeguards explained: classifiers flag risky requests, a safer model answers instead, and Mythos 5 stays with verified orgs.",
+      "published": "2026-12-28T05:36:33+00:00",
+      "source": "KodeKloud",
+      "type": "article",
+      "author": "Nimesha Jinarajadasa",
+      "categories": [
+        "Claude",
+        "AI Safety",
+        "LLM",
+        "Anthropic",
+        "System Design",
+        "AI Security"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "Nobody Knows How LLMs Work in real",
+      "link": "https://www.youtube.com/watch?v=U15WpAuO4hA",
+      "summary": "Join our Discord for Career Guidance:\nwww.youtube.com/abhishekveeramalla/join\n\nFree Course on the channel\n==============================\n- Free DevOps Playlist: https://www.youtube.com/playlist?list=PLdpzxOOAlwvIKMhk8WhzN1pYoJ1YU8Csa\n- AWS Zero to Hero Playlist:...",
+      "published": "2026-12-27T17:32:33+00:00",
+      "source": "Abhishek Veeramalla",
+      "type": "video",
+      "author": "Abhishek.Veeramalla",
+      "categories": [],
+      "thumbnail": "https://i.ytimg.com/vi/U15WpAuO4hA/mqdefault.jpg"
+    },
+    {
+      "title": "nodeName: Assign a Pod Directly to a Node | CKA Exam Prep Scenario 6",
+      "link": "https://www.youtube.com/watch?v=sDbBZg1kWZg",
+      "summary": "Pick the node yourself with nodeName, and see what the scheduler no longer does.\n\nCKA exam prep, scenario 6 of 38. In this hands-on walkthrough:\n- Pod direct with nginx:1.28.0, in book-cka-scheduling\n- It must run on the node named in node.txt\n- Use nodeName, not a label\n- Save the manifest as...",
+      "published": "2026-12-27T16:30:31+00:00",
+      "source": "Kubesimplify",
+      "type": "video",
+      "author": "Kubesimplify",
+      "categories": [],
+      "thumbnail": "https://i.ytimg.com/vi/sDbBZg1kWZg/mqdefault.jpg"
+    },
+    {
+      "title": "Labels and nodeSelector: Fix a Pending Pod | CKA Exam Prep Scenario 5",
+      "link": "https://www.youtube.com/watch?v=Pd5WmjkKCn8",
+      "summary": "Get a Pending Pod onto the right worker with a label and a nodeSelector.\n\nCKA exam prep, scenario 5 of 38. In this hands-on walkthrough:\n- Pod reporter in book-cka-scheduling is Pending\n- Label the worker with book-labs.example/disk=ssd\n- Make the Pod pick that label with nodeSelector\n- Do not set...",
+      "published": "2026-12-27T14:30:24+00:00",
+      "source": "Kubesimplify",
+      "type": "video",
+      "author": "Kubesimplify",
+      "categories": [],
+      "thumbnail": "https://i.ytimg.com/vi/Pd5WmjkKCn8/mqdefault.jpg"
+    },
+    {
+      "title": "Multi-Container Pods and the Native Sidecar | CKA Exam Prep Scenario 4",
+      "link": "https://www.youtube.com/watch?v=rks8LoPmvVU",
+      "summary": "Two containers in one Pod, then a native sidecar that reads the app's log.\n\nCKA exam prep, scenario 4 of 38. In this hands-on walkthrough:\n- Pod multi: two containers, web (nginx) and database (redis)\n- Both Ready, and Redis answers on localhost\n- Pod log-demo: a native sidecar log-reader reads the...",
+      "published": "2026-12-27T12:30:15+00:00",
+      "source": "Kubesimplify",
+      "type": "video",
+      "author": "Kubesimplify",
+      "categories": [],
+      "thumbnail": "https://i.ytimg.com/vi/rks8LoPmvVU/mqdefault.jpg"
+    },
     {
       "title": "Kubernetes User Namespaces: The subuid Range That Stops the New kubelet From Starting",
       "link": "https://collabnix.com/kubernetes-1-38-kubelet-subuid-range-user-namespaces",
@@ -1866,6 +1997,17 @@
         "Blog"
       ],
       "thumbnail": ""
+    },
+    {
+      "title": "Plakar: Back Up Kubernetes and PostgreSQL with Omar Polo | Rawkode Live",
+      "link": "https://www.youtube.com/watch?v=Vr-RpaSpiN4",
+      "summary": "Backups that cover Kubernetes, PostgreSQL and everything else you run, in one tool. Omar Polo from Plakar joins David Flanagan live to put Plakar, the open-source backup engine, to work on the Rawkode Academy production cluster.\n\nPlakar treats backup as a primitive: pluggable connectors...",
+      "published": "2026-12-16T06:38:48+00:00",
+      "source": "Rawkode Academy",
+      "type": "video",
+      "author": "Rawkode Academy",
+      "categories": [],
+      "thumbnail": "https://i.ytimg.com/vi/Vr-RpaSpiN4/mqdefault.jpg"
     },
     {
       "title": "Teleport Zero to Hero | Securing CI/CD Pipelines",
@@ -5038,161 +5180,6 @@
         "AI Agents",
         "AI Engineering",
         "Vibe Coding"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "AKS Newsletter – November 2026",
-      "link": "https://aksnewsletter.com/2026/2026-11.html",
-      "summary": "164 curated items covering documentation updates, feature announcements, community blogs, and more.",
-      "published": "2026-11-28T00:00:00+00:00",
-      "source": "AKS Newsletter",
-      "type": "article",
-      "author": "",
-      "categories": [],
-      "thumbnail": ""
-    },
-    {
-      "title": "AWS Nitro Sandboxes give AI agents a place to run",
-      "link": "https://thenewstack.io/aws-nitro-sandboxes-agents",
-      "summary": "A coding agent has written a script and wants to run it. The script may do exactly what the developer The post AWS Nitro Sandboxes give AI agents a place to run appeared first on The New Stack .",
-      "published": "2026-11-27T19:16:41+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Chris J. Preimesberger",
-      "categories": [
-        "AI Agents",
-        "Containers",
-        "Security",
-        "Podcast",
-        "sponsor-amazon-web-services-aws",
-        "Sponsored",
-        "sponsored-podcast",
-        "Video"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "Houston, we have a networking problem: Why NTT thinks space computing is the final frontier",
-      "link": "https://thenewstack.io/ntt-space-computing-networking",
-      "summary": "After cloud computing comes space computing, obviously, right? There’s a neat irony here: Real-world clouds can interfere with optical satellite The post Houston, we have a networking problem: Why NTT thinks space computing is the final frontier appeared first on The New Stack .",
-      "published": "2026-11-27T17:00:00+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Adrian Bridgwater",
-      "categories": [
-        "AI",
-        "Emerging technologies",
-        "Networking",
-        "Science"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "Azure Weekly Update - 27th November 2026",
-      "link": "https://www.youtube.com/watch?v=2omuG1Exp1Q",
-      "summary": "Pretty quick update this week.\n\n🔎 Looking for content on a particular topic? Search the channel. If I have something it will be there!\n\n▬▬▬▬▬▬  C H A P T E R S ⏰  ▬▬▬▬▬▬\n00:00 - Introduction\n00:31 - New videos\n01:22 - ASR zonal DR for Ultra disks\n01:42 - Azure Functions Java 8, 11 and 17...",
-      "published": "2026-11-27T16:56:46+00:00",
-      "source": "John Savill",
-      "type": "video",
-      "author": "John Savill's Technical Training",
-      "categories": [],
-      "thumbnail": "https://i.ytimg.com/vi/2omuG1Exp1Q/mqdefault.jpg"
-    },
-    {
-      "title": "How to learn system design for FREE?",
-      "link": "https://www.youtube.com/watch?v=Inp59dikX6s",
-      "summary": "Join our Discord for Career Guidance:\nwww.youtube.com/abhishekveeramalla/join\n\nHow to learn system design?\n\nFree Course on the channel\n==============================\n- Free DevOps Playlist: https://www.youtube.com/playlist?list=PLdpzxOOAlwvIKMhk8WhzN1pYoJ1YU8Csa\n- AWS Zero to Hero Playlist:...",
-      "published": "2026-11-27T16:50:16+00:00",
-      "source": "Abhishek Veeramalla",
-      "type": "video",
-      "author": "Abhishek.Veeramalla",
-      "categories": [],
-      "thumbnail": "https://i.ytimg.com/vi/Inp59dikX6s/mqdefault.jpg"
-    },
-    {
-      "title": "Vercel’s CEO thinks the next big AI speedup won’t come from smarter models",
-      "link": "https://thenewstack.io/vercel-workflow-sdk-harness",
-      "summary": "Some of the biggest gains in AI performance over the past year have come from improvements to the harness, not The post Vercel’s CEO thinks the next big AI speedup won’t come from smarter models appeared first on The New Stack .",
-      "published": "2026-11-27T16:50:06+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Amanda Caswell",
-      "categories": [
-        "AI Agents",
-        "AI Infrastructure",
-        "Developer tools"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "A year from now, VMware wants AI troubleshooting your private cloud",
-      "link": "https://thenewstack.io/vmware-private-cloud-kubernetes",
-      "summary": "A developer who needs two containers to test a change or modification has a different problem from a platform engineer The post A year from now, VMware wants AI troubleshooting your private cloud appeared first on The New Stack .",
-      "published": "2026-11-27T16:07:11+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Chris J. Preimesberger",
-      "categories": [
-        "Containers",
-        "Kubernetes",
-        "Platform Engineering",
-        "Podcast",
-        "sponsor-broadcom",
-        "Sponsored",
-        "sponsored-podcast",
-        "Video"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "Same coding model, 10x the token speed. How did Cognition do it?",
-      "link": "https://thenewstack.io/cognition-swe21-coding-model",
-      "summary": "This week, Cognition announced SWE-2.1, its latest in-house coding model trained with reinforcement learning (RL) on Moonshot AI’s open-weight model, The post Same coding model, 10x the token speed. How did Cognition do it? appeared first on The New Stack .",
-      "published": "2026-11-27T16:05:59+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Ritoban Mukherjee",
-      "categories": [
-        "AI Models",
-        "Developer tools",
-        "Security"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "You Know Kubernetes. This Black Friday, Give It a GPU.",
-      "link": "https://kodekloud.com/blog/kubernetes-gpu",
-      "summary": "A 12-week plan for DevOps engineers to run AI models on Kubernetes with a real GPU, from GPU memory math to time-slicing, on KodeBox.",
-      "published": "2026-11-27T15:28:48+00:00",
-      "source": "KodeKloud",
-      "type": "article",
-      "author": "Nimesha Jinarajadasa",
-      "categories": [
-        "Kubernetes",
-        "GPU",
-        "AI",
-        "DevOps",
-        "KodeBox",
-        "Black Friday"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "How to Design an Instagram News Feed That Scales",
-      "link": "https://kodekloud.com/blog/news-feed-system-design",
-      "summary": "Build an Instagram-style home feed in four versions: one SQL query, fan-out on write, a hybrid pull for celebrities, then Redis inboxes.",
-      "published": "2026-11-27T13:40:18+00:00",
-      "source": "KodeKloud",
-      "type": "article",
-      "author": "Nimesha Jinarajadasa",
-      "categories": [
-        "System Design",
-        "Redis",
-        "Scalability",
-        "Caching",
-        "PostgreSQL",
-        "Backend"
       ],
       "thumbnail": ""
     }
