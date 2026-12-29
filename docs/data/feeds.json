@@ -1,9 +1,10 @@
 {
   "metadata": {
-    "generated_at": "2026-12-28T15:11:47.543539+00:00",
-    "total_items": 347,
+    "generated_at": "2026-12-29T14:16:48.313524+00:00",
+    "total_items": 357,
     "sources": [
       "AKS (Official)",
+      "AKS Newsletter",
       "Abhishek Veeramalla",
       "Apps on Azure",
       "CNCF Blog",
@@ -14,11 +15,143 @@
       "KodeKloud",
       "Kubernetes Blog",
       "Kubesimplify",
+      "Piyush Sachdeva",
       "Rawkode Academy",
       "The New Stack"
     ]
   },
   "items": [
+    {
+      "title": "10 Costly DNS Mistakes and How to Fix Them",
+      "link": "https://kodekloud.com/blog/dns-mistakes",
+      "summary": "Ten DNS mistakes that cost time, emails and traffic, from a long TTL to a missing dot, with real errors from a test server and the corrections.",
+      "published": "2026-12-29T13:18:36+00:00",
+      "source": "KodeKloud",
+      "type": "article",
+      "author": "Pramodh Kumar M",
+      "categories": [
+        "DNS",
+        "Networking",
+        "DevOps"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "Upgrade a Kubernetes Cluster with kubeadm | CKA Exam Prep Scenario 10",
+      "link": "https://www.youtube.com/watch?v=NL1pserQgXY",
+      "summary": "A kubeadm upgrade, one minor version up: the control plane first, then the worker, with the app still running.\n\nCKA exam prep, scenario 10 of 38. In this hands-on walkthrough:\n- Upgrade both nodes from v1.34 to v1.35: one minor version\n- The control plane first, the worker second\n- Save the final...",
+      "published": "2026-12-29T12:30:07+00:00",
+      "source": "Kubesimplify",
+      "type": "video",
+      "author": "Kubesimplify",
+      "categories": [],
+      "thumbnail": "https://i.ytimg.com/vi/NL1pserQgXY/mqdefault.jpg"
+    },
+    {
+      "title": "How to crack DevOps & Cloud Tech Interviews in 2027 (and build real hands-on experience!)",
+      "link": "https://www.youtube.com/watch?v=3x6PhKsQjsM",
+      "summary": "Imagine sitting in a DevOps interview where the interviewer shares their screen, shows a pod stuck in CrashLoopBackOff, and asks: \"Tell me what you would check first.\"\n\nNo basic definition questions. Just pure live troubleshooting.\n\nWith entry-level hiring down by 65% and companies moving toward...",
+      "published": "2026-12-29T12:00:06+00:00",
+      "source": "Piyush Sachdeva",
+      "type": "video",
+      "author": "Tech Tutorials with Piyush",
+      "categories": [],
+      "thumbnail": "https://i.ytimg.com/vi/3x6PhKsQjsM/mqdefault.jpg"
+    },
+    {
+      "title": "Running shared MCP memory for coding agents on Kubernetes: Stateless replicas, lease coordination, and guardrails",
+      "link": "https://www.cncf.io/blog/2026/12/29/running-shared-mcp-memory-for-coding-agents-on-kubernetes-stateless-replicas-lease-coordination-and-guardrails",
+      "summary": "Most teams start with AI coding agents the same way: a local markdown file in the repo, or a single-container Model Context Protocol (MCP) server on a laptop. For one engineer on one repo, that’s fine....",
+      "published": "2026-12-29T12:00:00+00:00",
+      "source": "CNCF Blog",
+      "type": "article",
+      "author": "Mohammad Lareb Zafar, ClickHouse",
+      "categories": [
+        "Blog"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "What Is Loop Engineering? How AI Agents Run the Loop for You",
+      "link": "https://kodekloud.com/blog/loop-engineering",
+      "summary": "Loop engineering explained: how AI agents run the prompt loop for you, with stop conditions, context management and error recovery.",
+      "published": "2026-12-29T05:24:49+00:00",
+      "source": "KodeKloud",
+      "type": "article",
+      "author": "Nimesha Jinarajadasa",
+      "categories": [
+        "Loop Engineering",
+        "AI Agents",
+        "LLM",
+        "Prompt Engineering",
+        "LangGraph",
+        "Claude"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "The Azure Functions CLI release candidate is here: help us validate it",
+      "link": "https://techcommunity.microsoft.com/t5/apps-on-azure-blog/the-azure-functions-cli-release-candidate-is-here-help-us/ba-p/4584632",
+      "summary": "For years, Azure Functions Core Tools has been how you create, run, and debug Functions apps on your machine. The Azure Functions CLI ( azfunc ) is its successor. It's a ground-up rebuild, and the release candidate is ready for you to try. We're asking you to use it on real projects and tell us...",
+      "published": "2026-12-29T02:03:35+00:00",
+      "source": "Apps on Azure",
+      "type": "article",
+      "author": "Fabio Cavalcante",
+      "categories": [],
+      "thumbnail": ""
+    },
+    {
+      "title": "Claude Code’s creator asked AI to prevent 90% of past bugs. It got to 40% overnight.",
+      "link": "https://thenewstack.io/claude-generated-ci-checks",
+      "summary": "Claude Code creator Boris Cherny prompted Claude to review a project’s entire bug history and to write CI checks that The post Claude Code’s creator asked AI to prevent 90% of past bugs. It got to 40% overnight. appeared first on The New Stack .",
+      "published": "2026-12-28T22:18:29+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Amanda Caswell",
+      "categories": [
+        "AI"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "OpenSSH packed more than a year’s worth of changes into 10 weeks — with help from AI",
+      "link": "https://thenewstack.io/openssh-ai-vulnerability-scanner",
+      "summary": "In the nearly three months since OpenSSH 10.6 came out, the project’s maintainers say they’ve committed more changes to the The post OpenSSH packed more than a year’s worth of changes into 10 weeks — with help from AI appeared first on The New Stack .",
+      "published": "2026-12-28T18:44:24+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Amanda Caswell",
+      "categories": [
+        "AI",
+        "Open Source",
+        "Security"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "Pod Affinity: Schedule Two Pods on the Same Node | CKA Exam Prep Scenario 9",
+      "link": "https://www.youtube.com/watch?v=gNjZfJKAdXk",
+      "summary": "Put Redis on the same node as nginx, without naming the node, using podAffinity.\n\nCKA exam prep, scenario 9 of 38. In this hands-on walkthrough:\n- Pod anchor runs nginx, Pod near-anchor runs redis\n- Both must run on the same node\n- The scheduler picks that node\n- No nodeName, no nodeSelector\n\nTry...",
+      "published": "2026-12-28T16:30:34+00:00",
+      "source": "Kubesimplify",
+      "type": "video",
+      "author": "Kubesimplify",
+      "categories": [],
+      "thumbnail": "https://i.ytimg.com/vi/gNjZfJKAdXk/mqdefault.jpg"
+    },
+    {
+      "title": "Human code review may not survive 2027",
+      "link": "https://thenewstack.io/human-code-review-2027",
+      "summary": "AI agents now write code faster than people can read it. Engineering leaders expect automated checks to take over, leaving humans to decide what's worth building. The post Human code review may not survive 2027 appeared first on The New Stack .",
+      "published": "2026-12-28T16:01:00+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Frederic Lardinois",
+      "categories": [
+        "AI"
+      ],
+      "thumbnail": ""
+    },
     {
       "title": "The biggest barrier to agentic AI will be security data, not intelligence",
       "link": "https://thenewstack.io/agentic-ai-security-data",
@@ -105,6 +238,17 @@
         "System Design",
         "AI Security"
       ],
+      "thumbnail": ""
+    },
+    {
+      "title": "AKS Newsletter – December 2026",
+      "link": "https://aksnewsletter.com/2026/2026-12.html",
+      "summary": "17 curated items covering documentation updates, feature announcements, community blogs, and more.",
+      "published": "2026-12-28T00:00:00+00:00",
+      "source": "AKS Newsletter",
+      "type": "article",
+      "author": "",
+      "categories": [],
       "thumbnail": ""
     },
     {
@@ -318,6 +462,21 @@
       "thumbnail": ""
     },
     {
+      "title": "AWS Lambda Web Functions: How They Work and When to Use Them",
+      "link": "https://kodekloud.com/blog/aws-lambda-web-functions",
+      "summary": "How AWS Lambda Web Functions run a normal HTTP server, what they cost, where the limits are, and the shared state risk to check first.",
+      "published": "2026-12-25T03:30:00+00:00",
+      "source": "KodeKloud",
+      "type": "article",
+      "author": "Pramodh Kumar M",
+      "categories": [
+        "AWS",
+        "AWS Lambda",
+        "Serverless"
+      ],
+      "thumbnail": ""
+    },
+    {
       "title": "Docker Exit Code 137: How to Find What Killed Your Container",
       "link": "https://kodekloud.com/blog/docker-exit-code-137",
       "summary": "Docker exit code 137 means SIGKILL. Learn who sent it, how to confirm OOMKilled with docker inspect and dmesg, and what exit 143 and 139 mean.",
@@ -429,6 +588,21 @@
       "type": "article",
       "author": "Cary_Chai",
       "categories": [],
+      "thumbnail": ""
+    },
+    {
+      "title": "AI-103 Study Guide 2027: Azure AI Apps and Agents Exam",
+      "link": "https://kodekloud.com/blog/ai-103-study-guide",
+      "summary": "What replaced AI-102, the five AI-103 domains, the hardest topics in simple English, sample scenarios and a four week study plan for the exam.",
+      "published": "2026-12-24T03:30:00+00:00",
+      "source": "KodeKloud",
+      "type": "article",
+      "author": "Pramodh Kumar M",
+      "categories": [
+        "Azure",
+        "AI Certifications",
+        "Generative AI"
+      ],
       "thumbnail": ""
     },
     {
@@ -627,6 +801,21 @@
       "thumbnail": "https://i.ytimg.com/vi/BYqtrpwU-Pk/mqdefault.jpg"
     },
     {
+      "title": "How to Fix a Kubernetes Node Not Ready Error",
+      "link": "https://kodekloud.com/blog/kubernetes-node-not-ready",
+      "summary": "How to fix a Kubernetes node not ready error: read the Ready condition, then repair the kubelet, container runtime, network plugin or boot setting.",
+      "published": "2026-12-23T03:30:00+00:00",
+      "source": "KodeKloud",
+      "type": "article",
+      "author": "Pramodh Kumar M",
+      "categories": [
+        "Kubernetes",
+        "CKA",
+        "Kubernetes nodes"
+      ],
+      "thumbnail": ""
+    },
+    {
       "title": "Google monitored 30 million AI coding agent actions — here’s what it caught",
       "link": "https://thenewstack.io/deepmind-security-oversight-agent",
       "summary": "Google’s security oversight agent cut successful attacks by 75% compared with an AI-only monitor in adversarial testing. While cleaning up The post Google monitored 30 million AI coding agent actions — here’s what it caught appeared first on The New Stack .",
@@ -794,6 +983,21 @@
         "Kubernetes",
         "Kubectl",
         "CKAD"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "Agent Skills vs MCP: What Is the Difference?",
+      "link": "https://kodekloud.com/blog/agent-skills-vs-mcp",
+      "summary": "Agent skills vs MCP, compared with one real task: a SKILL.md folder and an MCP server for release notes, and a simple rule for the choice.",
+      "published": "2026-12-22T03:30:00+00:00",
+      "source": "KodeKloud",
+      "type": "article",
+      "author": "Pramodh Kumar M",
+      "categories": [
+        "MCP",
+        "AI Agents",
+        "DevOps"
       ],
       "thumbnail": ""
     },
@@ -5101,85 +5305,6 @@
         "Data",
         "sponsor-vespa-ai",
         "sponsored-post-contributed"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "What to learn to become DevOps Engineer in 2027?",
-      "link": "https://www.youtube.com/watch?v=s_azMpVwf8U",
-      "summary": "Join our Discord for Career Guidance:\nwww.youtube.com/abhishekveeramalla/join\n\nDevOps in 2027 changes in exactly one way — and it takes only 10–15 extra days to learn. In this video I explain what's actually changing in the scope of DevOps engineering for 2027, the complete learning path in the...",
-      "published": "2026-11-29T14:14:15+00:00",
-      "source": "Abhishek Veeramalla",
-      "type": "video",
-      "author": "Abhishek.Veeramalla",
-      "categories": [],
-      "thumbnail": "https://i.ytimg.com/vi/s_azMpVwf8U/mqdefault.jpg"
-    },
-    {
-      "title": "CloudBolt wants to show which Kubernetes pods run up the GPU bill",
-      "link": "https://thenewstack.io/cloudbolt-gpu-cost-kubernetes",
-      "summary": "A cloud bill can tell you what you spent on GPUs. It’s less helpful when finance asks which workload drove The post CloudBolt wants to show which Kubernetes pods run up the GPU bill appeared first on The New Stack .",
-      "published": "2026-11-28T20:51:19+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Chris J. Preimesberger",
-      "categories": [
-        "AI",
-        "AI Infrastructure",
-        "FinOps",
-        "Kubecon Cloudnativecon NA 2026",
-        "Kubernetes",
-        "Podcast",
-        "Video"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "CISA adds a flaw to its exploited vulnerabilities list. How fast can you tell if you’re exposed?",
-      "link": "https://thenewstack.io/cisa-kev-vulnerability-exposure",
-      "summary": "One of the most important sources of vulnerability intelligence for security teams is CISA’s Known Exploited Vulnerabilities (KEV) Catalog. It’s The post CISA adds a flaw to its exploited vulnerabilities list. How fast can you tell if you’re exposed? appeared first on The New Stack .",
-      "published": "2026-11-28T17:00:00+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Berk Bucukoglu",
-      "categories": [
-        "Containers",
-        "Operations",
-        "Security",
-        "sponsor-rapidfort",
-        "sponsored-post-contributed"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "Shadow AI is not just a tech problem; it’s a people problem, too",
-      "link": "https://thenewstack.io/shadow-ai-employee-retention",
-      "summary": "Unsanctioned AI use is now a major cybersecurity and governance challenge for organizations. Last year, Gartner estimated that 69% of The post Shadow AI is not just a tech problem; it’s a people problem, too appeared first on The New Stack .",
-      "published": "2026-11-28T16:00:00+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Tracie Giles",
-      "categories": [
-        "AI Strategy",
-        "Security",
-        "Tech Culture",
-        "sponsor-pagerduty",
-        "sponsored-post-contributed"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "Andrej Karpathy let Claude Code run for 7 hours. It wrote 45,000 lines of code and skipped a few states.",
-      "link": "https://thenewstack.io/karpathy-claude-code-map",
-      "summary": "Andrej Karpathy asked Claude Code to populate a Civilization-style game map with real U.S. data. Seven hours and approximately 45,000 The post Andrej Karpathy let Claude Code run for 7 hours. It wrote 45,000 lines of code and skipped a few states. appeared first on The New Stack .",
-      "published": "2026-11-28T15:30:00+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Amanda Caswell",
-      "categories": [
-        "AI Agents",
-        "AI Engineering",
-        "Vibe Coding"
       ],
       "thumbnail": ""
     }
