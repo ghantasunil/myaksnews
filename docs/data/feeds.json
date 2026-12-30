@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "generated_at": "2026-12-29T14:16:48.313524+00:00",
-    "total_items": 357,
+    "generated_at": "2026-12-30T13:26:42.347826+00:00",
+    "total_items": 367,
     "sources": [
       "AKS (Official)",
       "AKS Newsletter",
@@ -21,6 +21,203 @@
     ]
   },
   "items": [
+    {
+      "title": "Rolling Update: Change a Deployment's Image Safely | CKA Exam Prep Scenario 13",
+      "link": "https://www.youtube.com/watch?v=2-3S_dcTU4U",
+      "summary": "Change the image of a running Deployment with a rolling update that never drops below four replicas.\n\nCKA exam prep, scenario 13 of 38. In this hands-on walkthrough:\n- Deployment update-demo: 4 replicas on nginx:1.27.5\n- Update the image to nginx:1.28.0\n- Rolling update with maxSurge: 1 and...",
+      "published": "2026-12-30T12:30:17+00:00",
+      "source": "Kubesimplify",
+      "type": "video",
+      "author": "Kubesimplify",
+      "categories": [],
+      "thumbnail": "https://i.ytimg.com/vi/2-3S_dcTU4U/mqdefault.jpg"
+    },
+    {
+      "title": "Claude Sonnet 5 vs Opus 4.8: When the Cheaper Model Made Sense",
+      "link": "https://kodekloud.com/blog/claude-sonnet-vs-opus",
+      "summary": "Claude Sonnet 5 vs Opus 4.8: how close the benchmarks were, what each model cost per task, and when to pick Sonnet over Opus for AI agents.",
+      "published": "2026-12-30T01:57:26+00:00",
+      "source": "KodeKloud",
+      "type": "article",
+      "author": "Nimesha Jinarajadasa",
+      "categories": [
+        "Claude",
+        "Anthropic",
+        "AI Agents",
+        "LLM",
+        "Claude Sonnet",
+        "Claude Opus"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "A single chat request stalled a Node.js health check for 8 seconds — before the AI model was even called",
+      "link": "https://thenewstack.io/vercel-sdk-event-loop",
+      "summary": "Vercel has patched a bug in its open source AI SDK that, under certain conditions, permitted a single chat request The post A single chat request stalled a Node.js health check for 8 seconds — before the AI model was even called appeared first on The New Stack .",
+      "published": "2026-12-29T22:55:45+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Amanda Caswell",
+      "categories": [
+        "AI Agents",
+        "Developer tools",
+        "JavaScript"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "Kubernetes v1.38: Scaling API Server Write Throughput by Cutting Allocations",
+      "link": "https://kubernetes.io/blog/2026/12/29/kubernetes-v1-38-api-server-write-throughput",
+      "summary": "Whenever a large Kubernetes cluster slows down, etcd usually takes the blame. This however has not been the case for many years as Kubernetes stopped requesting multi-gigabyte unpaginated reads from etcd . Closing this gap exposed a very different bottleneck. With enough disk performance headroom,...",
+      "published": "2026-12-29T18:30:00+00:00",
+      "source": "Kubernetes Blog",
+      "type": "article",
+      "author": "",
+      "categories": [],
+      "thumbnail": ""
+    },
+    {
+      "title": "Should you still roll your own AI SRE?",
+      "link": "https://thenewstack.io/diy-ai-sre-limits",
+      "summary": "Over the summer, Palo Alto Networks’ Cortex XCOR joined The New Stack podcast to argue that companies should try building The post Should you still roll your own AI SRE? appeared first on The New Stack .",
+      "published": "2026-12-29T17:28:17+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Frederic Lardinois",
+      "categories": [
+        "AI",
+        "Podcast",
+        "sponsor-chronosphere",
+        "Sponsored",
+        "sponsored-video",
+        "Video"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "OpenCode 2.7 changes what AI agents can do even when shell access is blocked",
+      "link": "https://thenewstack.io/opencode-code-mode-api",
+      "summary": "Anomaly is the company behind an open source AI coding agent called OpenCode, which introduced on Tuesday, a new permission The post OpenCode 2.7 changes what AI agents can do even when shell access is blocked appeared first on The New Stack .",
+      "published": "2026-12-29T17:26:10+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Amanda Caswell",
+      "categories": [
+        "AI Agents",
+        "API Management",
+        "Developer tools"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "Create a Deployment and Save Its YAML | CKA Exam Prep Scenario 12",
+      "link": "https://www.youtube.com/watch?v=D3QKBqpvEk8",
+      "summary": "Create a Deployment with three replicas, wait for it, and save each Pod's name and node.\n\nCKA exam prep, scenario 12 of 38. In this hands-on walkthrough:\n- Deployment created: nginx:1.28.0, 3 replicas\n- All three replicas must be Ready\n- Save the live Deployment as created.yaml\n- Save each Pod's...",
+      "published": "2026-12-29T16:30:25+00:00",
+      "source": "Kubesimplify",
+      "type": "video",
+      "author": "Kubesimplify",
+      "categories": [],
+      "thumbnail": "https://i.ytimg.com/vi/D3QKBqpvEk8/mqdefault.jpg"
+    },
+    {
+      "title": "Claude Opus 5.6 vs. Fable 5.2: Anthropic says Opus is the better coder now, so we tested it",
+      "link": "https://thenewstack.io/claude-opus-vs-fable",
+      "summary": "Last month, I tested Anthropic’s Claude Fable 5.2 against Claude Opus 5.5. They got nearly the same scores, even though The post Claude Opus 5.6 vs. Fable 5.2: Anthropic says Opus is the better coder now, so we tested it appeared first on The New Stack .",
+      "published": "2026-12-29T16:30:00+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Jessica Wachtel",
+      "categories": [
+        "AI",
+        "AI Models"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "AWS AI Business Strategist Exam Guide 2027 (AIB-C01)",
+      "link": "https://kodekloud.com/blog/aws-ai-business-strategist-exam-guide",
+      "summary": "The AWS AI Business Strategist exam (AIB-C01) explained: format, price, four domains, AWS services, a sample question and a study plan.",
+      "published": "2026-12-29T16:00:00+00:00",
+      "source": "KodeKloud",
+      "type": "article",
+      "author": "Pramodh Kumar M",
+      "categories": [
+        "AI Certifications",
+        "AWS",
+        "AWS Certification"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "Meet Blood, the new programming language from the company behind OpenCode",
+      "link": "https://thenewstack.io/opencode-blood-web-framework",
+      "summary": "Blood, Anomaly’s new programming language, now has an experimental web framework that compiles to WebAssembly. The post Meet Blood, the new programming language from the company behind OpenCode appeared first on The New Stack .",
+      "published": "2026-12-29T16:00:00+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Ritoban Mukherjee",
+      "categories": [
+        "Developer tools",
+        "Programming Languages"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "What comes after the IDE?",
+      "link": "https://thenewstack.io/future-ide-coding-agents",
+      "summary": "Two years ago, AI coding tools were still mostly relegated to autocomplete and a chat pane in an IDE like The post What comes after the IDE? appeared first on The New Stack .",
+      "published": "2026-12-29T15:30:00+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Frederic Lardinois",
+      "categories": [
+        "AI",
+        "AI Agents",
+        "Developer tools",
+        "Software Development"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "etcd Backup and Restore, Step by Step | CKA Exam Prep Scenario 11",
+      "link": "https://www.youtube.com/watch?v=iRQUtVh4WaI",
+      "summary": "Take an etcd snapshot, lose an object, and bring back the original, with the same UID.\n\nCKA exam prep, scenario 11 of 38. In this hands-on walkthrough:\n- Take an etcd snapshot at /var/backups/cka11.db\n- Restore it into a new data directory\n- Prove the deleted ConfigMap is back, with its original...",
+      "published": "2026-12-29T14:30:22+00:00",
+      "source": "Kubesimplify",
+      "type": "video",
+      "author": "Kubesimplify",
+      "categories": [],
+      "thumbnail": "https://i.ytimg.com/vi/iRQUtVh4WaI/mqdefault.jpg"
+    },
+    {
+      "title": "AI Concepts for DevOps Engineers: 12 Terms With Examples",
+      "link": "https://kodekloud.com/blog/ai-concepts-for-devops",
+      "summary": "Twelve AI terms explained for DevOps engineers, from tokens and context windows to agents, MCP and evals, with a practical use for each one.",
+      "published": "2026-12-29T14:30:00+00:00",
+      "source": "KodeKloud",
+      "type": "article",
+      "author": "Pramodh Kumar M",
+      "categories": [
+        "AI",
+        "LLM",
+        "DevOps"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "kubectl create ingress: The Extra Comma That Drops TLS, Fixed in Kubernetes 1.38",
+      "link": "https://collabnix.com/kubectl-create-ingress-extra-comma-drops-tls-1-38",
+      "summary": "A stray comma in kubectl create ingress --rule used to drop TLS with no error. Kubernetes 1.38 rejects it, and also refuses secret names with dots. Check your scripts. The post kubectl create ingress: The Extra Comma That Drops TLS, Fixed in Kubernetes 1.38 appeared first on Collabnix .",
+      "published": "2026-12-29T14:02:38+00:00",
+      "source": "Collabnix",
+      "type": "article",
+      "author": "Collabnix Team",
+      "categories": [
+        "Kubernetes"
+      ],
+      "thumbnail": ""
+    },
     {
       "title": "10 Costly DNS Mistakes and How to Fix Them",
       "link": "https://kodekloud.com/blog/dns-mistakes",
@@ -5247,64 +5444,6 @@
         "AI Models",
         "Anthropic",
         "Large Language Models"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "Leaving vSphere behind: Rebuilding a 2,500-VM test lab on KubeVirt with KubeVirtBMC",
-      "link": "https://www.cncf.io/blog/2026/11/30/leaving-vsphere-behind-rebuilding-a-2500-vm-test-lab-on-kubevirt-with-kubevirtbmc",
-      "summary": "One of KubeVirtBMC’s adopters rebuilt its 2,500-VM test lab on CNCF projects: Kubernetes as the platform, KubeVirt to run the VMs, and Metal3 to provision and manage them over IPMI, with cert-manager and Helm handling certificates...",
-      "published": "2026-11-30T12:30:00+00:00",
-      "source": "CNCF Blog",
-      "type": "article",
-      "author": "Anish Bista (CNCF Golden Kubestronaut), Yan Zhu and Zespre Chang (KubeVirtBMC Maintainers)",
-      "categories": [
-        "Blog"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "AZ-900 (Azure Fundamentals) Study Cram - 2027 Edition",
-      "link": "https://www.youtube.com/watch?v=ukzA54oxToc",
-      "summary": "Help for the preparation with your AZ-900 Azure Fundamentals exam!\n\n▬▬▬▬▬▬  C H A P T E R S ⏰  ▬▬▬▬▬▬\n00:00 - Introduction\n01:23 - What is cloud\n05:11 - Availability zones\n07:21 - Availability sets\n08:30 - Core cloud types of capability\n09:55 - Many types of Azure service\n11:49 - Consumption-based...",
-      "published": "2026-11-30T08:26:48+00:00",
-      "source": "John Savill",
-      "type": "video",
-      "author": "John Savill's Technical Training",
-      "categories": [],
-      "thumbnail": "https://i.ytimg.com/vi/ukzA54oxToc/mqdefault.jpg"
-    },
-    {
-      "title": "Three AI agents share one IAM role. Which one ran up the bill?",
-      "link": "https://thenewstack.io/attribute-aws-ai-spend",
-      "summary": "Since April, AWS has been able to charge Bedrock inference to an IAM user or role, so Cost Explorer can The post Three AI agents share one IAM role. Which one ran up the bill? appeared first on The New Stack .",
-      "published": "2026-11-29T16:00:00+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Zeen Rachidi",
-      "categories": [
-        "AI Agents",
-        "Cloud Services",
-        "FinOps",
-        "sponsor-env-zero",
-        "sponsored-post-contributed"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "Why giving AI agents more data can actually make them less reliable",
-      "link": "https://thenewstack.io/ai-agent-data-reliability",
-      "summary": "There’s a common assumption in agent design: If the model can read everything, give it everything. Load the wiki, the The post Why giving AI agents more data can actually make them less reliable appeared first on The New Stack .",
-      "published": "2026-11-29T15:00:00+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Bonnie Chase",
-      "categories": [
-        "AI Agents",
-        "AI Engineering",
-        "Data",
-        "sponsor-vespa-ai",
-        "sponsored-post-contributed"
       ],
       "thumbnail": ""
     }
