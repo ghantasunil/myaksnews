@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "generated_at": "2026-12-30T13:26:42.347826+00:00",
-    "total_items": 367,
+    "generated_at": "2026-12-31T13:41:52.412205+00:00",
+    "total_items": 366,
     "sources": [
       "AKS (Official)",
       "AKS Newsletter",
@@ -21,6 +21,183 @@
     ]
   },
   "items": [
+    {
+      "title": "DaemonSet: Run One Pod on Every Node | CKA Exam Prep Scenario 16",
+      "link": "https://www.youtube.com/watch?v=1AtDXoDJE7Q",
+      "summary": "A DaemonSet with a toleration, so every node runs one Pod, including the tainted control plane.\n\nCKA exam prep, scenario 16 of 38. In this hands-on walkthrough:\n- DaemonSet node-web running nginx\n- One Pod on each node\n- Including the tainted controlplane\n- Leave the control-plane taint in...",
+      "published": "2026-12-31T12:30:27+00:00",
+      "source": "Kubesimplify",
+      "type": "video",
+      "author": "Kubesimplify",
+      "categories": [],
+      "thumbnail": "https://i.ytimg.com/vi/1AtDXoDJE7Q/mqdefault.jpg"
+    },
+    {
+      "title": "Pod vs Container vs Node vs Cluster in Kubernetes",
+      "link": "https://kodekloud.com/blog/pod-vs-container-vs-node-vs-cluster",
+      "summary": "How a container, a Pod, a node and a cluster differ in Kubernetes, and what restarts or is replaced when each one fails, tested on three nodes.",
+      "published": "2026-12-31T03:24:16+00:00",
+      "source": "KodeKloud",
+      "type": "article",
+      "author": "Pramodh Kumar M",
+      "categories": [
+        "Kubernetes",
+        "CKA",
+        "CKAD"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "244,000 stars, just 28 commits: GitHub’s 10 hottest projects of 2026 are all about AI agents",
+      "link": "https://thenewstack.io/github-stars-ai-agents",
+      "summary": "2026 was a momentous year for open source software, with the rise of AI agents fundamentally changing how software is The post 244,000 stars, just 28 commits: GitHub’s 10 hottest projects of 2026 are all about AI agents appeared first on The New Stack .",
+      "published": "2026-12-31T00:16:29+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Paul Sawers",
+      "categories": [
+        "AI",
+        "AI Agents",
+        "Developer tools",
+        "Open Source"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "GH-900 (GitHub Fundamentals) Study Cram - 2027 Edition",
+      "link": "https://www.youtube.com/watch?v=alyO46Gjd-M",
+      "summary": "Help for the preparation with your AZ-900 Azure Fundamentals exam!\n\n▬▬▬▬▬▬  C H A P T E R S ⏰  ▬▬▬▬▬▬\n00:00 - Introduction\n00:57 - What is git\n17:00 - Origin and GitHub\n29:03 - CodeQL\n32:19 - GitHub Copilot\n36:40 - Codespaces\n43:31 - Projects\n46:01 - Fork a repo\n48:28 - InnerSource\n49:14 - More...",
+      "published": "2026-12-30T22:34:02+00:00",
+      "source": "John Savill",
+      "type": "video",
+      "author": "John Savill's Technical Training",
+      "categories": [],
+      "thumbnail": "https://i.ytimg.com/vi/alyO46Gjd-M/mqdefault.jpg"
+    },
+    {
+      "title": "Pull once, serve every replica: faster vLLM model loading with MatrixHub",
+      "link": "https://www.cncf.io/blog/2026/12/30/pull-once-serve-every-replica-faster-vllm-model-loading-with-matrixhub",
+      "summary": "When a vLLM cluster scales out, every new GPU node downloads the same model from the public Hugging Face Hub. It is one of the most common startup bottlenecks in self-hosted inference: the weights of a...",
+      "published": "2026-12-30T21:45:28+00:00",
+      "source": "CNCF Blog",
+      "type": "article",
+      "author": "Yiting Jiang, Software Engineer at DaoCloud and MatrixHub maintainer",
+      "categories": [
+        "Blog"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "ByteDance patched a critical AI agent flaw six months ago. The fix never reached npm.",
+      "link": "https://thenewstack.io/bytedance-ui-tars-npm-vulnerability",
+      "summary": "Nearly six months after ByteDance merged a security fix on GitHub, the latest versions of two MCP servers bundled with The post ByteDance patched a critical AI agent flaw six months ago. The fix never reached npm. appeared first on The New Stack .",
+      "published": "2026-12-30T20:16:11+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Amanda Caswell",
+      "categories": [
+        "AI"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "A developer offered Telegram a cut of his revenue to use its AI. Three weeks later, Telegram changed the license.",
+      "link": "https://thenewstack.io/telegram-tinyasr-apache-license",
+      "summary": "In early December, Kamoliddin Ashurov, a developer building an AI desktop assistant called Momiq, offered Telegram’s speech recognition library maintainer The post A developer offered Telegram a cut of his revenue to use its AI. Three weeks later, Telegram changed the license. appeared first on The...",
+      "published": "2026-12-30T17:18:12+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Amanda Caswell",
+      "categories": [
+        "AI Models",
+        "Open Source",
+        "Rust"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "The ‘No Claude’ license hit 25,000 GitHub stars in 10 days, but no longer names Anthropic",
+      "link": "https://thenewstack.io/no-claude-license-mitnc",
+      "summary": "A new “No Claude” software license lets anyone use your code except Anthropic. A newer version could bar other AI labs, too. The post The ‘No Claude’ license hit 25,000 GitHub stars in 10 days, but no longer names Anthropic appeared first on The New Stack .",
+      "published": "2026-12-30T16:42:24+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Ritoban Mukherjee",
+      "categories": [
+        "AI"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "Services: ClusterIP, NodePort and LoadBalancer | CKA Exam Prep Scenario 15",
+      "link": "https://www.youtube.com/watch?v=HKKWSdGkFPs",
+      "summary": "One Deployment, three Service types: ClusterIP, NodePort and LoadBalancer, each tested from a client.\n\nCKA exam prep, scenario 15 of 38. In this hands-on walkthrough:\n- Reach nginx by Service name on port 80, and on port 3231\n- Reach the same Pods through node port 31815\n- Create a LoadBalancer...",
+      "published": "2026-12-30T16:30:24+00:00",
+      "source": "Kubesimplify",
+      "type": "video",
+      "author": "Kubesimplify",
+      "categories": [],
+      "thumbnail": "https://i.ytimg.com/vi/HKKWSdGkFPs/mqdefault.jpg"
+    },
+    {
+      "title": "In 2027, more AI will run on your laptop",
+      "link": "https://thenewstack.io/ai-models-predictions-2027",
+      "summary": "While proprietary AI models continue to push the frontier forward, the more interesting story of 2026 was that open-weight models The post In 2027, more AI will run on your laptop appeared first on The New Stack .",
+      "published": "2026-12-30T16:00:00+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Frederic Lardinois",
+      "categories": [
+        "AI Agents",
+        "AI Strategy",
+        "Large Language Models"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "Why the most successful software factories in 2027 will be dim",
+      "link": "https://thenewstack.io/dim-software-factories-2027",
+      "summary": "Much of the conversation around AI-assisted software development this year centered on how much work coding agents could take on. The post Why the most successful software factories in 2027 will be dim appeared first on The New Stack .",
+      "published": "2026-12-30T15:30:00+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Manish Kapur",
+      "categories": [
+        "AI Agents",
+        "AI Strategy",
+        "Software Development",
+        "sponsor-sonarsource",
+        "sponsored-post-contributed"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "Rollout History and Rollback of a Deployment | CKA Exam Prep Scenario 14",
+      "link": "https://www.youtube.com/watch?v=LnA34yUKLoM",
+      "summary": "Read the rollout history, upgrade, then roll back to the revision that worked.\n\nCKA exam prep, scenario 14 of 38. In this hands-on walkthrough:\n- Deployment web: find its last working revision\n- Upgrade all 4 replicas to nginx:1.28.0, and save the result\n- Roll back to the first working revision\n-...",
+      "published": "2026-12-30T14:30:33+00:00",
+      "source": "Kubesimplify",
+      "type": "video",
+      "author": "Kubesimplify",
+      "categories": [],
+      "thumbnail": "https://i.ytimg.com/vi/LnA34yUKLoM/mqdefault.jpg"
+    },
+    {
+      "title": "Google says Gemini 4 code was stolen. It hasn’t said whether the weights were, too.",
+      "link": "https://thenewstack.io/google-gemini-code-theft",
+      "summary": "Twas the night before Christmas. No, really it was! When somewhere at Google, security went wildly wrong. There may not The post Google says Gemini 4 code was stolen. It hasn’t said whether the weights were, too. appeared first on The New Stack .",
+      "published": "2026-12-30T13:30:00+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Steven J. Vaughan-Nichols",
+      "categories": [
+        "AI",
+        "AI Infrastructure",
+        "Large Language Models",
+        "Security"
+      ],
+      "thumbnail": ""
+    },
     {
       "title": "Rolling Update: Change a Deployment's Image Safely | CKA Exam Prep Scenario 13",
       "link": "https://www.youtube.com/watch?v=2-3S_dcTU4U",
@@ -215,6 +392,21 @@
       "author": "Collabnix Team",
       "categories": [
         "Kubernetes"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "Route 53 Simplified: Records, Routing and Health Checks",
+      "link": "https://kodekloud.com/blog/amazon-route-53",
+      "summary": "Amazon Route 53 in simple terms: hosted zones, alias records, all nine routing policies, health checks and what each part costs per month.",
+      "published": "2026-12-29T13:18:37+00:00",
+      "source": "KodeKloud",
+      "type": "article",
+      "author": "Pramodh Kumar M",
+      "categories": [
+        "AWS",
+        "DNS",
+        "Networking"
       ],
       "thumbnail": ""
     },
@@ -5220,230 +5412,6 @@
         "Pod Security Admission",
         "Kyverno",
         "DevOps"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "Anthropic says Claude can get stuck following rules it made up",
-      "link": "https://thenewstack.io/claude-sabotage-ml-research",
-      "summary": "Anthropic is pushing back against a week of viral social media posts from developers who say Claude quietly undermines AI The post Anthropic says Claude can get stuck following rules it made up appeared first on The New Stack .",
-      "published": "2026-12-01T13:00:00+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Ritoban Mukherjee",
-      "categories": [
-        "AI Agents",
-        "AI Engineering",
-        "AI Models"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "Building secure AI agent infrastructure with OpenShell",
-      "link": "https://www.cncf.io/blog/2026/12/01/building-secure-ai-agent-infrastructure-with-openshell",
-      "summary": "A rich AI ecosystem needs more than powerful models and agents. It needs a shared foundation where developers can build the security, infrastructure, and operational tools that AI applications depend on. Kubernetes gave the cloud ecosystem...",
-      "published": "2026-12-01T10:00:00+00:00",
-      "source": "CNCF Blog",
-      "type": "article",
-      "author": "Alex Sandu, NVIDIA",
-      "categories": [
-        "Blog"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "How to Respond When an S3 Bucket Leaks Customer Data",
-      "link": "https://kodekloud.com/blog/leaked-s3-bucket",
-      "summary": "An S3 bucket of customer data was public for six months. Lock it down, pull the access logs, loop in legal and fix the root cause org-wide.",
-      "published": "2026-12-01T08:30:45+00:00",
-      "source": "KodeKloud",
-      "type": "article",
-      "author": "Nimesha Jinarajadasa",
-      "categories": [
-        "AWS",
-        "Amazon S3",
-        "Security",
-        "Incident Response",
-        "DevOps"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "AWS’s Kiro Crew goes multiplayer with shared AI agent crews",
-      "link": "https://thenewstack.io/aws-kiro-crew-shared-teams",
-      "summary": "AWS’s Kiro Crew already lets developers give work to a group of AI coding agents. But until now, it’s only The post AWS’s Kiro Crew goes multiplayer with shared AI agent crews appeared first on The New Stack .",
-      "published": "2026-12-01T03:30:00+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Frederic Lardinois",
-      "categories": [
-        "AI"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "AWS says its new tool finds the bugs the best AI models miss",
-      "link": "https://thenewstack.io/aws-c2-automated-reasoning",
-      "summary": "AWS on Monday announced Project C2, a service that uses large language models to write mathematical proofs about code in The post AWS says its new tool finds the bugs the best AI models miss appeared first on The New Stack .",
-      "published": "2026-12-01T03:30:00+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Frederic Lardinois",
-      "categories": [
-        "AI",
-        "AI Agents",
-        "Software Testing"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "AWS once again tries to make its Amplify app platform a thing",
-      "link": "https://thenewstack.io/aws-amplify-coding-agents",
-      "summary": "AWS is taking a third swing at Amplify, the company’s service for hosting web apps and running their backends. At The post AWS once again tries to make its Amplify app platform a thing appeared first on The New Stack .",
-      "published": "2026-12-01T03:30:00+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Frederic Lardinois",
-      "categories": [
-        "AI Agents",
-        "Developer tools"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "From runtime alert to merge request: An AI agent that mitigates Kubernetes threats with Falco and Kyverno",
-      "link": "https://www.cncf.io/blog/2026/11/30/from-runtime-alert-to-merge-request-an-ai-agent-that-mitigates-kubernetes-threats-with-falco-and-kyverno",
-      "summary": "Kubernetes has become the standard platform for running business applications, from ecommerce services to cloud-native network functions. Workloads are created, scaled and replaced every few minutes, and every container is a potential entry point for an...",
-      "published": "2026-11-30T21:25:45+00:00",
-      "source": "CNCF Blog",
-      "type": "article",
-      "author": "Anna Cyganik, Software Mind",
-      "categories": [
-        "Blog"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "Google overtook Anthropic in OpenRouter spend — for just one day",
-      "link": "https://thenewstack.io/google-overtakes-anthropic-openrouter",
-      "summary": "Google overtook Anthropic in daily spending on OpenRouter on Sunday for the first time in 2026, following a series of The post Google overtook Anthropic in OpenRouter spend — for just one day appeared first on The New Stack .",
-      "published": "2026-11-30T19:54:24+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Amanda Caswell",
-      "categories": [
-        "AI Infrastructure",
-        "AI Models",
-        "FinOps"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "Anthropic found 18,000 security holes in its own systems",
-      "link": "https://thenewstack.io/anthropic-claude-dependency-security",
-      "summary": "Anthropic says it has found and fixed more than 18,000 security issues across its internal systems and is using Claude The post Anthropic found 18,000 security holes in its own systems appeared first on The New Stack .",
-      "published": "2026-11-30T18:14:45+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Amanda Caswell",
-      "categories": [
-        "AI Engineering",
-        "AI Infrastructure",
-        "Security"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "“Our costs keep going up”: JetBrains hikes IDE prices again, by up to 38% in 16 months",
-      "link": "https://thenewstack.io/jetbrains-ide-subscription-price-hikes",
-      "summary": "JetBrains has revealed that it’s raising its subscription prices yet again, citing inflation and rising infrastructure and service costs. The The post “Our costs keep going up”: JetBrains hikes IDE prices again, by up to 38% in 16 months appeared first on The New Stack .",
-      "published": "2026-11-30T18:11:43+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Paul Sawers",
-      "categories": [
-        "AI",
-        "AI Agents",
-        "Developer tools",
-        "Software Development"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "The bill for agentic AI: Why agent-ready schemas are a cost strategy",
-      "link": "https://thenewstack.io/agent-ready-schemas-cost-strategy",
-      "summary": "Nvidia reported a record quarter on November 17, posting $115.8 billion in revenue for its fiscal third quarter, up 103% The post The bill for agentic AI: Why agent-ready schemas are a cost strategy appeared first on The New Stack .",
-      "published": "2026-11-30T18:00:00+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Jenny Morris",
-      "categories": [
-        "AI Agents",
-        "AI Infrastructure",
-        "FinOps",
-        "sponsor-vespa-ai",
-        "sponsored-post-contributed"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "AI Agent Zero to Hero - Free Playlist final video",
-      "link": "https://www.youtube.com/watch?v=KbXBnblrKVc",
-      "summary": "Create your FREE account:\nhttps://fandf.co/46pq5QJ\n\nThis is the finale of Building an AI Agent Zero to Hero using Google Cloud Gemini platform and Agents CLI.\nIn this video, we recap the entire journey - how a local demo agent (a model, a prompt, and a loop) became a production-ready Kubernetes...",
-      "published": "2026-11-30T17:19:08+00:00",
-      "source": "Abhishek Veeramalla",
-      "type": "video",
-      "author": "Abhishek.Veeramalla",
-      "categories": [],
-      "thumbnail": "https://i.ytimg.com/vi/KbXBnblrKVc/mqdefault.jpg"
-    },
-    {
-      "title": "The five checks that show what your AI agent carries into its next session",
-      "link": "https://thenewstack.io/five-ai-agent-memory-checks",
-      "summary": "When you build memory for an agent, useful instructions need to survive without carrying every past exchange into the next The post The five checks that show what your AI agent carries into its next session appeared first on The New Stack .",
-      "published": "2026-11-30T17:00:00+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Wojciech Pluta",
-      "categories": [
-        "AI Agents",
-        "AI Engineering",
-        "Databases",
-        "sponsor-oracle",
-        "sponsored-post-contributed"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "Your SBOM lists the crypto library. Where does your app actually use RSA?",
-      "link": "https://thenewstack.io/cbom-post-quantum-cryptography",
-      "summary": "Suppose you own a payments service and your security team asks where it still uses RSA for encryption. You pull The post Your SBOM lists the crypto library. Where does your app actually use RSA? appeared first on The New Stack .",
-      "published": "2026-11-30T16:00:00+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Manish Kapur",
-      "categories": [
-        "Compliance",
-        "Security",
-        "Software Development",
-        "sponsor-sonarsource",
-        "sponsored-post-contributed"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "GLM-5.4 vs. Claude Sonnet 5.5: Similar results on small jobs, paid for in time and tokens",
-      "link": "https://thenewstack.io/glm54-vs-sonnet55-coding",
-      "summary": "Z.ai makes a family of AI models called GLM, and it released the newest one, GLM-5.4, on November 23. Built The post GLM-5.4 vs. Claude Sonnet 5.5: Similar results on small jobs, paid for in time and tokens appeared first on The New Stack .",
-      "published": "2026-11-30T14:00:00+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Jessica Wachtel",
-      "categories": [
-        "AI Engineering",
-        "AI Models",
-        "Anthropic",
-        "Large Language Models"
       ],
       "thumbnail": ""
     }
