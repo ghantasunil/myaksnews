@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "generated_at": "2026-12-31T13:41:52.412205+00:00",
-    "total_items": 366,
+    "generated_at": "2027-01-01T14:13:29.358603+00:00",
+    "total_items": 352,
     "sources": [
       "AKS (Official)",
       "AKS Newsletter",
@@ -21,6 +21,108 @@
     ]
   },
   "items": [
+    {
+      "title": "kubectl logs: The Right Container, the Previous Instance | CKA Exam Prep Scenario 19",
+      "link": "https://www.youtube.com/watch?v=vTAiiBNNMdM",
+      "summary": "Pick one container with -c, and read a crashed container's last words with --previous.\n\nCKA exam prep, scenario 19 of 38. In this hands-on walkthrough:\n- Pod logs-demo has two containers\n- Save the log of container c2 in c2.txt\n- Pod crash: its container app has restarted\n- Save the log from before...",
+      "published": "2027-01-01T12:30:39+00:00",
+      "source": "Kubesimplify",
+      "type": "video",
+      "author": "Kubesimplify",
+      "categories": [],
+      "thumbnail": "https://i.ytimg.com/vi/vTAiiBNNMdM/mqdefault.jpg"
+    },
+    {
+      "title": "Why Kubernetes Control Planes Use an Odd Number of Nodes",
+      "link": "https://kodekloud.com/blog/kubernetes-etcd-quorum",
+      "summary": "Kubernetes etcd quorum explained: how split brain creates two leaders, how majority voting stops it, and why a fourth node adds no tolerance.",
+      "published": "2027-01-01T04:44:56+00:00",
+      "source": "KodeKloud",
+      "type": "article",
+      "author": "Nimesha Jinarajadasa",
+      "categories": [
+        "Kubernetes",
+        "etcd",
+        "High Availability",
+        "Distributed Systems",
+        "DevOps"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "Google is doubling Gemini Flash prices — and it could cost developers an extra $67,500 a month",
+      "link": "https://thenewstack.io/gemini-flash-price-doubles",
+      "summary": "Google will start doubling API prices for Gemini 3.8 Flash and 3.6 Flash starting Friday. Under this revised pricing, developers The post Google is doubling Gemini Flash prices — and it could cost developers an extra $67,500 a month appeared first on The New Stack .",
+      "published": "2026-12-31T20:54:19+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Amanda Caswell",
+      "categories": [
+        "AI Agents",
+        "AI Models",
+        "FinOps"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "Kubernetes v1.38: Reporting Node Drain Progress",
+      "link": "https://kubernetes.io/blog/2026/12/31/kubernetes-v1-38-kubectl-drain-node-conditions",
+      "summary": "When a Kubernetes administrator runs kubectl drain on a Node, the operation is\nvisible through the command's output. There are also signs that the Node is\ncordoned and that Pods are being evicted, but there is no clear signal showing\nwhen the command completes or whether a drain is in fact ongoing....",
+      "published": "2026-12-31T18:30:00+00:00",
+      "source": "Kubernetes Blog",
+      "type": "article",
+      "author": "",
+      "categories": [],
+      "thumbnail": ""
+    },
+    {
+      "title": "OpenAI engineer says AI helps fix dozens of bugs a week — “I’m working harder than ever”",
+      "link": "https://thenewstack.io/brendan-gregg-performance-prompts",
+      "summary": "OpenAI performance engineer Brendan Gregg has shared the prompts he uses for AI agents to evaluate CPU profiles, rank potential The post OpenAI engineer says AI helps fix dozens of bugs a week — “I’m working harder than ever” appeared first on The New Stack .",
+      "published": "2026-12-31T18:05:29+00:00",
+      "source": "The New Stack",
+      "type": "article",
+      "author": "Amanda Caswell",
+      "categories": [
+        "AI Agents",
+        "AI Engineering",
+        "Observability"
+      ],
+      "thumbnail": ""
+    },
+    {
+      "title": "DevOps 2027 Roadmap by Abhishek Veeramalla",
+      "link": "https://www.youtube.com/watch?v=zXC_EliNdAw",
+      "summary": "Join our Discord for Career Guidance:\nwww.youtube.com/abhishekveeramalla/join\n\nFree Course on the channel\n==============================\n- Free DevOps Playlist: https://www.youtube.com/playlist?list=PLdpzxOOAlwvIKMhk8WhzN1pYoJ1YU8Csa\n- AWS Zero to Hero Playlist:...",
+      "published": "2026-12-31T16:50:24+00:00",
+      "source": "Abhishek Veeramalla",
+      "type": "video",
+      "author": "Abhishek.Veeramalla",
+      "categories": [],
+      "thumbnail": "https://i.ytimg.com/vi/zXC_EliNdAw/mqdefault.jpg"
+    },
+    {
+      "title": "emptyDir: Share a Volume Between Three Containers | CKA Exam Prep Scenario 18",
+      "link": "https://www.youtube.com/watch?v=QX85Vzml3Oc",
+      "summary": "Two containers write, a third reads, and it has to work whichever one starts first.\n\nCKA exam prep, scenario 18 of 38. In this hands-on walkthrough:\n- One Pod shared: three containers, one emptyDir\n- c1 and c2 each write one line\n- c3 reads both lines, in order\n- It must work even if c3 starts...",
+      "published": "2026-12-31T16:30:24+00:00",
+      "source": "Kubesimplify",
+      "type": "video",
+      "author": "Kubesimplify",
+      "categories": [],
+      "thumbnail": "https://i.ytimg.com/vi/QX85Vzml3Oc/mqdefault.jpg"
+    },
+    {
+      "title": "PersistentVolumeClaim: Keep Data When a Pod Is Replaced | CKA Exam Prep Scenario 17",
+      "link": "https://www.youtube.com/watch?v=DclBW5AQNnI",
+      "summary": "A PersistentVolumeClaim keeps your data when the Pod is deleted and created again.\n\nCKA exam prep, scenario 17 of 38. In this hands-on walkthrough:\n- A 1Gi claim data, mounted at /data in Pod app\n- Write a file into the volume\n- Replace only the Pod\n- Read the same file from the new Pod\n\nTry it...",
+      "published": "2026-12-31T14:30:00+00:00",
+      "source": "Kubesimplify",
+      "type": "video",
+      "author": "Kubesimplify",
+      "categories": [],
+      "thumbnail": "https://i.ytimg.com/vi/DclBW5AQNnI/mqdefault.jpg"
+    },
     {
       "title": "DaemonSet: Run One Pod on Every Node | CKA Exam Prep Scenario 16",
       "link": "https://www.youtube.com/watch?v=1AtDXoDJE7Q",
@@ -5082,336 +5184,6 @@
         "AI Agents",
         "Model Context Protocol (MCP)",
         "Security"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "Anthropic’s Claude goes on-prem for the first time, locked in an AWS cage",
-      "link": "https://thenewstack.io/claude-aws-on-prem",
-      "summary": "At AWS re:Invent on Wednesday, AWS and Anthropic announced that enterprises and governments can now run Anthropic’s Claude models inside The post Anthropic’s Claude goes on-prem for the first time, locked in an AWS cage appeared first on The New Stack .",
-      "published": "2026-12-02T14:00:00+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Frederic Lardinois",
-      "categories": [
-        "AI"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "Liveness vs Readiness vs Startup Probes in Kubernetes",
-      "link": "https://kodekloud.com/blog/liveness-vs-readiness-vs-startup-probes",
-      "summary": "Liveness, readiness, and startup probes are Kubernetes health checks with different jobs. Learn what each probe checks, what happens when it fails, and how to configure all three with YAML examples.",
-      "published": "2026-12-02T13:40:30+00:00",
-      "source": "KodeKloud",
-      "type": "article",
-      "author": "Pramodh Kumar M",
-      "categories": [
-        "Kubernetes",
-        "CKAD"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "Top Ten Security Things Every Organization Should Be Doing",
-      "link": "https://www.youtube.com/watch?v=CaWMPwfKDyE",
-      "summary": "In this video I walk through the top ten security things every organization should be doing!\n\n▬▬▬▬▬▬  C H A P T E R S ⏰  ▬▬▬▬▬▬\n00:00 - Introduction\n00:43 - Passwordless and PIM\n01:41 - Agent identities\n03:11 - Eliminate secrets\n04:07 - Minimize access\n05:00 - Security posture\n05:52 - Patch and...",
-      "published": "2026-12-02T12:37:01+00:00",
-      "source": "John Savill",
-      "type": "video",
-      "author": "John Savill's Technical Training",
-      "categories": [],
-      "thumbnail": "https://i.ytimg.com/vi/CaWMPwfKDyE/mqdefault.jpg"
-    },
-    {
-      "title": "Lessons from production: Scaling OpenTelemetry and measuring eBPF overhead",
-      "link": "https://www.cncf.io/blog/2026/12/02/lessons-from-production-scaling-opentelemetry-and-measuring-ebpf-overhead",
-      "summary": "Why the data had to get better In December 2025 we shared how we built an observability platform with OpenTelemetry (OTel) and a central LGTM backend (Loki, Grafana, Tempo, Mimir). In our second post, we introduced...",
-      "published": "2026-12-02T12:00:00+00:00",
-      "source": "CNCF Blog",
-      "type": "article",
-      "author": "Grace Park, Ihyeok Song, and Eunseo Park, DevOps Engineer, STCLab SRE Team",
-      "categories": [
-        "Blog"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "Deploy faster, fix faster: Six months of developer experience wins on Azure App Service for Linux",
-      "link": "https://techcommunity.microsoft.com/t5/apps-on-azure-blog/deploy-faster-fix-faster-six-months-of-developer-experience-wins/ba-p/4578665",
-      "summary": "Over the last six months, we have shipped a steady stream of developer experience improvements to Azure App Service for Linux. Each was announced on its own, but they share one goal: you should not need to know how App Service works internally to get your app running, understand what it is doing,...",
-      "published": "2026-12-02T11:28:22+00:00",
-      "source": "Apps on Azure",
-      "type": "article",
-      "author": "TulikaC",
-      "categories": [],
-      "thumbnail": ""
-    },
-    {
-      "title": "AI Skills Are Easy to Claim. These 6 Certifications Prove Them in 2027.",
-      "link": "https://kodekloud.com/blog/ai-certifications",
-      "summary": "Everyone claims AI skills now. These 6 AI certifications from AWS, Microsoft, GitHub, NVIDIA and the Linux Foundation prove yours.",
-      "published": "2026-12-02T09:20:53+00:00",
-      "source": "KodeKloud",
-      "type": "article",
-      "author": "Nimesha Jinarajadasa",
-      "categories": [
-        "AI Certifications",
-        "Certifications",
-        "AI",
-        "AWS",
-        "Microsoft Azure",
-        "Career"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "“There is no scalable way to find them all”: AWS Continuum wants to illuminate agent security blind spots",
-      "link": "https://thenewstack.io/aws-continuum-agent-security-blindspots",
-      "summary": "In mathematics, a continuum is a theory or model that defines and guarantees a gradual transition from one condition to The post “There is no scalable way to find them all”: AWS Continuum wants to illuminate agent security blind spots appeared first on The New Stack .",
-      "published": "2026-12-01T21:27:12+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Adrian Bridgwater",
-      "categories": [
-        "AI",
-        "AI Agents",
-        "Security",
-        "Software Development"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "Google tried to wall off its coding agent, Antigravity. Developers had other plans.",
-      "link": "https://thenewstack.io/google-antigravity-orchestration-terms",
-      "summary": "Google has revised its Antigravity terms of service after developers pushed back against restrictions on third-party agent orchestration. Developers can The post Google tried to wall off its coding agent, Antigravity. Developers had other plans. appeared first on The New Stack .",
-      "published": "2026-12-01T20:58:30+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Amanda Caswell",
-      "categories": [
-        "AI Agents",
-        "AI Strategy",
-        "Developer tools"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "SpaceX folds Cursor into Grok Build, touting speed and model choice. Where OpenAI fits remains unclear.",
-      "link": "https://thenewstack.io/spacex-cursor-grok-build",
-      "summary": "Cursor, one of the most prominent players in AI coding, is no more — in name, at least. After mounting The post SpaceX folds Cursor into Grok Build, touting speed and model choice. Where OpenAI fits remains unclear. appeared first on The New Stack .",
-      "published": "2026-12-01T20:32:47+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Paul Sawers",
-      "categories": [
-        "AI",
-        "AI Agents",
-        "Developer tools",
-        "Large Language Models"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "GitHub now has 1.4 million AGENTS.md files — and AI agents are rewriting their own rules",
-      "link": "https://thenewstack.io/agents-md-instruction-files",
-      "summary": "Coding agents are helping rewrite the repository instructions that govern their behavior, raising concerns about how developers review and enforce The post GitHub now has 1.4 million AGENTS.md files — and AI agents are rewriting their own rules appeared first on The New Stack .",
-      "published": "2026-12-01T19:12:16+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Amanda Caswell",
-      "categories": [
-        "AI Agents",
-        "AI Engineering",
-        "Developer tools"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "Bridging the hybrid gap: How Broadcom and Kubernetes are tackling workload portability",
-      "link": "https://thenewstack.io/kubernetes-workload-portability-vmware",
-      "summary": "A major airline wanted developers to have the same experience deploying to Amazon EKS in the cloud and to VMware’s The post Bridging the hybrid gap: How Broadcom and Kubernetes are tackling workload portability appeared first on The New Stack .",
-      "published": "2026-12-01T18:15:52+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Chris J. Preimesberger",
-      "categories": [
-        "Cloud Native Ecosystem",
-        "Kubecon Cloudnativecon NA 2026",
-        "Kubernetes",
-        "Platform Engineering",
-        "Podcast",
-        "sponsor-broadcom",
-        "Sponsored",
-        "Video"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "Beyond CPU Utilization: Using PSI to Diagnose Kubernetes Resource Contention",
-      "link": "https://kubernetes.io/blog/2026/12/01/using-psi-to-diagnose-kubernetes-resource-contention",
-      "summary": "I work on latency-sensitive AI inference services, where understanding why\nrequests slow down matters. CPU utilization is one of the first things I check\nwhen investigating performance issues. But it doesn't tell me whether workloads\nare waiting for CPU time. That distinction made me interested in...",
-      "published": "2026-12-01T18:00:00+00:00",
-      "source": "Kubernetes Blog",
-      "type": "article",
-      "author": "",
-      "categories": [],
-      "thumbnail": ""
-    },
-    {
-      "title": "AWS launches Ergo, a 1.1T open-weights model built to take on Kimi and DeepSeek",
-      "link": "https://thenewstack.io/aws-ergo-model",
-      "summary": "At its annual re:Invent conference on Tuesday, AWS launched Ergo, a new 1.1-trillion-parameter frontier-level open-weights model that, at least in The post AWS launches Ergo, a 1.1T open-weights model built to take on Kimi and DeepSeek appeared first on The New Stack .",
-      "published": "2026-12-01T17:45:00+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Frederic Lardinois",
-      "categories": [
-        "AI",
-        "Large Language Models",
-        "Software Development"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "AWS is rebuilding its analytics stack for AI agents. DuckDB is at the center of it.",
-      "link": "https://thenewstack.io/aws-duckdb-athena-redshift-emr",
-      "summary": "Amazon’s cloud computing subsidiary has announced a major overhaul of its analytics portfolio, betting that the rise of AI agents The post AWS is rebuilding its analytics stack for AI agents. DuckDB is at the center of it. appeared first on The New Stack .",
-      "published": "2026-12-01T16:30:00+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Paul Sawers",
-      "categories": [
-        "AI",
-        "AI Agents",
-        "Cloud Services",
-        "Databases"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "AWS Greenlight proves what your AI agents can’t do",
-      "link": "https://thenewstack.io/aws-greenlight-automated-reasoning",
-      "summary": "AWS on Tuesday launched AWS Greenlight, a new service that uses automated reasoning to prove what AI agents can and The post AWS Greenlight proves what your AI agents can’t do appeared first on The New Stack .",
-      "published": "2026-12-01T16:30:00+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Frederic Lardinois",
-      "categories": [
-        "AI",
-        "AI Agents",
-        "Cloud Services"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "Context is the new schema: Why shared meaning is an engineering problem now.",
-      "link": "https://thenewstack.io/context-is-new-schema",
-      "summary": "AI agents rarely fail because the data is malformed. They fail because the same word means different things in different The post Context is the new schema: Why shared meaning is an engineering problem now. appeared first on The New Stack .",
-      "published": "2026-12-01T16:00:00+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Matt Waxman",
-      "categories": [
-        "AI Agents",
-        "AI Engineering",
-        "Data",
-        "sponsor-precisely",
-        "sponsored-post-contributed"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "AI Agent Zero to Hero in 4 Hours | FREE course for everyone",
-      "link": "https://www.youtube.com/watch?v=7ElUERiYR08",
-      "summary": "Join our Discord for Career Guidance:\nwww.youtube.com/abhishekveeramalla/join\n\nCreate your FREE account:\nhttps://fandf.co/46pq5QJ\n\nA complete, free AI agents course with all 10 episodes of Building an AI Agent Zero to Hero in one 4-hour video. We go from a bare agent running locally (a model, a...",
-      "published": "2026-12-01T15:28:31+00:00",
-      "source": "Abhishek Veeramalla",
-      "type": "video",
-      "author": "Abhishek.Veeramalla",
-      "categories": [],
-      "thumbnail": "https://i.ytimg.com/vi/7ElUERiYR08/mqdefault.jpg"
-    },
-    {
-      "title": "AI can find open-source vulnerabilities. Fixing them is another matter.",
-      "link": "https://thenewstack.io/broadcom-ai-vulnerability-remediation",
-      "summary": "Artificial intelligence has made finding software vulnerabilities considerably easier. Fixing them is another matter, as Broadcom discovered when it began The post AI can find open-source vulnerabilities. Fixing them is another matter. appeared first on The New Stack .",
-      "published": "2026-12-01T15:00:00+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Carly Page",
-      "categories": [
-        "Java",
-        "Open Source",
-        "Security",
-        "sponsor-vmware-tanzu",
-        "Sponsored",
-        "sponsored-post"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "Deployment throughput shows where AI coding gains stall",
-      "link": "https://thenewstack.io/deployment-throughput-shows-where-ai-coding-gains-stall",
-      "summary": "Despite the introduction and evolution of AI assistants and agents, deployment rates remained flat through 2024 and 2025. However, in The post Deployment throughput shows where AI coding gains stall appeared first on The New Stack .",
-      "published": "2026-12-01T14:44:18+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Steve Fenton",
-      "categories": [
-        "AI Strategy",
-        "Software Development",
-        "contributed-octopus-deploy"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "Runpod can now manage the GPUs you already own",
-      "link": "https://thenewstack.io/runpod-hybrid-cloud-gpus",
-      "summary": "Runpod on Tuesday launched Runpod Hybrid Cloud, which brings the GPUs a company already owns or rents under Runpod’s orchestration The post Runpod can now manage the GPUs you already own appeared first on The New Stack .",
-      "published": "2026-12-01T14:00:00+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Frederic Lardinois",
-      "categories": [
-        "AI",
-        "AI Infrastructure",
-        "Cloud Services",
-        "FinOps"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "My team kept hiring for a year. We didn’t hire a single junior engineer.",
-      "link": "https://thenewstack.io/ai-agents-junior-engineers",
-      "summary": "I’ve been on the same team for a year. In that time, we’ve hired steadily and never once brought on The post My team kept hiring for a year. We didn’t hire a single junior engineer. appeared first on The New Stack .",
-      "published": "2026-12-01T14:00:00+00:00",
-      "source": "The New Stack",
-      "type": "article",
-      "author": "Naseeb Ahmed Mian",
-      "categories": [
-        "AI Agents",
-        "AI Engineering",
-        "Tech Careers",
-        "sponsor-andela",
-        "sponsored-post-contributed"
-      ],
-      "thumbnail": ""
-    },
-    {
-      "title": "How to Fix a Privileged Kubernetes Pod Without an Outage",
-      "link": "https://kodekloud.com/blog/kubernetes-privileged-pod",
-      "summary": "A root pod with hostPath on / can take over its node, then your cluster. Scope it down, harden it and enforce policy without an outage.",
-      "published": "2026-12-01T13:53:22+00:00",
-      "source": "KodeKloud",
-      "type": "article",
-      "author": "Nimesha Jinarajadasa",
-      "categories": [
-        "Kubernetes",
-        "Kubernetes Security",
-        "Pod Security Admission",
-        "Kyverno",
-        "DevOps"
       ],
       "thumbnail": ""
     }
